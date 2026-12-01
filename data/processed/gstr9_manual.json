@@ -1,0 +1,1017 @@
+{
+  "doc_id": "guide/gstr9_manual.pdf",
+  "doc_type": "guide",
+  "doc_name": "GSTR-9 Manual",
+  "date": null,
+  "topic": "GSTR-9 annual return manual",
+  "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+  "num_pages": 190,
+  "num_chunks": 67,
+  "chunks": [
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0000",
+      "text": "GSTR-9 Manual > Overview\nManual > GSTR-9\nHow can I prepare and file Form GSTR-9 return?\nForm is an annual return to be filed once, for each financial year, by the registered taxpayers who were regular taxpayers,\nincluding SEZ units and SEZ developers. The taxpayers are required to furnish details of purchases, sales, input tax credit\nor refund claimed or demand created etc. in this return.\nTo prepare and file Form GSTR-9 return, perform the following steps:\n(I) In case, you want to file NIL return in Form GSTR-9, click here.\n(II) In case, you want to file annual return in Form GSTR-9, perform following steps:\nA. Login and Navigate to Form GSTR-9 - Annual Return for Normal Taxpayer\nB. Download Form GSTR-1, Form GSTR-3B, Form GSTR-9 Summary and Table 8A Document Details\nC. Enter details in various tiles\nD. Preview Draft Form GSTR-9 Summary\nE. Compute Liabilities and Pay Late Fees, If any\nF. Preview Draft Form GSTR-9\nG. File Form GSTR-9 with DSC/ EVC\nA. Login and Navigate to Form GSTR-9 - Annual Return for Normal Taxpayer",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Overview",
+        "kind": "text",
+        "page": 1,
+        "page_end": 1
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0001",
+      "text": "GSTR-9 Manual > Section 1\n1. Access the www.gst.gov.in URL. The GST Home page is displayed.",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 1",
+        "kind": "text",
+        "page": 1,
+        "page_end": 1
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0002",
+      "text": "GSTR-9 Manual > Section 2\n2. Login to the GST Portal with valid credentials.\n3.1 Click the Services > Returns > Annual Return command.\n3.2. Alternatively, you can also click the Annual Return link on the Dashboard.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n1/190",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 2",
+        "kind": "text",
+        "page": 1,
+        "page_end": 1
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0003",
+      "text": "GSTR-9 Manual > Section 4\n4. The File Annual Returns page is displayed. Select the Financial Year for which you want to file the annual return from the\ndrop-down list.",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 4",
+        "kind": "text",
+        "page": 2,
+        "page_end": 2
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0004",
+      "text": "GSTR-9 Manual > Section 5\n5. Click the SEARCH button.",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 5",
+        "kind": "text",
+        "page": 2,
+        "page_end": 2
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0005",
+      "text": "GSTR-9 Manual > Section 6\n6. The File Returns page is displayed.",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 6",
+        "kind": "text",
+        "page": 2,
+        "page_end": 2
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0006",
+      "text": "GSTR-9 Manual > Section 7\n7. Please read the important message in the boxes carefully.",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 7",
+        "kind": "text",
+        "page": 2,
+        "page_end": 2
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0007",
+      "text": "GSTR-9 Manual > Section 8\n8. This page displays the due date of filing annual return, by giving relevant information in separate tiles by the taxpayer. In\nthe GSTR-9 tile, click the PREPARE ONLINE button.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n2/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n3/190",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 8",
+        "kind": "text",
+        "page": 2,
+        "page_end": 3
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0008",
+      "text": "GSTR-9 Manual > Section 9\n9. A question is displayed. You need to answer this question whether you want to file nil annual return for that particular\nfinancial year or not, to proceed further to the next screen.\nNote:\nNil annual return can be filed by you for a particular financial year, if you have:\nNOT made any outward supply (commonly known as sale); AND\nNOT received any goods/services (commonly known as purchase); AND\nNO other liability to report; AND\nNOT claimed any credit; AND\nNOT claimed any refund; AND\nNOT received any order creating demand\nThere is no late fee to be paid etc.\n9.1. In case of Yes (File Nil Return):\n9.1.1 Select Yes for option 1 to file nil return.\n9.1.2. Click the NEXT button, click on compute liabilities and proceed to file.\n9.1.3. File Form GSTR-9 with DSC/ EVC\n(Click on hyperlinks indicated to know more)\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n4/190\n9.2. In case of No:\nNote: The option for No is pre-filled in case the data from Form GSTR-1 and Form GSTR-3B returns is auto-populated in\nForm GSTR 9 being filed by you.",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 9",
+        "kind": "text",
+        "page": 4,
+        "page_end": 5
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0009",
+      "text": "GSTR-9 Manual > Section 10\n10. Select No for option 1 to file GSTR-9 return.",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 10",
+        "kind": "text",
+        "page": 5,
+        "page_end": 5
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0010",
+      "text": "GSTR-9 Manual > Section 11\n11. Click the NEXT button.",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 11",
+        "kind": "text",
+        "page": 5,
+        "page_end": 5
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0011",
+      "text": "GSTR-9 Manual > Section 12\n12. The GSTR-9 Annual Return for Normal Taxpayers page is displayed.\nNote: Please read the important message in the boxes \"Steps to prepare GSTR-9 return online\" carefully.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n5/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n6/190\nNOTE: If the taxpayer clicks COMPUTE LIABILITIES without filling up table 17- HSN wise summary of Outward Supplies, a\nhighlighted error message will appear.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n7/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n8/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n9/190\nNOTE: If the taxpayer clicks COMPUTE LIABILITIES without filling up table 17- HSN wise summary of Outward Supplies, a\nhighlighted error message will appear.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n10/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n11/190\nGo back to the main menu\nB. Download Form GSTR-1, Form GSTR-3B, Form GSTR-9 Summary and Table 8A\nDocument Details\nGST Portal will compute values in different tables of Form GSTR-9 based on Form GSTR-1 and Form GSTR-3B filed by the\ntaxpayer and details auto-populated in Form GSTR-2A. This system computed GSTR-9 and Table 8A excel are available for\ndownload in PDF/ Excel format.",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 12",
+        "kind": "text",
+        "page": 5,
+        "page_end": 12
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0012",
+      "text": "GSTR-9 Manual > Section 12\ntaxpayer and details auto-populated in Form GSTR-2A. This system computed GSTR-9 and Table 8A excel are available for\ndownload in PDF/ Excel format.\nNote: From FY 2023-24 onwards, the GST Portal will compute values in different tables of Form GSTR-9 based on Form\nGSTR-1 and Form GSTR-3B filed by taxpayer and details auto-populated in Form GSTR-2B. This system computed GSTR-9\nand Table 8A excel are available for download in PDF/ Excel format.\nClick on the links below to know more:\n13.1. DOWNLOAD Form GSTR-9 SYSTEM COMPUTED SUMMARY (PDF)\n13.2. DOWNLOAD Form GSTR-1/iFF SUMMARY (PDF)\n13.3. DOWNLOAD Form GSTR-3B SUMMARY (PDF)",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 12",
+        "kind": "text",
+        "page": 12,
+        "page_end": 12
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0013",
+      "text": "GSTR-9 Manual > Section 12\n13.4 DOWNLOAD TABLE 8A DOCUMENT DETAILS (EXCEL)\nNote: GST Portal will calculate GSTR-9 values in different tables, based on Form GSTR-1 and Form GSTR-3B filed by you.\nThis is available as download in PDF format and will be auto populated in different tables of Form GSTR 9 in editable form,\nexcept in table no. 6A, 8A and table no. 9 (Paid through Cash and Paid through ITC).\n13.1. DOWNLOAD Form GSTR-9 SYSTEM COMPUTED SUMMARY (PDF)\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n12/190\n13.1.1. You can click DOWNLOAD GSTR-9 SYSTEM COMPUTED SUMMARY (PDF) to download system computed GSTR-\n9 in PDF format.\nNote: GST Portal will calculate GSTR-9 values in different tables, based on Form GSTR-1 and Form GSTR-3B filed by\nyou. This is available as download in PDF format and will be auto populated in different tables of Form GSTR 9 as well, in\neditable form except in table no 6A, 8A and table no 9 (Paid through Cash and Paid through ITC).\n13.1.2. The system computed Form GSTR-9 in PDF format is displayed.\nNote: From FY 2023-24 onwards following PDF will be downloaded in the system.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n13/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n14/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n15/190\nNote: Starting from financial year 2024-25, the following PDF will be displayed.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n16/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n17/190",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 12",
+        "kind": "text",
+        "page": 12,
+        "page_end": 17
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0014",
+      "text": "GSTR-9 Manual > Section 12\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n17/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n18/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n19/190\nNote: Starting from financial year 2025-26, the following PDF will be displayed.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n20/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n21/190\nGo back to the main menu\n13.2. DOWNLOAD Form GSTR-1/1A/IFF SUMMARY (PDF)\n13.2.1. You can click DOWNLOAD GSTR-1/1A/FF SUMMARY (PDF) to download Form GSTR-1 summary for all tax periods\nof the relevant financial year in PDF format.\n13.2.2. The Form GSTR-1 summary for the tax periods up to 2023-24 in PDF format is displayed.\nNote: For the FY 2021-22 and future tax periods upto 2023-24, if the taxpayer has filed all monthly/quarterly statements in\nform GSTR-1/1A/IFF, the summary page will be displayed as below.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n22/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n23/190\nStarting from financial year 2024-25:\nNote 1: The taxpayer can download GSTR-1/1A/IFF SUMMARY (PDF).\nNote 2: Upon clicking the DOWNLOAD GSTR-1/1A/IFF (PDF) button, the following consolidated summary PDF of Form\nGSTR-1 and GSTR-1A will be downloaded.\nGoods and Services Tax\nClick here to see this page in full context\nManual",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 12",
+        "kind": "text",
+        "page": 17,
+        "page_end": 24
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0015",
+      "text": "GSTR-9 Manual > Section 12\nGSTR-1 and GSTR-1A will be downloaded.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n24/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n25/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n26/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n27/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n28/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n29/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n30/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n31/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n32/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n33/190\nStarting from financial year 2025-26:\nNote 1: The taxpayer can download GSTR-1/1A/IFF SUMMARY (PDF).\nNote 2: Upon clicking the DOWNLOAD GSTR-1/1A/IFF (PDF) button, the following consolidated summary PDF of Form",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 12",
+        "kind": "text",
+        "page": 24,
+        "page_end": 34
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0016",
+      "text": "GSTR-9 Manual > Section 12\nNote 1: The taxpayer can download GSTR-1/1A/IFF SUMMARY (PDF).\nNote 2: Upon clicking the DOWNLOAD GSTR-1/1A/IFF (PDF) button, the following consolidated summary PDF of Form\nGSTR-1 and GSTR-1A will be downloaded.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n34/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n35/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n36/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n37/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n38/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n39/190\nGo back to the main menu",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 12",
+        "kind": "text",
+        "page": 34,
+        "page_end": 40
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0017",
+      "text": "GSTR-9 Manual > Section 12\n13.3 DOWNLOAD Form GSTR-3B SUMMARY (PDF)\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n40/190\n13.3.1. You can click DOWNLOAD GSTR-3B SUMMARY (PDF) to download GSTR-3B summary for all tax periods of the\nrelevant financial year in PDF format.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n41/190\n13.3.2. The Form GSTR-3B summary for all tax periods in PDF format is displayed.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n42/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n43/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n44/190\nFrom financial year 2024-25, the following PDF will be displayed.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n45/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n46/190\nNote: Starting from financial year 2025-26, the following PDF will be displayed.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n47/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n48/190\nGo back to the main menu",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 12",
+        "kind": "text",
+        "page": 40,
+        "page_end": 49
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0018",
+      "text": "GSTR-9 Manual > Section 12\n13.4 DOWNLOAD TABLE 8A DOCUMENT DETAILS (EXCEL)\n13.4.1. You can click DOWNLOAD TABLE 8A DOCUMENT DETAILS to download the document wise details of Form GSTR-\n2A in Excel format.\nNote 1:\nDocument-wise details of Form GSTR-2A have been considered for determining the values in Table 8A of Form GSTR-\n9.\nTable 8A of Form GSTR-9 is populated based on documents filed in Form GSTR-1 or Form GSTR-5 by the supplier.\nTherefore, not all documents appearing in GSTR-2A (Tables 3 & 5) will be reflected here, as documents that are only in\n‘uploaded’ or ‘submitted’ status in Form GSTR-1 or 5 are not accounted for credit in Table 8A of Form GSTR-9.\nWhile data saved/submitted in Form GSTR-1/5 will appear in Form GSTR-2A, it will not be shown in the downloaded\nExcel file for Table 8A of Form GSTR-9.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n49/190\nFrom FY 2023-24 onwards, document-wise details from Form GSTR-2B will be considered for determining the values\nin Table 8A of Form GSTR-9.\nTable 8A of Form GSTR-9 is populated based on documents filed in Form GSTR-1/IFF or Form GSTR-5 by the\nsupplier. Therefore, not all documents appearing in GSTR-2B [Table 3(I)] will be reflected here, as documents that are\nonly in ‘uploaded’ or ‘submitted’ status in Form GSTR-1/IFF or GSTR-5 are not accounted for credit in Table 8A of Form\nGSTR-9.\n13.4.2. Click the hyperlinks to download the files.\nNote: In some cases zip file will be downloaded directly into the system of the taxpayer, if it contains less data. No\nhyperlinks will be available in such cases on the Dashboard, as explained earlier.\n13.4.3. The document wise details for Table 8A is downloaded in zip format.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n50/190\nUnzip the file and document wise details for Table 8A in Excel format is displayed in Excel format.\nNote 1: The details of Table B2B, B2BA, CDNR, CDNRA, ECO and ECOA will be available in the downloaded excel. This\nwill help the taxpayer in reconciling the values of Table 8A and will facilitate in filling Form GSTR-9.",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 12",
+        "kind": "text",
+        "page": 49,
+        "page_end": 51
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0019",
+      "text": "GSTR-9 Manual > Section 12\nwill help the taxpayer in reconciling the values of Table 8A and will facilitate in filling Form GSTR-9.\nNote 2: From FY 2023-24 onwards following excel file will be downloaded in the system.\nNote 3: Starting from financial year 2024-25, the following details will be displayed in the GSTR-8A Excel format.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n51/190\nNote 4: Starting from financial year 2025-26, the following details will be displayed in the GSTR-8A Excel format.\nGo back to the main menu",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 12",
+        "kind": "text",
+        "page": 51,
+        "page_end": 52
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0020",
+      "text": "GSTR-9 Manual > Section 12\n13.5 DOWNLOAD TABLE 12 of GSTR-1/GSTR-1A HSN DETAILS\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n52/190\n13.5.1 Starting from financial year 2024-25, the taxpayer can also download table 12 of GSTR-1/GSTR-1A HSN Details.\nClick on the DOWNLOAD TABLE 12 of GSTR-1/GSTR-1A HSN DETAILS button.\n13.5.2. Click on the hyperlink to download the file.\n13.5.3. The file is downloaded in zip format. Unzip the file and table 12 of GSTR-1/GSTR-1A HSN details is displayed in\nthe Excel format.\nThis report will contain:\nMonth-wise HSN details as reported in Table 12 of GSTR-1 and GSTR-1A, and\nA consolidated report formatted as per the requirements of GSTR-9 Table-17.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n53/190\nC. Enter details in various tiles\nClick on the tile names to know more about and enter related details:\n14.1. 4.Details of advances, inward and outward supplies made during the financial year on which tax is payable: To enter/\nview the summary of outward/ inward supplies made during the financial year\n14.2. 5.Details of Outward supplies made during the financial year on which tax is not payable: To enter/ view the summary of\nnon-taxable outward supplies made during the financial year\n14.3. 6.Details of ITC availed during the financial year: To enter/ view the summary of ITC availed during the financial year\n14.4. 7.Details of ITC reversed and Ineligible ITC for the financial year: To enter/ view the summary of ITC reversed or\nineligible for the financial year\n14.5. 8. Other ITC related information: To enter/ view the ITC availed during the financial year\n14.6. 9.Details of tax paid as declared in returns filed during the financial year: To enter/ view the tax (including Interest, Late\nFee, Penalty & Others) paid during the financial year\n14.7. 10,11,12&13 Details of the previous Financial Year's transactions reported in next Financial Year: Details of the\ntransactions for the financial year declared in returns of the next financial year till the specified period.",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 12",
+        "kind": "text",
+        "page": 52,
+        "page_end": 54
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0021",
+      "text": "GSTR-9 Manual > Section 12\ntransactions for the financial year declared in returns of the next financial year till the specified period.\n14.8. 14. Differential tax paid on account of declaration in table no. 10 & 11: To enter/ view the total tax paid on transactions\nreported in next financial year\n14.9. 15. Particulars of Demands and Refunds: To enter/ view particulars of demands and refunds during the financial year\n14.10. 16. Information on supplies received from composition taxpayers, deemed supply under section 143 and goods sent on\napproval basis: To enter/ view the summary of supplies received from Composition taxpayers, deemed supply by job worker\nand goods sent on approval basis\n14.11. 17. HSN wise summary of Outward Supplies: To enter/ view HSN wise summary of outward supplies made during the\nfinancial year\n14.12. 18. HSN wise summary of Inward Supplies: To enter/ view HSN wise summary of inward supplies received during the\nfinancial year\n14.1. 4. Details of advances, inward and outward supplies made during the financial\nyear on which tax is payable\n14.1.1. Click the 4. Details of advances, inward and outward supplies made during the financial year on which tax is\npayable tile to enter/ view the summary of outward/ inward supplies made during the financial year.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n54/190\nNote: Details will be auto filled based on details uploaded by you in Form GSTR-1 and Form GSTR-3B during the said\nrelevant financial year.\n14.1.2. The 4. Details of advances, inward and outward supplies made during the financial year on which tax is\npayable page is displayed.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n55/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n56/190\nNote: From FY 2023-24 onwards, following screen will be displayed on the screen where table 4 G1 will be visible for\ncapturing supplies reported by e-commerce operator.",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 12",
+        "kind": "text",
+        "page": 54,
+        "page_end": 57
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0022",
+      "text": "GSTR-9 Manual > Section 12\n56/190\nNote: From FY 2023-24 onwards, following screen will be displayed on the screen where table 4 G1 will be visible for\ncapturing supplies reported by e-commerce operator.\n14.1.3. Enter/edit the Taxable Value, Integrated Tax, Central Tax, State/UT Tax and Cess details.\nNote: You can click the Help link to know more details.\n14.1.4. Click the SAVE button.\nNote 1: If the details provided are +/- 20% from the auto-populated values, then cells would be highlighted in red for your\nreference and attention.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n57/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n58/190\nNote 2: From FY 2023-24 onwards, following screen will be displayed on the screen where table 4G1 will be visible for\ncapturing supplies reported by e-commerce operator. You can click the Help link to know more details.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n59/190\n14.1.5. Click the YES button.\n14.1.6. A confirmation message is displayed that \"Save request is accepted successfully\". Click the OK button\nNote: Starting from financial year 2024-25, the following note will be displayed. It mentions that if a taxpayer enters any value\nthat differs from the system-computed value, it will be highlighted in red as as a warning. This highlight will persist even after\nthe return is filed.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n60/190\nIn this case, the following warning message will be displayed on clicking the SAVE button.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n61/190",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 12",
+        "kind": "text",
+        "page": 56,
+        "page_end": 61
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0023",
+      "text": "GSTR-9 Manual > Section 12\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n61/190\nA confirmation message is displayed that \"Save request is accepted successfully\". Click the OK button\n14.1.7. Click the BACK TO GSTR-9 DASHBOARD button to go back to the Form GSTR-9 Dashboard page.\n14.1.8. You will be directed to the GSTR-9 Dashboard landing page and tile summary will be updated based on the details\nfilled up in Table Number 4N.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n62/190\nGo back to the main menu\n14.2. 5. Details of Outward supplies made during the financial year on which tax is not\npayable\n14.2.1. Click the 5. Details of Outward supplies made during the financial year on which tax is not payable tile to enter/\nview the summary of non-taxable outward supplies made during the financial year.\nNote: Details will be auto filled based on details uploaded by you in Form GSTR-1 and Form GSTR-3B during the said\nrelevant financial year.\n14.2.2. The 5. Details of Outward supplies made during the financial year on which tax is not payable page is\ndisplayed.\nNote: From FY 2023-24 onwards, following screen will be displayed on the screen where Table 5 C1 will be visible for\ncapturing supplies reported by e-commerce operator.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n63/190\n14.2.3. Enter the Taxable Value details.\n14.2.4. Click the SAVE button.\nNote 1: If the details provided are +/- 20% from the auto-populated values, then cells would be highlighted in red for your\nreference and attention.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n64/190\n14.2.5. Click the YES button.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n65/190",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 12",
+        "kind": "text",
+        "page": 61,
+        "page_end": 65
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0024",
+      "text": "GSTR-9 Manual > Section 12\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n65/190\n14.2.6. A confirmation message is displayed that \"Save request is accepted successfully\". Click the OK button\nNote: Starting from financial year 2024-25, the following note will be displayed. It mentions that if a taxpayer enters any value\nthat differs from the system-computed value, respective cell will be highlighted in red as a warning. This highlight will persist\neven after the return is filed.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n66/190\nIn this case, the following warning message will be displayed on clicking the SAVE button.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n67/190\nA confirmation message is displayed that \"Save request is accepted successfully\". Click the OK button.\n14.2.7. You will be directed to the GSTR-9 Dashboard landing page and tile summary will be updated based on the details\nfilled in Table Number 5(M).\nGo back to the main menu\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n68/190\n14.3. 6. Details of ITC availed during the financial year\n14.3.1. Click the 6. Details of ITC availed during the financial year tile to enter/ view the summary of ITC availed during the\nfinancial year.\nNote: Details will be auto filled based on the details provided by you in Form GSTR-3B for the relevant financial year.\n14.3.2. The 6. Details of ITC availed during the financial year page is displayed.\nNote: Table number 6A will be auto filled based on the Form GSTR-3B and the same is non editable.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n69/190\nGoods and Services Tax\nClick here to see this page in full context\nManual",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 12",
+        "kind": "text",
+        "page": 65,
+        "page_end": 70
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0025",
+      "text": "GSTR-9 Manual > Section 12\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n69/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n70/190\n14.3.3. Enter the Integrated Tax, Central Tax, State/UT Tax and Cess.\n14.3.4. Click the SAVE button.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n71/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n72/190\n14.3.5. A confirmation message is displayed that \"Save request is accepted successfully\". Click the OK button.\nNote 1: Starting from financial year 2024-25, two new fields (A1) and (A2) have been added in Table 6. Additionally, the labels\nfor fields (H), (J) and (M) have been revised. The equality check between CGST and SGST in the field (M) has also been\nremoved.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n73/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n74/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n75/190\nNote 2: Starting from financial year 2024-25, the following note will be displayed. It mentions that if a taxpayer enters any\nvalue that differs from the system-computed value, it will be highlighted in red as a warning. This highlight will persist even\nafter the return is filed.\nIn this case, the following warning message will be displayed on clicking the SAVE button.\nA confirmation message is displayed that \"Save request is accepted successfully\". Click the OK button.",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 12",
+        "kind": "text",
+        "page": 69,
+        "page_end": 76
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0026",
+      "text": "GSTR-9 Manual > Section 12\nIn this case, the following warning message will be displayed on clicking the SAVE button.\nA confirmation message is displayed that \"Save request is accepted successfully\". Click the OK button.\n14.3.6. Click the BACK TO GSTR-9 DASHBOARD button to go back to the Form GSTR-9 Dashboard page.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n76/190\n14.3.7. You will be directed to the GSTR-9 Dashboard landing page and tile summary will be updated based on the details\nfilled in Table Number 6(O).\nGo back to the main menu\n14.4. 7. Details of ITC reversed and Ineligible ITC for the financial year\n14.4.1. Click the 7. Details of ITC reversed and Ineligible ITC for the financial year tile to enter/ view the summary of ITC\nreversed or ineligible during the financial year.\n14.4.2. The 7. Details of ITC reversed and Ineligible ITC for the financial year page is displayed.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n77/190\n14.4.3. Enter the Integrated Tax, Central Tax, State/UT Tax and Cess.\n14.4.4. In case you want to add other reversals, enter the description for reversal and tax details.\n14.4.5. Click the Add button to add more rows, if required.\n14.4.6. Click the SAVE button.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n78/190\nNote: From financial year 2024-25 return period onwards, two new fields (A1 and A2) have been added in Table 7.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n79/190\n14.4.7. A confirmation message is displayed that \"Save request is accepted successfully\". Click the OK button.\n14.4.8. Click the BACK TO GSTR-9 DASHBOARD button to go back to the Form GSTR-9 Dashboard page.\n14.4.9. You will be directed to the GSTR-9 Dashboard landing page and tile summary will be updated based on the details\nfilled in Table Number 7(I).",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 12",
+        "kind": "text",
+        "page": 76,
+        "page_end": 80
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0027",
+      "text": "GSTR-9 Manual > Section 12\n14.4.9. You will be directed to the GSTR-9 Dashboard landing page and tile summary will be updated based on the details\nfilled in Table Number 7(I).\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n80/190\nGo back to the main menu\n14.5. 8. Other ITC related information\n14.5.1. Click the 8. Other ITC related information tile to enter/ view the ITC availed during the financial year.\nNote 1: Table number 8A will be auto filled based on the details auto populated in Form GSTR-2A and the same is non\neditable.\nNote 2: Table 8A will be auto-filled based on the details auto-populated in Form GSTR-2A and the same is non-editable. From\nFY 2023-24, Table number 8A will be auto-filled based on the details auto-populated in Form GSTR-2B and the same is non-\neditable.\n14.5.2. The 8. Other ITC related information page is displayed.\nNote: From FY 2023-24 onwards, Table number 8A will be auto-populated based on the Form GSTR-2B and the same is non-\neditable.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n81/190\n14.5.3. Enter the Integrated Tax, Central Tax, State/UT Tax and Cess details in row C, E, F & G of the table.\n14.5.4. Click the SAVE button.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n82/190\nNote: From FY 2023-24 onwards, following screen will display.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n83/190\nNote: From financial year 2024-25 return period onwards, a new field H1 has been introduced in Table 8, along with label\nupdates for fields (B), (H), and (I).\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n84/190",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 12",
+        "kind": "text",
+        "page": 80,
+        "page_end": 84
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0028",
+      "text": "GSTR-9 Manual > Section 12\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n84/190\n14.5.5. A confirmation message is displayed that \"Save request is accepted successfully\". Click the OK button.\n14.5.6. Click the BACK TO GSTR-9 DASHBOARD button to go back to the Form GSTR-9 Dashboard page.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n85/190\n14.5.7. You will be directed to the GSTR-9 Dashboard landing page and tile summary will be updated based on the details\nfilled in Table Number 8(A).\nGo back to the main menu\n14.6. 9. Details of tax paid as declared in returns filed during the financial year\n14.6.1. Click the 9. Details of tax paid as declared in returns filed during the financial year tile to enter/ view the tax\n(including Interest, Late Fee, Penalty & Others) paid during the financial year.\n14.6.2. The 9. Details of tax paid as declared in returns filed during the financial year page is displayed.\nNote: Complete Table number 9 will be auto filled based on the details provided by you in Form GSTR-3B for the relevant\nfinancial year. Paid through Cash and Paid through Cash columns are non-editable.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n86/190\n14.6.3. Enter the Tax Payable for Integrated Tax, Central Tax, State/UT Tax, Cess, Interest, Late Fees, Penalty and others.\n14.6.4. Click the SAVE button.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n87/190\nNote 1: Starting from financial year 2024-25, the following screen will be displayed, reflecting revised notes and two new\ncolumns, Total Tax Paid (₹) and Difference between Tax Payable and Paid (₹).\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n88/190",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 12",
+        "kind": "text",
+        "page": 84,
+        "page_end": 88
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0029",
+      "text": "GSTR-9 Manual > Section 12\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n88/190\nNote 2: Starting from financial year 2024-25, the following note will be displayed. It mentions that if a taxpayer enters any\nvalue that differs from the system-computed value, respective cell will be highlighted in red as a warning. This highlight will\npersist even after the return is filed.\nIn this case, the following warning message will be displayed on clicking the SAVE button.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n89/190\n14.6.5. A confirmation message is displayed that \"Save request is accepted successfully\". Click the OK button.\n14.6.6. Click the BACK TO GSTR-9 DASHBOARD button to go back to the Form GSTR-9 Dashboard page.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n90/190\n14.6.7. You will be directed to the GSTR-9 Dashboard landing page and tile summary will be updated based on the details\nfilled in Table Number 9.\nGo back to the main menu\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n91/190\n14.7. 10,11,12&13 Particulars of the transactions for the financial year declared in\nreturns of the next financial year till the specified period\n14.7.1. Click the 10,11,12 &13 Particulars of the transactions for the financial year declared in returns of the next\nfinancial year till the specified period tile to enter/ view the summary of transactions reported in next financial year.\n14.7.2. The 10,11,12&13 Particulars of the transactions for the financial year declared in returns of the next financial\nyear till specified period page is displayed.\n14.7.3. Enter the Taxable Value, Integrated Tax, Central Tax, State/UT Tax and Cess in the relevant rows of the table.\n14.7.4. Click the SAVE button.\nGoods and Services Tax\nClick here to see this page in full context\nManual",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 12",
+        "kind": "text",
+        "page": 88,
+        "page_end": 92
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0030",
+      "text": "GSTR-9 Manual > Section 12\n14.7.4. Click the SAVE button.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n92/190\nNote: Starting from financial year 2024-25, the following screen will be displayed with some label changes in fields 10, 11, 12\n& 13.\n14.7.5. A confirmation message is displayed that \"Save request is accepted successfully\". Click the OK button.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n93/190\n14.7.6. Click the BACK TO GSTR-9 DASHBOARD button to go back to the Form GSTR-9 Dashboard page.\n14.7.7. You will be directed to the GSTR-9 Dashboard landing page and tile summary will be updated based on the details\nfilled in the respective tile.\nGo back to the main menu\n14.8. 14. Differential tax paid on account of declaration in table no. 10 & 11\n14.8.1. Click the 14. Differential tax paid on account of declaration in table no. 10 & 11 tile to enter/ view the total tax paid\non transactions reported in next financial year.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n94/190\n14.8.2. The 14. Differential tax paid on account of declaration in table no. 10 & 11 page is displayed.\n14.8.3. Enter the Payable and paid amount details.\n14.8.4. Click the SAVE button.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n95/190\nNote: Starting from financial year 2024-25, a new column of Difference (₹) has been introduced in Table 14.\n14.8.5. A confirmation message is displayed that \"Save request is accepted successfully\". Click the OK button.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n96/190\n14.8.6. Click the BACK TO GSTR-9 DASHBOARD button to go back to the Form GSTR-9 Dashboard page.",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 12",
+        "kind": "text",
+        "page": 92,
+        "page_end": 97
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0031",
+      "text": "GSTR-9 Manual > Section 12\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n96/190\n14.8.6. Click the BACK TO GSTR-9 DASHBOARD button to go back to the Form GSTR-9 Dashboard page.\n14.8.7. You will be directed to the GSTR-9 Dashboard landing page and tile summary will be updated based on the details\nfilled in the respective tile.\nGo back to the main menu\n14.9. 15. Particulars of Demands and Refunds\n14.9.1. Click the 15. Particulars of Demands and Refunds tile to enter/ view particulars of demands and refunds during the\nfinancial year.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n97/190\n14.9.2. The 15. Particulars of Demands and Refunds page is displayed.\n14.9.3. Enter the tax details.\n14.9.4. Click the SAVE button.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n98/190\n14.9.5. A confirmation message is displayed that \"Save request is accepted successfully\". Click the OK button.\n14.9.6. Click the BACK TO GSTR-9 DASHBOARD button to go back to the Form GSTR-9 Dashboard page.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n99/190\n14.9.7. You will be directed to the GSTR-9 Dashboard landing page and tile summary will be updated based on the details\nfilled in the respective tile.\nGo back to the main menu\n14.10. 16. Information on supplies received from composition taxpayers, deemed\nsupply under section 143 and goods sent on approval basis\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n100/190\n14.10.1. Click the 16. Information on supplies received from composition taxpayers, deemed supply under section 143\nand goods sent on approval basis tile to enter/ view the summary of supplies received from Composition taxpayers,\ndeemed supply by job worker and goods sent on approval basis.",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 12",
+        "kind": "text",
+        "page": 96,
+        "page_end": 101
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0032",
+      "text": "GSTR-9 Manual > Section 12\nand goods sent on approval basis tile to enter/ view the summary of supplies received from Composition taxpayers,\ndeemed supply by job worker and goods sent on approval basis.\n14.10.2. The 16. Information on supplies received from composition taxpayers, deemed supply under section 143 and\ngoods sent on approval basis page is displayed.\n14.10.3. Enter the taxable value and tax details.\n14.10.4. Click the SAVE button.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n101/190\n14.10.5. A confirmation message is displayed that \"Save request is accepted successfully\". Click the OK button.\n14.10.6. Click the BACK TO GSTR-9 DASHBOARD button to go back to the Form GSTR-9 Dashboard page.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n102/190\n14.10.7. You will be directed to the GSTR-9 Dashboard landing page and tile summary will be updated based on the details\nfilled in the respective tile.\nGo back to the main menu\n14.11. 17. HSN wise summary of Outward Supplies\n14.11.1. Click the 17. HSN wise summary of Outward Supplies tile to enter/ view HSN wise summary of outward supplies\nmade during the financial year.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n103/190\nNote: When a taxpayer enters more than 500 records in Table 17, the system does not display these records in the online\ninterface due to data volume limitations. To view or modify the complete dataset, the taxpayer must generate the JSON file\nfrom the portal and import it into the GSTR-9 Offline Utility.\nTo assist taxpayers in accessing and editing such records through the Offline Utility, the following informational message will\nbe displayed on the GSTR-9 Dashboard:\n14.11.2. The 17. HSN wise summary of Outward Supplies page is displayed.\nNote: You can proceed without reporting HSN code if nil liability is reported.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 12",
+        "kind": "text",
+        "page": 101,
+        "page_end": 104
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0033",
+      "text": "GSTR-9 Manual > Section 12\nNote: You can proceed without reporting HSN code if nil liability is reported.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n104/190\n14.11.3. (a) If the taxpayer had aggregate turnover upto Rs. 5 cr in the preceding financial year, the drop-down list will show\neither 4-digit, 6-digit or 8-digit HSN values.\n14.11.3. (b) If the taxpayer had more than Rs. 5-crore aggregate turnover in the preceding financial year, the drop-down list\nwill show either 6-digit or 8-digit HSN values.\nNote: If a taxpayer had a turnover of more than Rs. 5 crores in previous financial year and has nil liability in the current\nfinancial year, then Table-17 will be non-mandatory for that taxpayer in current financial year. This will be applicable from\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n105/190\nfinancial year 2021-22.\n14.11.4. In the UQC field, select UQC. For supply related to services, ‘OTH-Others’ may be selected from the dropdown.\n14.11.5. In the Total Quantity field, enter the quantity. For supply related to services, report ‘zero’.\n14.11.6. In the Total Taxable Value field, enter the Total Taxable Value of the outward supply.\n14.11.7. Select whether supply is applicable for concessional rate of tax.\n14.11.8. Select the Rate of tax from the drop-down list.\n14.11.9. Enter the Central TAX, Integrated Tax, State/UT Tax and CESS amount.\nNote: You can enter negative values in Total Taxable Value, Integrated Tax, Central Tax, State/UT Tax and Cess, Total\nQuantity, if required.\n14.11.10. Click the ADD button.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n106/190\nNote 1: A warning message will be displayed on screen if taxpayer enters different amounts in CGST and SGST fields while\nadding a new record or editing the auto populated records.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 12",
+        "kind": "text",
+        "page": 104,
+        "page_end": 107
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0034",
+      "text": "GSTR-9 Manual > Section 12\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n107/190\nNote 2: Starting from financial year 2024-25, the following screen will be displayed for Goods. The checkbox for opting for the\nconcessional rate of tax has been removed from Table 17.\nNote 3: Similarly, starting from financial year 2024-25, the following screen will be displayed for Services. The checkbox for\nopting for the concessional rate of tax has been removed from Table 17.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n108/190\n14.11.11. The HSN details are added. You can click the ADD/ DELETE button to add or delete the details.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n109/190\nNote: You can delete multiple records by using DELETE button.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n110/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n111/190\n14.11.12. Similarly, add other details and click the SAVE button.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n112/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n113/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n114/190",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 12",
+        "kind": "text",
+        "page": 107,
+        "page_end": 114
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0035",
+      "text": "GSTR-9 Manual > Section 12\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n114/190\n14.11.13. A confirmation message is displayed that \"Save request is accepted successfully\".\n14.11.14. Click the BACK TO GSTR-9 DASHBOARD button to go back to the Form GSTR-9 Dashboard page.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n115/190\n14.11.15. You will be directed to the GSTR-9 Dashboard landing page and tile summary will be updated based on the details\nfilled in the respective tile.\nGo back to the main menu\n14.12. 18. HSN wise summary of Inward Supplies\n14.12.1. Click the 18. HSN wise summary of Inward Supplies tile to enter/ view HSN wise summary of inward supplies\nreceived during the financial year.\nNote: When a taxpayer enters more than 500 records in Table 18, the system does not display these records in the online\ninterface due to data volume limitations. To view or modify the complete dataset, the taxpayer must generate the JSON file\nfrom the portal and import it into the GSTR-9 Offline Utility.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n116/190\nTo assist taxpayers in accessing and editing such records through the Offline Utility, the following informational message will\nbe displayed on the GSTR-9 Dashboard:\n14.12.2. The 18. HSN wise summary of Inward Supplies page is displayed.\nNote: You can proceed without reporting HSN code if nil liability is reported.\n14.12.3. In the HSN field, enter the applicable provision of reporting HSN or Service Classification Code of the inward\nsupplied.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n117/190\n14.12.4. In the UQC field, select UQC. For supply related to services, ‘OTH-Others’ may be selected from the dropdown.\n14.12.5. In the Total Quantity field, enter the quantity. For supply related to services, report ‘zero’.",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 12",
+        "kind": "text",
+        "page": 114,
+        "page_end": 118
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0036",
+      "text": "GSTR-9 Manual > Section 12\n14.12.5. In the Total Quantity field, enter the quantity. For supply related to services, report ‘zero’.\n14.12.6. In the Total Taxable Value field, enter the Total Taxable Value of the inward supply.\n14.12.7. Select whether supply is applicable for concessional rate of tax.\n14.12.8. Select the Rate of tax from the drop-down list.\n14.12.9. Enter the Central TAX, Integrated Tax, State/UT Tax and CESS amount.\nNote: You can enter negative values in Total Taxable Value, Integrated Tax, Central Tax, State/UT Tax and Cess, Total\nQuantity, if required.\n14.12.10. Click the ADD button.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n118/190\nNote 1: An error message will be displayed on screen if sum of reported tax amount is beyond tolerance limit i.e. Rs. 10.\nNote 2: Starting from financial year 2024-25, the following screen will be displayed for Goods. The checkbox for opting for the\nconcessional rate of tax has been removed from Table 18.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n119/190\nNote 3: Similarly, starting from financial year 2024-25, the following screen will be displayed for Services. The checkbox for\nopting for the concessional rate of tax has been removed from Table 18.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n120/190\n14.12.11. The HSN details are added. You can click the ADD/ DELETE button to add or delete the details.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n121/190\nNote: Starting from financial year 2024-25, in case of any duplicate entry found, the following error message will be displayed\nfor Goods.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 12",
+        "kind": "text",
+        "page": 118,
+        "page_end": 122
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0037",
+      "text": "GSTR-9 Manual > Section 12\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n122/190\nNote 2: Similarly, starting from financial year 2024-25, in case of any duplicate entry found, the following error message will be\ndisplayed for Services.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n123/190\n14.12.12. Similarly, add other details and click the SAVE button.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n124/190\n14.12.13. A confirmation message is displayed that \"Save request is accepted successfully\".\n14.12.14. Click the BACK TO GSTR-9 DASHBOARD button to go back to the Form GSTR-9 Dashboard page.\n14.12.15. You will be directed to the GSTR-9 Dashboard landing page and tile summary will be updated based on the details\nfilled in the respective tile.\nGo back to the main menu\nD. Preview Form GSTR-9 Summary\nOnce you have entered all details, click the relevant PREVIEW DRAFT GSTR9 (PDF) or (EXCEL) button. This will download\nthe draft Summary page of Form GSTR-9 for your review. It is recommended that you download this Summary page and\nreview the summary of entries made in different sections carefully before computing liabilities.\nClick on the links below to know more:\n15.1. Preview Form GSTR-9 (PDF)\n15.2. Preview Form GSTR-9 (Excel)\n15.1. Preview Form GSTR-9 (PDF)\n15.1.1. Once you have entered all details, click the PREVIEW DRAFT GSTR9 (PDF) button. This button will download the\ndraft Summary page of Form GSTR-9 for your review in PDF format. It is recommended that you download this Summary\npage and review the summary of entries made in different sections carefully before computing liabilities. The PDF file\ngenerated would bear watermark of draft as the details are yet to be filed by you.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n125/190\nGoods and Services Tax",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 12",
+        "kind": "text",
+        "page": 122,
+        "page_end": 126
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0038",
+      "text": "GSTR-9 Manual > Section 12\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n125/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n126/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n127/190\n15.1.2. The system computed Form GSTR-9 in PDF format is displayed.\nNote 1: You can make changes to Form GSTR-9, if needed after review.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n128/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n129/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n130/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n131/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n132/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n133/190\nNote 2: From FY 2023-24 onwards, following preview PDF will be downloaded in the system.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n134/190\nGoods and Services Tax\nClick here to see this page in full context\nManual",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 12",
+        "kind": "text",
+        "page": 125,
+        "page_end": 135
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0039",
+      "text": "GSTR-9 Manual > Section 12\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n134/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n135/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n136/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n137/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n138/190\nFor financial year 2024-25, the following PDF will be displayed.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n139/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n140/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n141/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n142/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n143/190\nFor financial year 2025-26, the following PDF will be displayed.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n144/190\nGoods and Services Tax",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 12",
+        "kind": "text",
+        "page": 134,
+        "page_end": 145
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0040",
+      "text": "GSTR-9 Manual > Section 12\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n144/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n145/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n146/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n147/190\nGo back to the main menu\n15.2. Preview Form GSTR-9 (Excel)\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n148/190\n15.2.1. Once you have entered all details, you can click the PREVIEW DRAFT GSTR9 (Excel) button. This button will\ndownload the draft Summary page of Form GSTR-9 for your review in excel format. It is recommended that you download this\nSummary page and review the summary of entries made in different sections carefully before computing liabilities.\nNote: Once you click the PREVIEW DRAFT GSTR9 (Excel) button, a link \"click here to download Excel - File\" will be created\nbelow the button.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n149/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n150/190\n15.2.2. Once the file is downloaded, click on the link available below the PREVIEW DRAFT GSTR-9 (EXCEL) button. To\ngenerate the latest file, click on the PREVIEW DRAFT GSTR-9 (EXCEL) button again.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n151/190",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 12",
+        "kind": "text",
+        "page": 144,
+        "page_end": 151
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0041",
+      "text": "GSTR-9 Manual > Section 12\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n151/190\n15.2.3. The zip file is downloaded.\n15.2.4. Extract the Zip file.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n152/190\n15.2.5. Open the excel file to view Form GSTR-9.\n15.2.6. Form GSTR-9 is downloaded in excel format.\nNote 1: You can make changes to Form GSTR-9 online on the GST Portal, if needed, after review of details in Form GSTR-\n9 in downloaded excel format.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n153/190\nNote 2: From FY 2023-24 onwards following excel file will be downloaded in the system.\nGo back to the main menu\nE. Compute Liabilities and Pay Late Fees (if any)",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 12",
+        "kind": "text",
+        "page": 151,
+        "page_end": 154
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0042",
+      "text": "GSTR-9 Manual > Section 12\n|  | Start | ing from financial year 2024-25: anuGaolods and Services Tax Click here to see this page in full context |\n| --- | --- | --- |\n|  | M |  |",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 12",
+        "kind": "table",
+        "page": 24,
+        "page_end": 24
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0043",
+      "text": "GSTR-9 Manual > Section 12\n|  |  | anuGaolods and Services Tax Click here to see this page in full context |  |\n| --- | --- | --- | --- |\n|  | M | anuGaolods and Services Tax Click here to see this page in full context |  |",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 12",
+        "kind": "table",
+        "page": 62,
+        "page_end": 62
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0044",
+      "text": "GSTR-9 Manual > Section 12\n|  |  | anuGaolods and Services Tax Click here to see this page in full context |  |\n| --- | --- | --- | --- |\n|  | M | anuGaolods and Services Tax Click here to see this page in full context |  |",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 12",
+        "kind": "table",
+        "page": 116,
+        "page_end": 116
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0045",
+      "text": "GSTR-9 Manual > Section 16\n16. Click the COMPUTE LIABILITIES button for computation of late fees (if any).\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n154/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n155/190\nNote:",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 16",
+        "kind": "text",
+        "page": 154,
+        "page_end": 156
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0046",
+      "text": "GSTR-9 Manual > Section 1\n1. After COMPUTE LIABILITIES button is clicked, details provided in various tables are processed on the GST Portal at the\nback end and Late fee liabilities, if any, are computed. Late fee is calculated, if there is delay in filing of annual return beyond\ndue date.",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 1",
+        "kind": "text",
+        "page": 156,
+        "page_end": 156
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0047",
+      "text": "GSTR-9 Manual > Section 2\n2. In case, records (or data as submitted while filing Form GSTR 9) are processed with error or are under processing at the\nback end, a warning message is displayed. If records are still under processing, wait for processing to be completed at the\nback end. For records which are processed with error, go back and take action on those records for making corrections.",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 2",
+        "kind": "text",
+        "page": 156,
+        "page_end": 156
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0048",
+      "text": "GSTR-9 Manual > Section 17\n17. A message is displayed on top page of the screen that \"Compute Liabilities request has been received. Please check the\nstatus after sometime\". Click the Refresh button.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n156/190",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 17",
+        "kind": "text",
+        "page": 156,
+        "page_end": 156
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0049",
+      "text": "GSTR-9 Manual > Section 18\n18. Once the status of Form GSTR-9 is Ready to File and liabilities are calculated, 19. Late fee payable and paid tile gets\nenabled.",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 18",
+        "kind": "text",
+        "page": 157,
+        "page_end": 157
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0050",
+      "text": "GSTR-9 Manual > Section 19\n19. Click the 19. Late fee payable and paid tile or on \"Proceed to File\" button.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n157/190",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 19",
+        "kind": "text",
+        "page": 157,
+        "page_end": 157
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0051",
+      "text": "GSTR-9 Manual > Section 20\n20. The Late fee payable and paid page is displayed.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n158/190\n21.1. Available cash balance as on date in Electronic Cash Ledger is shown to the taxpayer in \"Cash Ledger Balance\" table.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n159/190\n21.2 (a). Scenario 1: If available cash balance in Electronic Cash Ledger is less than the amount required to offset the\nliabilities\ni. If available cash balance in Electronic Cash Ledger is less than the amount required to offset the liabilities, then additional\ncash required to be paid by taxpayer is shown in the \"Additional Cash Required\" column. You may create challan for the\nadditional cash directly by clicking on the CREATE CHALLAN button.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n160/190\nii. The Create Challan page is displayed.\nNote: Click here to know how to generate challan.",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 20",
+        "kind": "text",
+        "page": 158,
+        "page_end": 161
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0052",
+      "text": "GSTR-9 Manual > Section 20\n21.2 (b). Scenario 2: If available cash balance in Electronic cash ledger is more than the amount required to offset the\nliabilities\ni. If available cash balance in Electronic Cash Ledger is more than the amount required to offset the liabilities, no additional\ncash is required for paying liability. You can preview and then file Form GSTR-9, as explained in below steps.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n161/190\nGo back to the main menu\nF. Preview Draft Form GSTR-9\n22.1. Preview Draft Form GSTR-9 in PDF Format\n22.2. Preview Draft Form GSTR-9 in Excel Format\n23.1. Preview Draft Form GSTR-9 in PDF Format\n22.1.1. Click the PREVIEW DRAFT GSTR-9 (PDF) to download the Form GSTR-9 in PDF format. It is recommended that you\ndownload this Summary page and review the summary of entries made in different sections carefully before filing Form\nGSTR-9.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n162/190\n22.1.2. Form GSTR-9 is downloaded in PDF format.\nNote: You can make changes to Form GSTR-9, if needed after review.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n163/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n164/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n165/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n166/190\n22.2. Preview Draft Form GSTR-9 in Excel Format\n22.2.1. Click the PREVIEW DRAFT GSTR-9 (EXCEL) to download the Form GSTR-9 in excel format. It is recommended that",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 20",
+        "kind": "text",
+        "page": 161,
+        "page_end": 167
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0053",
+      "text": "GSTR-9 Manual > Section 20\n166/190\n22.2. Preview Draft Form GSTR-9 in Excel Format\n22.2.1. Click the PREVIEW DRAFT GSTR-9 (EXCEL) to download the Form GSTR-9 in excel format. It is recommended that\nyou download this Summary page and review the summary of entries made in different sections carefully before filing Form\nGSTR-9.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n167/190\nNote: You can make changes to Form GSTR-9 online on the GST Portal, if needed, after review of details in Form GSTR-9\nin downloaded excel format.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n168/190\n22.2.2. Once the file is downloaded, click on the link available below the PREVIEW DRAFT GSTR-9 (EXCEL) button. Follow\nthe steps as explained earlier to extract the zip file and open the downloaded excel file.\nNote: To view the same file, you can click the link available below the PREVIEW DRAFT GSTR-9 (EXCEL) button. To\ngenerate the latest file, click on the PREVIEW DRAFT GSTR-9 (EXCEL) button again.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n169/190\nGo back to the main menu\nG. File Form GSTR-9 with DSC/ EVC",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 20",
+        "kind": "text",
+        "page": 166,
+        "page_end": 170
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0054",
+      "text": "GSTR-9 Manual > Section 23\n23. Select the Declaration checkbox.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n170/190",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 23",
+        "kind": "text",
+        "page": 170,
+        "page_end": 170
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0055",
+      "text": "GSTR-9 Manual > Section 24\n24. Select the Authorized Signatory from the drop-down list.",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 24",
+        "kind": "text",
+        "page": 171,
+        "page_end": 171
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0056",
+      "text": "GSTR-9 Manual > Section 25\n25. Click the FILE GSTR-9 button.\nNote:\nFile button gets enabled only if you have-\nNo ‘Additional cash (which) is required’ to pay for late fees, if any.\nClicked on ‘Preview Draft GSTR-9 PDF’ button to review the details entered.\nClicked on declaration check box and have selected authorized signatory details from the drop-down list.\nNote: Once Form GSTR-9 is filed, you cannot make any changes.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n171/190",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 25",
+        "kind": "text",
+        "page": 171,
+        "page_end": 171
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0057",
+      "text": "GSTR-9 Manual > Section 26\n26. Click the YES button.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n172/190",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 26",
+        "kind": "text",
+        "page": 172,
+        "page_end": 172
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0058",
+      "text": "GSTR-9 Manual > Section 27\n27. The Submit Application page is displayed. Click the FILE WITH DSC or FILE WITH EVC button.\n28.1. FILE WITH DSC:\na. Select the certificate and click the SIGN button.\n28.2. FILE WITH EVC:\na. Enter the OTP sent on email and mobile number of the Authorized Signatory registered at the GST Portal and click the\nVALIDATE OTP button.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n173/190",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 27",
+        "kind": "text",
+        "page": 173,
+        "page_end": 173
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0059",
+      "text": "GSTR-9 Manual > Section 29\n29. The success message is displayed and ARN is displayed. Status of the Form GSTR-9 return changes to “Filed”.\nAfter Form GSTR-9 is filed:\nARN is generated on successful filing of the return in Form GSTR-9.\nAn SMS and an email is sent to the taxpayer on his registered mobile and email id.\nElectronic Cash ledger and Electronic Liability Register Part-I will get updated on successful set-off of liabilities (Late\nfee only).\nFiled form GSTR-9 will be available for view/download in PDF and Excel format.",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 29",
+        "kind": "text",
+        "page": 174,
+        "page_end": 174
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0060",
+      "text": "GSTR-9 Manual > Section 30\n30. Message will be displayed to directly navigate to Form DRC-03, to pay additional liabilities, if any declared in Form GSTR-\n9.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n174/190\n30.1. Form GST DRC-03 page is displayed.\nClick here to know more about Form GST DRC-03.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n175/190",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 30",
+        "kind": "text",
+        "page": 174,
+        "page_end": 175
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0061",
+      "text": "GSTR-9 Manual > Section 31\n31. Click the DOWNLOADED GSTR-9 (EXCEL) to download the file Form GSTR-9 in excel format.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n176/190",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 31",
+        "kind": "text",
+        "page": 176,
+        "page_end": 176
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0062",
+      "text": "GSTR-9 Manual > Section 32\n32. Once the file is downloaded, click on the link available below the DOWNLOADED GSTR-9 (EXCEL) button. To generate\nthe latest file, click on the download button again.",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 32",
+        "kind": "text",
+        "page": 177,
+        "page_end": 177
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0063",
+      "text": "GSTR-9 Manual > Section 33\n33. Click the BACK button to go back to GSTR-9 page.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n177/190",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 33",
+        "kind": "text",
+        "page": 177,
+        "page_end": 177
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0064",
+      "text": "GSTR-9 Manual > Section 34\n34. Click the DOWNLOAD GSTR-9 DETAILS (PDF) to download the filed Form GSTR-9 in PDF format.\nNote: Additional liability not reported earlier at the time of filing Form GSTR-3B, which is declared in Form GSTR-9 are\nrequired to be paid through Form GST DRC-03.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n178/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n179/190",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 34",
+        "kind": "text",
+        "page": 178,
+        "page_end": 179
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0065",
+      "text": "GSTR-9 Manual > Section 35\n35. Filed Form GSTR-9 is downloaded in PDF format.\nNote: From FY 2023-24 onwards, following Form GSTR-9 filed PDF will be downloaded in the system.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n180/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n181/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n182/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n183/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n184/190\nNote: From FY 2025-26 onwards, following Form GSTR-9 filed PDF will be downloaded in the system.\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n185/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n186/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n187/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n188/190\nGo back to the main menu\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 35",
+        "kind": "text",
+        "page": 180,
+        "page_end": 189
+      }
+    },
+    {
+      "chunk_id": "guide/gstr9_manual.pdf#0066",
+      "text": "GSTR-9 Manual > Section 35\n188/190\nGo back to the main menu\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n189/190\nGoods and Services Tax\nClick here to see this page in full context\nManual\nClick here to see this page in full context\n11/30/26, 6:20 PM\nManual\nhttps://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm\n190/190",
+      "metadata": {
+        "doc_id": "guide/gstr9_manual.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-9 Manual",
+        "topic": "GSTR-9 annual return manual",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm",
+        "section": "Section 35",
+        "kind": "text",
+        "page": 188,
+        "page_end": 190
+      }
+    }
+  ]
+}

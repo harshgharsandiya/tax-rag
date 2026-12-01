@@ -1,0 +1,402 @@
+{
+  "doc_id": "faq/faq_gst_trader.pdf",
+  "doc_type": "faq",
+  "doc_name": "GST for Traders FAQs",
+  "date": null,
+  "topic": "GST FAQs for Traders",
+  "source_url": "https://www.gstcouncil.gov.in/faq",
+  "num_pages": 11,
+  "num_chunks": 26,
+  "chunks": [
+    {
+      "chunk_id": "faq/faq_gst_trader.pdf#0000",
+      "text": "GST for Traders FAQs > Intro\nGST: Frequently Asked Questions(FAQs) for Traders\nQ 1.\nHow will GST benefit the Trading Community?\nAns.\nUnder GST, a trader would be entitled to avail input tax credit paid on their domestic\nprocurements of goods and services unlike the present indirect tax regime. Presently, a\nsignificant portion of indirect taxes namely Central Excise and Service Tax form part of the\ncost component for a trader. This will not be the case under GST. He will now be able to take\ncredit of all taxes paid by him.\nIn respect of imports, the landed cost is expected to reduce significantly under GST. Hence, the\ntraders will gain significantly in terms of input tax credit on their operating expenses thereby\ndecreasing their operating costs.\nCST which was non-creditable has been subsumed in GST. This will be a huge benefit for the\ntraders. Entry tax has also been subsumed in GST. Removal of CST and entry tax shall\nimmensely benefit the traders. Traders will be able to sell their goods to farthest areas.\nQ 2.\nWill all traders necessarily have to register under GST?\nAns.\nA trader dealing only in exempted goods or where his turnover is below Rs.20 Lakhs in\nthe financial year (but not engaged in inter-State supplies) is not required to register under\nGST.\nQ 3.\nAre monthly returns required to be filed by a trader not opting to pay tax\nunder the composition scheme?\nAns. Traders not opting to pay tax under composition scheme need to file returns on a\nmonthly basis. Form GSTR-1 is to be filled for outward supplies made by the trader (made in\nthe month for which return is being filed) by the 10th of the next month. Other parts of the\nreturn Form GSTR-2 and Form GSTR-3 are auto populated and only needs to be verified and\nsubmitted by the 15th and the 20th of the next month respectively.\nQ 4.\nWhat is the basic information that needs to be furnished in Form GSTR-1?\nAns. The details to be entered in the return of outward supplies Form GSTR-1, made by the\ntrader depends upon the nature of supplies made. The provisions are as follows:\ni) intra-State supplies to consumers (B2C supplies) - tax-rate wise summary;\nii) inter-State supplies to consumers (B2C supplies) of value up to Rs. 2.5 lakhs - State-wise\nand tax-rate wise summary;\niii) inter-State supplies to consumers (B2C supplies) of value above Rs. 2.5 lakhs - specified\ninvoice wise details;\niv) supplies to resellers (B2B) – specified invoice wise details.\nQ 5.\nUnder GST, will traders be required to declare their IEC at the time of imports\nand exports?\nAns.\nFor the time being both GSTIN and IEC have to be declared. But over a period of time,\ntraders need to declare only their GSTIN instead of IEC at the time of imports and exports.\nQ 6.\nCan traders get the credit of IGST paid at the time of imports for discharging\ntheir domestic liabilities under GST? If yes, how?\nAns.\nYes. Under GST, traders will be on par with manufacturers. IGST paid at the time of\nimport will be available as credit which can be used for payment of taxes on further supplies.\nGSTIN would be used for the purpose of credit flow of IGST on import of goods and refund of\nIGST paid in case of export.\nQ 7.\nIs there any scheme for payment of taxes under GST for small traders?\nAns.\nYes. Composition levy is an alternative method of levy of tax designed for small\ntaxpayers whose turnover is up to Rs. 75 lakhs (Rs. 50 lakhs for special category States). The\nbasic objective is to bring simplicity and reduce cost of compliance for the small taxpayers.\nThe scheme is optional and is mainly for small traders, manufacturers and restaurants.\nQ 8.\nWhat is the eligibility category for opting for composition levy? Which are the\nSpecial Category States in which the turnover limit for Composition Levy for CGST\nand SGST purpose shall be Rs. 50 lakhs?\nAns.\nComposition scheme is a scheme for payment of GST available to small taxpayers\nwhose aggregate turnover in the preceding financial year did not cross Rs.75 Lakhs. In the\ncase of following 9 states, the limit of turnover is Rs.50 Lakhs in the preceding financial year:-\na) Arunachal Pradesh\nb) Assam\nc) Manipur\nd) Meghalaya\ne) Mizoram\nf) Nagaland\ng) Sikkim\nh) Tripura and\ni) Himachal Pradesh\nQ 9.\nWhat is the rate of tax under Composition levy?\nAns.\nThe rate for traders shall be 1% (0.5% CGST plus 0.5% SGST) of the turnover in the\nstate.",
+      "metadata": {
+        "doc_id": "faq/faq_gst_trader.pdf",
+        "doc_type": "faq",
+        "doc_name": "GST for Traders FAQs",
+        "topic": "GST FAQs for Traders",
+        "source_url": "https://www.gstcouncil.gov.in/faq",
+        "section": "Intro",
+        "kind": "preamble",
+        "page": 1,
+        "page_end": 3
+      }
+    },
+    {
+      "chunk_id": "faq/faq_gst_trader.pdf#0001",
+      "text": "GST for Traders FAQs > Q10\nQ 10. Who are the persons(traders) not eligible for composition scheme?\nAns.\nFollowing persons will not be allowed to opt for composition scheme:\na)\nsupplier of services (except restaurants)\nb)\na person engaged in making any supply of goods which are not leviable to tax under\nthis Act;\nc)\na person engaged in making any inter-State outward supplies of goods;\nd)\na supplier making any supply of goods through an electronic commerce operator who\nis required to collect tax at source under section 52; and\nThus from traders’ point of view, he should be selling the goods with in a state. In case\nhe supplies to other states, he shall not be eligible for the scheme. The traders should\nnot be supplying through E commerce operator in which case he will have to\ncompulsorily register. Further in case a trader is supplying exempted goods, he need\nnot register. It is also important to note that the trader can procure the goods from\noutside the State and yet he would be eligible for availing the composition scheme.",
+      "metadata": {
+        "doc_id": "faq/faq_gst_trader.pdf",
+        "doc_type": "faq",
+        "doc_name": "GST for Traders FAQs",
+        "topic": "GST FAQs for Traders",
+        "source_url": "https://www.gstcouncil.gov.in/faq",
+        "section": "Q10",
+        "kind": "text",
+        "page": 3,
+        "page_end": 3
+      }
+    },
+    {
+      "chunk_id": "faq/faq_gst_trader.pdf#0002",
+      "text": "GST for Traders FAQs > Q11\nQ 11. When will a trader have to pay tax?\nAns.\nA trader, if registered under GST, will have to pay tax on monthly basis on or before\n20th of the succeeding month.\nA person who has opted for composition levy will have to pay tax on quarterly basis on\nor before 18th of the month succeeding the quarter relating to supplies.",
+      "metadata": {
+        "doc_id": "faq/faq_gst_trader.pdf",
+        "doc_type": "faq",
+        "doc_name": "GST for Traders FAQs",
+        "topic": "GST FAQs for Traders",
+        "source_url": "https://www.gstcouncil.gov.in/faq",
+        "section": "Q11",
+        "kind": "text",
+        "page": 3,
+        "page_end": 3
+      }
+    },
+    {
+      "chunk_id": "faq/faq_gst_trader.pdf#0003",
+      "text": "GST for Traders FAQs > Q12\nQ 12. A person availing composition scheme during a financial year crosses the\nturnover of Rs.75 Lakhs/Rs. 50 Lakhs during the course of the year i.e. say he\ncrosses the turnover of Rs.75 Lakhs/Rs. 50 Lakhs in December? Will he be\nallowed to pay tax under composition scheme for the remainder of the year i.e.\ntill 31st March?\nAns.\nNo. The option availed shall lapse from the day on which his aggregate turnover\nduring the financial year exceeds Rs. 75 Lakhs/50 Lakhs. Once he crosses the\nthreshold, he shall file an intimation for withdrawal from the scheme in FORM GST\nCMP-04 within seven days of the occurrence of such event.\nEvery person who has furnished such an intimation, may electronically furnish at the\ncommon portal, a statement in FORM GST ITC-01 containing details of the stock of\ninputs and inputs contained in semi-finished or finished goods held in stock as well as\nthe capital goods held by him on the date on which the option is withdrawn, within a\nperiod of thirty days from the date from which the option is withdrawn.",
+      "metadata": {
+        "doc_id": "faq/faq_gst_trader.pdf",
+        "doc_type": "faq",
+        "doc_name": "GST for Traders FAQs",
+        "topic": "GST FAQs for Traders",
+        "source_url": "https://www.gstcouncil.gov.in/faq",
+        "section": "Q12",
+        "kind": "text",
+        "page": 3,
+        "page_end": 4
+      }
+    },
+    {
+      "chunk_id": "faq/faq_gst_trader.pdf#0004",
+      "text": "GST for Traders FAQs > Q13\nQ 13. How will aggregate turnover be computed for the purpose of composition?\nAns.\nIt will be computed on the basis of turnover on all India basis. “Aggregate turnover”\nmeans the aggregate value of all taxable supplies (excluding the value of inward\nsupplies on which tax is payable by the composition dealer on reverse charge basis),\nexempt supplies, exports of goods or services or both and inter-State supplies of\npersons having the same Permanent Account Number, to be computed on all India\nbasis but excludes central tax, State tax, Union territory tax, integrated tax and\ncompensation cess.",
+      "metadata": {
+        "doc_id": "faq/faq_gst_trader.pdf",
+        "doc_type": "faq",
+        "doc_name": "GST for Traders FAQs",
+        "topic": "GST FAQs for Traders",
+        "source_url": "https://www.gstcouncil.gov.in/faq",
+        "section": "Q13",
+        "kind": "text",
+        "page": 4,
+        "page_end": 4
+      }
+    },
+    {
+      "chunk_id": "faq/faq_gst_trader.pdf#0005",
+      "text": "GST for Traders FAQs > Q14\nQ 14. Can a person who has opted to pay tax under the composition scheme avail\nInput Tax Credit on his inward supplies?\nAns.\nNo. A taxable person opting to pay tax under the composition scheme is out of the\ncredit chain. He cannot take credit on his input supplies.",
+      "metadata": {
+        "doc_id": "faq/faq_gst_trader.pdf",
+        "doc_type": "faq",
+        "doc_name": "GST for Traders FAQs",
+        "topic": "GST FAQs for Traders",
+        "source_url": "https://www.gstcouncil.gov.in/faq",
+        "section": "Q14",
+        "kind": "text",
+        "page": 4,
+        "page_end": 4
+      }
+    },
+    {
+      "chunk_id": "faq/faq_gst_trader.pdf#0006",
+      "text": "GST for Traders FAQs > Q15\nQ 15. Can a registered person, who purchases goods from a trader paying tax under\nthe composition scheme, take credit on purchases made from the composition\ndealer?\nAns.\nNo. A trader opting to pay tax under the composition scheme is out of the credit chain.\nHe can neither take credit on his input supplies, nor issue taxable invoice to his buyer.\nHe is required to issue a bill of supply and cannot charge tax from the recipient.\nTherefore the person purchasing from him cannot take any credit.",
+      "metadata": {
+        "doc_id": "faq/faq_gst_trader.pdf",
+        "doc_type": "faq",
+        "doc_name": "GST for Traders FAQs",
+        "topic": "GST FAQs for Traders",
+        "source_url": "https://www.gstcouncil.gov.in/faq",
+        "section": "Q15",
+        "kind": "text",
+        "page": 4,
+        "page_end": 4
+      }
+    },
+    {
+      "chunk_id": "faq/faq_gst_trader.pdf#0007",
+      "text": "GST for Traders FAQs > Q16\nQ 16. Are monthly returns required to be filed by the person opting to pay tax under\nthe composition scheme?\nAns.\nNo. Such persons need to file a simplified quarterly returns in Form GSTR-4. The\nGSTR-4 needs to be filed electronically on the GSTN common portal by the 18th day of\nthe month succeeding the quarter relating to the supplies.",
+      "metadata": {
+        "doc_id": "faq/faq_gst_trader.pdf",
+        "doc_type": "faq",
+        "doc_name": "GST for Traders FAQs",
+        "topic": "GST FAQs for Traders",
+        "source_url": "https://www.gstcouncil.gov.in/faq",
+        "section": "Q16",
+        "kind": "text",
+        "page": 4,
+        "page_end": 5
+      }
+    },
+    {
+      "chunk_id": "faq/faq_gst_trader.pdf#0008",
+      "text": "GST for Traders FAQs > Q17\nQ 17. What is the basic information that need to be furnished in Form GSTR 4?\nAns.\nIt should contain details of turnover in the State or Union territory, inward supplies of\ngoods or services or both, tax payable on reverse charge basis in case of purchases\nmade from unregistered persons and tax payable.",
+      "metadata": {
+        "doc_id": "faq/faq_gst_trader.pdf",
+        "doc_type": "faq",
+        "doc_name": "GST for Traders FAQs",
+        "topic": "GST FAQs for Traders",
+        "source_url": "https://www.gstcouncil.gov.in/faq",
+        "section": "Q17",
+        "kind": "text",
+        "page": 5,
+        "page_end": 5
+      }
+    },
+    {
+      "chunk_id": "faq/faq_gst_trader.pdf#0009",
+      "text": "GST for Traders FAQs > Q18\nQ 18. A person opting to pay tax under the composition scheme receives\ninputs/input services from an unregistered person. Will the composition dealer\nhave to pay GST under reverse charge? If yes, in what manner?\nAns.\nYes. Tax will have to be paid on supplies received from unregistered persons by the\ncomposition dealer under reverse charge at normal rates and not composition rates.\nThe tax can be paid by the 18th day of the month succeeding the quarter in which such\nsupplies were received. The information relating to such supplies should by shown by\nthe composition dealer in Table 4 of Form GSTR 4. In respect of other notified supplies\nin which GST is chargeable on reverse charge basis, the composition dealer will have to\npay tax at normal rates.",
+      "metadata": {
+        "doc_id": "faq/faq_gst_trader.pdf",
+        "doc_type": "faq",
+        "doc_name": "GST for Traders FAQs",
+        "topic": "GST FAQs for Traders",
+        "source_url": "https://www.gstcouncil.gov.in/faq",
+        "section": "Q18",
+        "kind": "text",
+        "page": 5,
+        "page_end": 5
+      }
+    },
+    {
+      "chunk_id": "faq/faq_gst_trader.pdf#0010",
+      "text": "GST for Traders FAQs > Q19\nQ 19. What is the form in which an intimation for option to pay tax under\ncomposition scheme needs to be made by the taxable person?\nAns.\nThe intimation is to be made electronically in Form GST CMP-01 by the migrated\ntraders. A person who has already obtained registration and opts for payment under\ncomposition levy need to give intimation electronically in Form GST CMP-02. Persons\nfiling fresh registration application can also give the option in Part B of Form GST REG\n01, and this will be treated as an intimation.",
+      "metadata": {
+        "doc_id": "faq/faq_gst_trader.pdf",
+        "doc_type": "faq",
+        "doc_name": "GST for Traders FAQs",
+        "topic": "GST FAQs for Traders",
+        "source_url": "https://www.gstcouncil.gov.in/faq",
+        "section": "Q19",
+        "kind": "text",
+        "page": 5,
+        "page_end": 5
+      }
+    },
+    {
+      "chunk_id": "faq/faq_gst_trader.pdf#0011",
+      "text": "GST for Traders FAQs > Q20\nQ 20. In case a person has registration in multiple states? Can he opt for payment of\ntax under composition levy only in one state and not in other state?\nAns.\nNo. Any intimation under sub-rule (1) or sub-rule (3) of Rule 3 of the CGST Rules, 2017\nin respect of any place of business in any State or Union territory shall be deemed to be an\nintimation in respect of all other places of business registered on the same Permanent\nAccount Number.",
+      "metadata": {
+        "doc_id": "faq/faq_gst_trader.pdf",
+        "doc_type": "faq",
+        "doc_name": "GST for Traders FAQs",
+        "topic": "GST FAQs for Traders",
+        "source_url": "https://www.gstcouncil.gov.in/faq",
+        "section": "Q20",
+        "kind": "text",
+        "page": 5,
+        "page_end": 5
+      }
+    },
+    {
+      "chunk_id": "faq/faq_gst_trader.pdf#0012",
+      "text": "GST for Traders FAQs > Q21\nQ 21. What is the effective date of composition levy?\nAns.\nThere can be three situations which are as follows:\nSituation\nEffective date of composition levy\nPersons who have been granted\nprovisional registration and who opt\nfor composition levy (Intimation is\nfiled under Rule 3(1) in Form GST\nCMP-01)\nThe appointed date i.e. 22nd June, 2017\nPersons opting for composition levy at\nthe time of making application for new\nregistration in the same registration\napplication\nitself\n(The\nintimation\nunder Rule 3(2) in FORM GST REG-01\nitself)\nEffective\ndate\nof\nregistration;\nIntimation shall be considered only\nafter the grant of registration and his\noption to pay tax under composition\nscheme shall be effective from the\neffective date of registration.\nPersons opting for composition after\nobtaining registration (The intimation\nis filed under Rule 3(3) in Form GST\nCMP-02)\nThe beginning of the financial year",
+      "metadata": {
+        "doc_id": "faq/faq_gst_trader.pdf",
+        "doc_type": "faq",
+        "doc_name": "GST for Traders FAQs",
+        "topic": "GST FAQs for Traders",
+        "source_url": "https://www.gstcouncil.gov.in/faq",
+        "section": "Q21",
+        "kind": "text",
+        "page": 6,
+        "page_end": 6
+      }
+    },
+    {
+      "chunk_id": "faq/faq_gst_trader.pdf#0013",
+      "text": "GST for Traders FAQs > Q22\nQ 22. What are the conditions and restrictions subject to which a person is allowed\nto avail of composition levy?\nAns.\nThe person exercising the option to pay tax under composition scheme shall comply\nwith the following conditions, namely: -\n(a) he should not be a casual taxable person nor a non-resident taxable person;\n(b) the goods held in stock by him on 22nd June, 2017 have not been purchased in the\ncourse of inter-State trade or commerce or imported from a place outside India or\nreceived from his branch situated outside the State or from his agent or principal\noutside the State;\n(c) the goods held in stock by him have not been purchased from an unregistered\nsupplier and where purchased, he pays the tax under reverse charge mechanism;\n(d) he shall pay tax under reverse charge mechanism where he purchases goods or\nservices from an unregistered person;\n(e) he was not engaged in the manufacture of notified goods namely icecream and\nother edible ice, pan masala and tobacco and manufactured tobacco products;\n(f) he shall mention the words “composition taxable person, not eligible to collect tax\non supplies” at the top of the bill of supply issued by him; and\n(g) he shall mention the words “composition taxable person” on every notice or\nsignboard displayed at a prominent place at his principal place of business and at\nevery additional place or places of business.",
+      "metadata": {
+        "doc_id": "faq/faq_gst_trader.pdf",
+        "doc_type": "faq",
+        "doc_name": "GST for Traders FAQs",
+        "topic": "GST FAQs for Traders",
+        "source_url": "https://www.gstcouncil.gov.in/faq",
+        "section": "Q22",
+        "kind": "text",
+        "page": 6,
+        "page_end": 7
+      }
+    },
+    {
+      "chunk_id": "faq/faq_gst_trader.pdf#0014",
+      "text": "GST for Traders FAQs > Q22 > Q 22. What are the conditions and restrictions subject to which a person is allowed\n| Situation | Effective date of composition levy |\n| --- | --- |\n| Persons who have been granted provisional registration and who opt for composition levy (Intimation is filed under Rule 3(1) in Form GST CMP-01) | The appointed date i.e. 22nd June, 2017 |\n| Persons opting for composition levy at the time of making application for new registration in the same registration application itself (The intimation under Rule 3(2) in FORM GST REG-01 itself) | Effective date of registration; Intimation shall be considered only after the grant of registration and his option to pay tax under composition scheme shall be effective from the effective date of registration. |\n| Persons opting for composition after obtaining registration (The intimation is filed under Rule 3(3) in Form GST CMP-02) | The beginning of the financial year |",
+      "metadata": {
+        "doc_id": "faq/faq_gst_trader.pdf",
+        "doc_type": "faq",
+        "doc_name": "GST for Traders FAQs",
+        "topic": "GST FAQs for Traders",
+        "source_url": "https://www.gstcouncil.gov.in/faq",
+        "section": "Q22",
+        "kind": "table",
+        "page": 6,
+        "page_end": 6
+      }
+    },
+    {
+      "chunk_id": "faq/faq_gst_trader.pdf#0015",
+      "text": "GST for Traders FAQs > Q23\nQ 23. What is the validity of composition levy?\nAns.\nThe option exercised by a registered person to pay tax under composition scheme shall\nremain valid so long as he satisfies all the conditions mentioned in section 10 of CGST\nAct, 2017 read with Chapeter II of the CGST Rules, 2017.",
+      "metadata": {
+        "doc_id": "faq/faq_gst_trader.pdf",
+        "doc_type": "faq",
+        "doc_name": "GST for Traders FAQs",
+        "topic": "GST FAQs for Traders",
+        "source_url": "https://www.gstcouncil.gov.in/faq",
+        "section": "Q23",
+        "kind": "text",
+        "page": 7,
+        "page_end": 7
+      }
+    },
+    {
+      "chunk_id": "faq/faq_gst_trader.pdf#0016",
+      "text": "GST for Traders FAQs > Q24\nQ 24. Can a trader having duty paying documents (including a First stage dealer or a\nsecond stage dealer) claim the Cenvat credit on the stock held on the appointed\ndate viz 1st July, 2017?\nAns. Yes, a trader having duty paying documents including a first stage dealer or second\nstage dealer can claim Cenvat Credit as per section 140(3) of the CGST Act, 2017\nsubject to fulfilment of following conditions:\n(a) such inputs are used or intended to be used for making taxable supplies;\n(b) the said taxable person is eligible for input tax credit on such inputs;\n(c) the said taxable person is in possession of invoice and/or other prescribed\ndocuments evidencing payment of duty under the earlier law;\n(d) such invoices and /or other prescribed documents were issued not earlier than\ntwelve months immediately preceding the appointed day;\n(e) the supplier of services is not eligible for any abatement.",
+      "metadata": {
+        "doc_id": "faq/faq_gst_trader.pdf",
+        "doc_type": "faq",
+        "doc_name": "GST for Traders FAQs",
+        "topic": "GST FAQs for Traders",
+        "source_url": "https://www.gstcouncil.gov.in/faq",
+        "section": "Q24",
+        "kind": "text",
+        "page": 7,
+        "page_end": 7
+      }
+    },
+    {
+      "chunk_id": "faq/faq_gst_trader.pdf#0017",
+      "text": "GST for Traders FAQs > Q25\nQ 25. What is a credit transfer document? How can it help the traders?\nAns.\nA manufacturer may have cleared some goods to a dealer prior to the GST, and in case\na dealer who was not registered under the Central Excise Act, however is registered\nunder CGST Act, 2017. A special provision has been made in the CENVAT Credit Rules,\n2004 to take care of such cases. In such a situation, the manufacturer may issue a\ncredit transfer document to the dealer subject to the following conditions:\n(a) The value of such goods is higher than rupees twenty-five thousand per piece, bears\nthe brand name of the manufacturer or the principal manufacturer and are\nidentifiable as a distinct number such as chassis / engine no. of a car.\n(b) Verifiable records of clearance and duty payment relatable to each piece of such\ngoods is maintained by the manufacturer and are made available for verification on\ndemand by a Central Excise officer.\n(c) The Credit Transfer Document shall be serially numbered and shall contain the\nCentral Excise registration number, address of the concerned Central Excise Division,\nname, address and GSTIN number of the person to whom it is issued, description,\nclassification, invoice number with date of removal, mode of transport and vehicle\nregistration number, rate of duty, quantity, value and duty of excise specified in the\nFirst Schedule to the Central Excise Tariff Act, 1985 paid thereon.\n(d) The manufacturer is satisfied that the dealer to whom Credit Transfer Document is\nissued is in possession of such manufactured goods in the form in which it was cleared\nby him (on 1st July 2017).\n(e) Credit Transfer Document shall be issued upto 30th July 2017 and copy of the\ncorresponding invoices shall be enclosed with the Credit Transfer Document.\n(f) Copies of all invoices relating to buying and selling from manufacturer to the\ndealer, through intermediate dealers, is maintained by the dealer availing credit using\nCTDs.\n(g) CTD shall not be issued in favour of a dealer to whom invoice was issued for the\nsame goods before the appointed date.\n(h) A dealer availing credit using Credit Transfer Document on manufactured goods\nshall not be eligible to avail credit under provision of rule 117 (4) of the CGST Rules,\n2017 on identical goods manufactured by the same manufacturer available in the\nstock of the dealer.",
+      "metadata": {
+        "doc_id": "faq/faq_gst_trader.pdf",
+        "doc_type": "faq",
+        "doc_name": "GST for Traders FAQs",
+        "topic": "GST FAQs for Traders",
+        "source_url": "https://www.gstcouncil.gov.in/faq",
+        "section": "Q25",
+        "kind": "text",
+        "page": 7,
+        "page_end": 8
+      }
+    },
+    {
+      "chunk_id": "faq/faq_gst_trader.pdf#0018",
+      "text": "GST for Traders FAQs > Q25\nshall not be eligible to avail credit under provision of rule 117 (4) of the CGST Rules,\n2017 on identical goods manufactured by the same manufacturer available in the\nstock of the dealer.\n(i) The dealer availing credit on the basis of Credit Transfer Document shall, at the\ntime of making supply of such goods, mention the corresponding Credit Transfer\nDocument number in the invoice issued by him under section 31 of the CGST Act, 2017.",
+      "metadata": {
+        "doc_id": "faq/faq_gst_trader.pdf",
+        "doc_type": "faq",
+        "doc_name": "GST for Traders FAQs",
+        "topic": "GST FAQs for Traders",
+        "source_url": "https://www.gstcouncil.gov.in/faq",
+        "section": "Q25",
+        "kind": "text",
+        "page": 8,
+        "page_end": 8
+      }
+    },
+    {
+      "chunk_id": "faq/faq_gst_trader.pdf#0019",
+      "text": "GST for Traders FAQs > Q26\nQ 26. Traders are presently not entitled to take cenvat credit. They will be having\nduty paid stock as on 1st July, 2017. However, it is possible that the traders may\nnot have duty paid documents in respect of such stock. Is there any scheme\nunder GST, where such traders will be able to get credit of such taxes under GST?\nAns.\nYes. If duty paid invoices are available with them, then full credit of ITC on existing\nstock can be carried over to GST (refer answer to Q 24 above). If duty paid invoices are\nnot available, then a deemed credit scheme is made available to the traders as per the\ndetails below:\nSr.No Category\nof\nTaxpayer\nDetails\nto\nbe\nprovided\nAmount\nof\nITC\navailable\n1\nTrader (not liable\nto\nbe\nregistered\nunder\nCentral\nLaws)\n(Form\nTRANS-1\nis\nto\nsubmitted\non\nor\nbefore 30.09.2017)\nStock of Inputs (held as\ninputs/ semi-finished /\nfinished goods) to be\nused\nfor\nmaking\ntaxable supplies where\nduty paying documents\nare available with the\ntrader\nAmount of duty paid as\nper\ninvoice\ndetails\nsubmitted\n2\nTrader (not liable\nto\nbe\nregistered\nunder\nCentral\nLaws)\n(Form\nTRANS-2 is to be\nsubmitted at the\nend of each of the\nfirst six months)\nStock of Inputs (held as\ninputs/ semi-finished /\nfinished goods) to be\nused\nfor\nmaking\ntaxable supplies where\nduty paying documents\nare not available with\nthe trader\nIn case of intra-State\nsupplies\n 60%\nof\nthe\nCentral Tax paid\n(in case rate of\ntotal tax is 18%\nor 28%)\n 40%\nof\nthe\nCentral tax paid\n(in case rate of\ntotal tax is 5% or\n12%)\nIn case of inter-State\nsupplies, 30% or 20% of\nintegrated tax paid will\nbe allowed.",
+      "metadata": {
+        "doc_id": "faq/faq_gst_trader.pdf",
+        "doc_type": "faq",
+        "doc_name": "GST for Traders FAQs",
+        "topic": "GST FAQs for Traders",
+        "source_url": "https://www.gstcouncil.gov.in/faq",
+        "section": "Q26",
+        "kind": "text",
+        "page": 8,
+        "page_end": 9
+      }
+    },
+    {
+      "chunk_id": "faq/faq_gst_trader.pdf#0020",
+      "text": "GST for Traders FAQs > Q27\nQ 27. Will the compliance process under GST be complicated for traders under GST?\nWhat measures have been put in place to ease burden of compliance on small\ntraders?\nAns.\nNo. The compliance process will be automated and easy for traders. The following\nsteps have been taken by the Government in this regard.\na) Small traders with a turnover below Rs.20 Lakhs need not register under GST.\nb) An easy to understand and comply composition scheme for traders having turnover\nupto Rs. 75 lakhs where tax can be paid quarterly as a percentage of turnover.\nc) GST seva kendras have been opened in all Commisssionerates (upto range office)\nunder CBEC to help small traders under the GST law and process.\nd) For uploading of invoice details, GST Network will be providing easy to use\napplication free of cost which will enable hassle free uploading of invoices by\ntraders.\ne) The returns and payment of tax process under GST is completely online. There will\nbe minimal interface or no interface with the tax authorities.\nf) Small taxpayers can use the services of GST practitioners at a nominal cost to take\ncare of their compliances under GST.\ng) GST Suvidha providers (GSPs) will be providing easy to use applications which will\nprovide an interface with the GST network for easy and smooth compliances under\nGST.\nh) Strict time lines have been prescribed which shall be adhered to by all proper\nofficers. Registration will be given in 3 working days if the documents are in order.\nIn case no response in received from the proper officer within 3 days, registration\nshall be deemed to be granted.\ni) Application for refund will be completely online with minimal interface with the\ntax officer. Acknowledgment of refund claim will be given in 15 days and the claim\nwill be processed in 60 days failing which interest will be paid. For Exports,\nprovisional refund up to 90% of the claim will be sanctioned upfront without any\nverification. The amount of refund will be directly credited to beneficiary’s bank\naccount.",
+      "metadata": {
+        "doc_id": "faq/faq_gst_trader.pdf",
+        "doc_type": "faq",
+        "doc_name": "GST for Traders FAQs",
+        "topic": "GST FAQs for Traders",
+        "source_url": "https://www.gstcouncil.gov.in/faq",
+        "section": "Q27",
+        "kind": "text",
+        "page": 9,
+        "page_end": 10
+      }
+    },
+    {
+      "chunk_id": "faq/faq_gst_trader.pdf#0021",
+      "text": "GST for Traders FAQs > Q27 > Q 27. Will the compliance process under GST be complicated for traders under GST?\n| Sr.No | Category of Taxpayer | Details to be provided | Amount of ITC available |\n| --- | --- | --- | --- |\n| 1 | Trader (not liable to be registered under Central Laws) (Form TRANS-1 is to submitted on or before 30.09.2017) | Stock of Inputs (held as inputs/ semi-finished / finished goods) to be used for making taxable supplies where duty paying documents are available with the trader | Amount of duty paid as per invoice details submitted |\n| 2 | Trader (not liable to be registered under Central Laws) (Form TRANS-2 is to be submitted at the end of each of the first six months) | Stock of Inputs (held as inputs/ semi-finished / finished goods) to be used for making taxable supplies where duty paying documents are not available with the trader | In case of intra-State supplies  60% of the Central Tax paid (in case rate of total tax is 18% or 28%)  40% of the Central tax paid (in case rate of total tax is 5% or 12%) In case of inter-State supplies, 30% or 20% of integrated tax paid will be allowed. |",
+      "metadata": {
+        "doc_id": "faq/faq_gst_trader.pdf",
+        "doc_type": "faq",
+        "doc_name": "GST for Traders FAQs",
+        "topic": "GST FAQs for Traders",
+        "source_url": "https://www.gstcouncil.gov.in/faq",
+        "section": "Q27",
+        "kind": "table",
+        "page": 9,
+        "page_end": 9
+      }
+    },
+    {
+      "chunk_id": "faq/faq_gst_trader.pdf#0022",
+      "text": "GST for Traders FAQs > Q28\nQ 28. Stock transfers have been made taxable in GST. Will it impact adversely?\nAns.\nThe objective of taxing the stock transfers is just to ensure that the ITC moves along\nwith the supply of goods to the place where a supply is finally consumed. This is to ensure that\nthe taxes accrue to the State where a supply is consumed. If the stock transfers are not taxed,\nthe ITC would not flow to other State along with the supply and trader will not be able to\nutilise the credit in another State. Therefore, taxing of stock transfers in in the interest of\ntraders and is perfectly revenue neutral for the trader.",
+      "metadata": {
+        "doc_id": "faq/faq_gst_trader.pdf",
+        "doc_type": "faq",
+        "doc_name": "GST for Traders FAQs",
+        "topic": "GST FAQs for Traders",
+        "source_url": "https://www.gstcouncil.gov.in/faq",
+        "section": "Q28",
+        "kind": "text",
+        "page": 10,
+        "page_end": 10
+      }
+    },
+    {
+      "chunk_id": "faq/faq_gst_trader.pdf#0023",
+      "text": "GST for Traders FAQs > Q29\nQ 29. How will the stock transfers be valued?\nAns.\nIn case the recipient is eligible for full input tax credit, then the value declared by a\ntrader in the invoice shall be taken as the open market value and shall be accepted for\nassessment purpose. The traders shall himself assess the value of supplies. In such case the\nvalue shall normally be the value of inward supply plus the transport costs etc. involved for\nstock transfer.",
+      "metadata": {
+        "doc_id": "faq/faq_gst_trader.pdf",
+        "doc_type": "faq",
+        "doc_name": "GST for Traders FAQs",
+        "topic": "GST FAQs for Traders",
+        "source_url": "https://www.gstcouncil.gov.in/faq",
+        "section": "Q29",
+        "kind": "text",
+        "page": 10,
+        "page_end": 10
+      }
+    },
+    {
+      "chunk_id": "faq/faq_gst_trader.pdf#0024",
+      "text": "GST for Traders FAQs > Q30\nQ 30. The traders are not used to classify the goods under the HSN nomenclature\nand are likely to face hardship in this regard. How will they cope with it?\nAns.\nTaxpayers whose turnover is below Rs. 1.5 crores are not required to mention HSN\nCode in their invoices. Taxpayers whose turnover is above Rs.1.5 crores but below Rs. 5 crores\nshall use 2-digit code and the taxpayers whose turnover is Rs. 5 crores and above shall use 4-\ndigit code. Further the goods emanate either from manufacture or from imports. The traders\nusually donot change the nature of goods. The classification, in general, will be in continuity\nfrom the HSN declared by the manufacturer or importer both of whom have been using the\nsystem in the past also.",
+      "metadata": {
+        "doc_id": "faq/faq_gst_trader.pdf",
+        "doc_type": "faq",
+        "doc_name": "GST for Traders FAQs",
+        "topic": "GST FAQs for Traders",
+        "source_url": "https://www.gstcouncil.gov.in/faq",
+        "section": "Q30",
+        "kind": "text",
+        "page": 10,
+        "page_end": 11
+      }
+    },
+    {
+      "chunk_id": "faq/faq_gst_trader.pdf#0025",
+      "text": "GST for Traders FAQs > Q31\nQ 31. What if a trader/businessman is unable to undertake compliances under GST\nhimself?\nAns.\nUnder GST, the government will allow qualified persons to act as GST Practitioners. In\ncase the trader is unable to undertake compliances himself, he can utilise the services of such\nGST practitioners to do the compliances for him. There would also be Facilitation Centres,\nhelp desks in each GST Commissionerate. There would also be facility of GST Suvidha\nProviders (GSPs) who would be developing software for uploading data on to the GSTN portal.",
+      "metadata": {
+        "doc_id": "faq/faq_gst_trader.pdf",
+        "doc_type": "faq",
+        "doc_name": "GST for Traders FAQs",
+        "topic": "GST FAQs for Traders",
+        "source_url": "https://www.gstcouncil.gov.in/faq",
+        "section": "Q31",
+        "kind": "text",
+        "page": 11,
+        "page_end": 11
+      }
+    }
+  ]
+}

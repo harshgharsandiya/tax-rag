@@ -1,0 +1,1182 @@
+{
+  "doc_id": "guide/gstr3b_faq.pdf",
+  "doc_type": "guide",
+  "doc_name": "GSTR-3B FAQ",
+  "date": null,
+  "topic": "GSTR-3B return filing guide",
+  "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+  "num_pages": 14,
+  "num_chunks": 78,
+  "chunks": [
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0000",
+      "text": "GSTR-3B FAQ > Overview\nFAQs > Form GSTR-3B\nAbout Form GSTR-3B",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Overview",
+        "kind": "text",
+        "page": 1,
+        "page_end": 1
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0001",
+      "text": "GSTR-3B FAQ > Section 1\n1. What is Form GSTR-3B?\nForm GSTR-3B is a simplified summary return and the purpose of the return is for taxpayers to declare their summary GST\nliabilities for a particular tax period and discharge these liabilities. A normal taxpayer is required to file Form GSTR-3B returns\nfor every tax period.",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 1",
+        "kind": "text",
+        "page": 1,
+        "page_end": 1
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0002",
+      "text": "GSTR-3B FAQ > Section 2\n2. Who needs to file Form GSTR-3B?\nAll normal taxpayers and casual taxpayers are required to file Form GSTR-3B.",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 2",
+        "kind": "text",
+        "page": 1,
+        "page_end": 1
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0003",
+      "text": "GSTR-3B FAQ > Section 3\n3. Where can I file Form GSTR-3B?\nForm GSTR-3B can be filed from the returns section of the GST Portal. In the post login mode, you can access it by going to\nServices > Returns > Returns Dashboard. After selecting the financial year and tax period, Form GSTR-3B, (if applicable), in\nthe given period will be displayed.",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 3",
+        "kind": "text",
+        "page": 1,
+        "page_end": 1
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0004",
+      "text": "GSTR-3B FAQ > Section 4\n4. By when do I need to file Form GSTR-3B?\nFor monthly filers, due date for filing of Form GSTR-3B is 20th day of the month following the month (tax period) for which the\nreturn pertains .\nFor quarterly filers, due date for filing of Form GSTR-3B, as notified for different States/UTs, is 22nd and 24th day of the\nmonth following the quarter for which the return pertains.\nHowever, due date for filing of Form GSTR-3B can be extended by Government through notification.",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 4",
+        "kind": "text",
+        "page": 1,
+        "page_end": 1
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0005",
+      "text": "GSTR-3B FAQ > Section 5\n5. Is filing of Form GSTR-3B mandatory even if there is no business in the particular\ntax period?\nFiling of Form GSTR-3B is mandatory for all normal and casual taxpayers, even if there is no business in that particular tax\nperiod.",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 5",
+        "kind": "text",
+        "page": 1,
+        "page_end": 1
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0006",
+      "text": "GSTR-3B FAQ > Section 6\n6. What values gets auto-populated from Form GSTR-1/1A & GSTR-2B to Form GSTR-\n3B?\nThe Form GSTR-3B is auto-populated on the basis of values declared by respective supplier’s in their Form GSTR-1/1A\nand the system generated Form GSTR-2B. The table-wise details of auto-population are as follows:\nGSTR-3B table\nGSTR-2B table\nGSTR-1/1A table\nReference\nGoods and Services Tax\nClick here to see this page in full context\nGSTR3B\nClick here to see this page in full context\n11/30/26, 6:19 PM\nGSTR3B\nhttps://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm\n1/14\n3.1(a)\nNA\n4A, 4B, 4C, 5A, 5B, 6 C, 7A_1,\n7B_1, 9A, 9B, 9C, 10 A, 10 B,\n11_ I _A1, 11_ I _A2, 11_ I\n_B1, 11_I_B2, 11_II\nThis is auto-populated from\nFORM GSTR-1/1A. Positive\nvalues shall be reported in\nrespective tables. Negative\nvalues, if any, shall not be\nconsidered in the table and\nsystem will provide the value\nas zero.\nNegative values may arise in\nthese tables due to credit\nnotes and downward\namendment of outward\nsupplies.\n6A, 6B, 9A, 9B, 9C\n3.1(b)\n8 (Columns 2 and 3)\n3.1(c)\n3.1(e)\n8 (Column 4)",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 6",
+        "kind": "text",
+        "page": 1,
+        "page_end": 2
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0007",
+      "text": "GSTR-3B FAQ > Section 6\n3.2 Details of Outward\nsupplies\n5A, 7B_1, 9A, 9B, 9C, 10B,\n11_ I _A2, 11_I_B2, 11_II\n3.1(d) Inward supplies liable to\nreverse charge\n3 Part A Section III 4\nPart A Section III\nNA\nThis is auto-populated from\nFORM GSTR-2B. Positive\nvalues shall be reported in\nrespective table. Positive\nvalues get auto populated.\nHowever, if GSTR-2B value is\nin Negative, then system auto-\npopulates zero in GSTR-3B.\n4A ( 1)\nTable 3 Part A Section IV\nNA\nSystem will auto-populate on\nnet basis (i.e., values can be\npositive or negative, as the\ncase may be).\n4A (3) ITC Available – Inward\nsupplies liable to reverse\ncharge (other than 1 & 2\nabove)\n(a) Table 3 Part A Section III\n(b) Table 3 Part B Section I–\n[B2B–Credit notes (Reverse\ncharge)+B2B–Credit\nnotes(Reverse charge)\n(Amendment)]\n(c) Table 4 Part B Section I–\n[B2B–Credit notes (Reverse\ncharge) + B2B–Credit notes\n(Reverse charge)\n(Amendment)]\n4A(3) = (a) – (b) – (c)\nNA\nSystem will auto-populate on\nnet basis (i.e., values can be\npositive or negative, as the\ncase may be).\nNote: Above sections covers\nInvoices, Debit notes and\nCredit notes on net basis.\n4A (4) ITC Available – Inward\nSupplies from ISD\n(a) Table 3 Part A Section II\n(b) Table 3 Part B Section I–\n[ISD–Credit notes + ISD\n–Credit notes (Amendment)]\n(c) Table 4 Part B Section I –\n[ISD–Credit notes + ISD–\nCredit notes (Amendment)]\n4A(4) = (a) – (b) – (c)\nNA\nSystem shall auto-populate\non net basis (i.e., values can\nbe positive or negative, as the\ncase may be).\nNote: Above sections covers\nInvoices and Credit notes on\nnet basis.\n4A (5)\nITC Available – All other ITC -\nSupplies from registered\npersons other than reverse\ncharge\n(a) Table 3 Part A Section I\n(b) Table 3 Part B Section I\n– [B2B– Credit notes+ B2B–\nCredit notes (Amendment)]\n(c) Table 4 Part B Section I\nNA\nSystem shall auto-populate\non net basis (i.e., values can\nbe positive or negative, as the\ncase may be).\nGoods and Services Tax\nClick here to see this page in full context\nGSTR3B\nClick here to see this page in full context\n11/30/26, 6:19 PM\nGSTR3B\nhttps://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm\n2/14\n–[B2B–Credit notes + B2B–\nCredit notes (Amendment)]\n4A(5) = (a) – (b) – (c)\nNote: Above sections covers\nInvoices, Debit notes and\nCredit notes on net basis.\n4D ( 2)\nIneligible ITC under section\n16(4) & ITC restricted due to\nPoS rules\n(a) Table 4 Part A Section I,\n(b) Table 4 Part A Section II",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 6",
+        "kind": "text",
+        "page": 2,
+        "page_end": 3
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0008",
+      "text": "GSTR-3B FAQ > Section 6\nInvoices, Debit notes and\nCredit notes on net basis.\n4D ( 2)\nIneligible ITC under section\n16(4) & ITC restricted due to\nPoS rules\n(a) Table 4 Part A Section I,\n(b) Table 4 Part A Section II\n(c) Table 4 Part A Section III\nNA\nThis is auto-populated from\nFORM GSTR-2B. This covers\nthe following:\nInvoices and Debit Notes\n(including amendment) on\nwhich ITC is not available\n(Due to Section 16(4) Rule\nand POS is in supplier’s state)\nwill be auto-populated in table\n4D(2) of GSTR-3B.\nNote: In case GSTR-2B table has negative value, then accordingly ITC tables 4A(1), 4A(3), 4A(4) and 4A(5) and 4D(2)\nshall be auto populated with negative values.",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 6",
+        "kind": "text",
+        "page": 3,
+        "page_end": 3
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0009",
+      "text": "GSTR-3B FAQ > Section 6\n|  | G 3.1( | STRG3oBods and Services a) | Tax | 4A, 4B, 4C, 5A, 5B, 6 C, 7A 1, _ 7B 1, 9A,C 9lBic, k9 Ch,e 1r0e A t, o1 0s eBe, _ 11 I A1, 11 I A2, 11 I | This is auto-populated from tFhOiRs Mp aGgSeT Rin-1 f/1uAll. cPoosnittievext values shall be reported in |  |\n| --- | --- | --- | --- | --- | --- | --- |\n|  |  |  | NA | _ _ _ _ _ B1, 11 I B2, 11 II _ __ _ | respective tables. Negative values, if any, shall not be considered in the table and system will provide the value as zero. Negative values may arise in these tables due to credit notes and downward amendment of outward supplies. |  |\n|  |  |  |  | 6A, 6B, 9A, 9B, 9C |  |  |\n|  | 3.1(b) |  |  | 8 (Columns 2 and 3) |  |  |\n|  | 3.1(c) |  |  |  |  |  |\n|  | 3.1(e) |  |  | 8 (Column 4) |  |  |\n|  | 3.2 Details of Outward supplies |  |  | 5A, 7B 1, 9A, 9B, 9C, 10B, _ 11 I A2, 11 I B2, 11 II _ _ __ _ |  |  |\n|  | 3.1(d) Inward supplies liable to reverse charge |  | 3 Part A Section III 4 Part A Section III | NA | This is auto-populated from FORM GSTR-2B. Positive values shall be reported in respective table. Positive values get auto populated. However, if GSTR-2B value is in Negative, then system auto- populates zero in GSTR-3B. |  |\n|  | 4A ( 1) |  | Table 3 Part A Section IV | NA | System will auto-populate on net basis (i.e., values can be positive or negative, as the case may be). |  |\n|  | 4A (3) ITC Available – Inward supplies liable to reverse charge (other than 1 & 2 above) |  | (a) Table 3 Part A Section III (b) Table 3 Part B Section I– [B2B–Credit notes (Reverse charge)+B2B–Credit notes(Reverse charge) (Amendment)] (c) Table 4 Part B Section I– [B2B–Credit notes (Reverse charge) + B2B–Credit notes (Reverse charge) (Amendment)] 4A(3) = (a) – (b) – (c) | NA | System will auto-populate on net basis (i.e., values can be positive or negative, as the case may be). Note: Above sections covers Invoices, Debit notes and Credit notes on net basis. |  |",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 6",
+        "kind": "table",
+        "page": 2,
+        "page_end": 2
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0010",
+      "text": "GSTR-3B FAQ > Section 6\n|  | G 3.1( | STRG3oBods and Services a) | Tax | 4A, 4B, 4C, 5A, 5B, 6 C, 7A 1, _ 7B 1, 9A,C 9lBic, k9 Ch,e 1r0e A t, o1 0s eBe, _ 11 I A1, 11 I A2, 11 I | This is auto-populated from tFhOiRs Mp aGgSeT Rin-1 f/1uAll. cPoosnittievext values shall be reported in |  |\n| --- | --- | --- | --- | --- | --- | --- |\n|  | 4A (4) ITC Available – Inward Supplies from ISD |  | (a) Table 3 Part A Section II (b) Table 3 Part B Section I– [ISD–Credit notes + ISD –Credit notes (Amendment)] (c) Table 4 Part B Section I – [ISD–Credit notes + ISD– Credit notes (Amendment)] 4A(4) = (a) – (b) – (c) | NA | System shall auto-populate on net basis (i.e., values can be positive or negative, as the case may be). Note: Above sections covers Invoices and Credit notes on net basis. |  |\n|  | 4A (5) ITC Available – All other ITC - Supplies from registered persons other than reverse charge |  | (a) Table 3 Part A Section I (b) Table 3 Part B Section I – [B2B– Credit notes+ B2B– Credit notes (Amendment)] (c) Table 4 Part B Section I | NA | System shall auto-populate on net basis (i.e., values can be positive or negative, as the case may be). |  |",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 6",
+        "kind": "table",
+        "page": 2,
+        "page_end": 2
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0011",
+      "text": "GSTR-3B FAQ > Section 7\n7. Can I edit the values auto-populated from Forms GSTR-1/1A & GSTR-2B in Form\nGSTR-3B?\nYes, as of now, the auto-populated values in GSTR-3B are kept editable. However, the tile with the edited field will be\nhighlighted in RED, and a warning message will be displayed in case the values are edited in the following manner:\n-Table 3.1 (a,b,c,d,e ), 4B & 3.2 – if edited downwards\n-Table 4A – if edited upwards\nThe System will provide both auto-populated values and edited values on hovering the mouse over the box.",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 7",
+        "kind": "text",
+        "page": 3,
+        "page_end": 3
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0012",
+      "text": "GSTR-3B FAQ > Section 8\n8. Whether the details auto-populated from Form GSTR-1/1A and GSTR-2B is available\nin a downloadable format?\nYes, the system-generated summary with the details of values auto-populated from Form GSTR-1/1A and GSTR-2B, along\nwith a detailed breakup, is made available in PDF format. You can download this system generated summary of GSTR-3B\nin pdf format by clicking the System Generated GSTR-3B button available at the bottom of the GSTR-3B page.",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 8",
+        "kind": "text",
+        "page": 3,
+        "page_end": 3
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0013",
+      "text": "GSTR-3B FAQ > Section 9\n9. What is Zero filing?\nZero filing is the process where taxpayer files Form GSTR-3B return with all liabilities set to zero or negative, despite the\npresence of pre-filled data or no data at all. This involves:",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 9",
+        "kind": "text",
+        "page": 3,
+        "page_end": 3
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0014",
+      "text": "GSTR-3B FAQ > Section 1\n1. Manually editing all relevant fields in the pre-filled Form GSTR-3B to zero or negative values except ITC because it\ncannot be negative.",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 1",
+        "kind": "text",
+        "page": 3,
+        "page_end": 3
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0015",
+      "text": "GSTR-3B FAQ > Section 2\n2. Offsetting any Form GSTR-3B liabilities.",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 2",
+        "kind": "text",
+        "page": 3,
+        "page_end": 3
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0016",
+      "text": "GSTR-3B FAQ > Section 3\n3. Filing the Form GSTR-3B return using EVC (Electronic Verification Code) or DSC (Digital Signature Certificate).\nZero filing is typically filed when the taxpayer wishes to report zero or negative liabilities, regardless of any late fees,\ninterest, or positive Input Tax Credit (ITC) that may be present.\nFiling Nil Form GSTR-3B",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 3",
+        "kind": "text",
+        "page": 3,
+        "page_end": 3
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0017",
+      "text": "GSTR-3B FAQ > Section 1\n1. What is Form GSTR-3B Nil Return and when it can be filed?\nGoods and Services Tax\nClick here to see this page in full context\nGSTR3B\nClick here to see this page in full context\n11/30/26, 6:19 PM\nGSTR3B\nhttps://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm\n3/14\nForm GSTR-3B can be filed as nil return when there are no transactions as well as liability to be reported and paid in that\nreturn for that particular tax period. Nil return can be filed by you if you have not made any outward supply and have not\nreceived any Goods/Services and do not have any tax liability.\nFor example, if your answer any of below questions is in affirmative, your return will not be a nil return.",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 1",
+        "kind": "text",
+        "page": 3,
+        "page_end": 4
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0018",
+      "text": "GSTR-3B FAQ > Section 1\n|  | G | STRG3oBods and Services | –[B2B–Credit notes + B2B– Tax Credit notes (Amendment)] | Click here to see | Note: Above sections covers this page in full context Invoices, Debit notes and |  |\n| --- | --- | --- | --- | --- | --- | --- |\n|  |  |  | 4A(5) = (a) – (b) – (c) |  | Credit notes on net basis. |  |\n|  | 4D ( 2) Ineligible ITC under section 16(4) & ITC restricted due to PoS rules |  | (a) Table 4 Part A Section I, (b) Table 4 Part A Section II (c) Table 4 Part A Section III | NA | This is auto-populated from FORM GSTR-2B. This covers the following: Invoices and Debit Notes (including amendment) on which ITC is not available (Due to Section 16(4) Rule and POS is in supplier’s state) will be auto-populated in table 4D(2) of GSTR-3B. |  |",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 1",
+        "kind": "table",
+        "page": 3,
+        "page_end": 3
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0019",
+      "text": "GSTR-3B FAQ > Section 1\n1. Have you made any supply of goods/services (including nil rated, exempt and non-GST supplies) or received any supplies\nliable to reverse charge during this tax period?",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 1",
+        "kind": "text",
+        "page": 4,
+        "page_end": 4
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0020",
+      "text": "GSTR-3B FAQ > Section 2\n2. Have you made any inter-state supplies to unregistered persons, composition taxable persons or UIN holders?",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 2",
+        "kind": "text",
+        "page": 4,
+        "page_end": 4
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0021",
+      "text": "GSTR-3B FAQ > Section 3\n3. Do you have any claim/reversal of Input tax credit (ITC) on purchase of goods or receipt of services?",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 3",
+        "kind": "text",
+        "page": 4,
+        "page_end": 4
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0022",
+      "text": "GSTR-3B FAQ > Section 4\n4. Have you received any nil rated, exempt or non-GST supplies during this tax period?",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 4",
+        "kind": "text",
+        "page": 4,
+        "page_end": 4
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0023",
+      "text": "GSTR-3B FAQ > Section 5\n5. Do you have any interest or late fee (including carry forward late-fee) liability to be paid?",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 5",
+        "kind": "text",
+        "page": 4,
+        "page_end": 4
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0024",
+      "text": "GSTR-3B FAQ > Section 6\n6. Do you have any tax liability due to Form GST TRAN-1?",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 6",
+        "kind": "text",
+        "page": 4,
+        "page_end": 4
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0025",
+      "text": "GSTR-3B FAQ > Section 7\n7. Any other liability which is liable to be paid by you while filing your return?",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 7",
+        "kind": "text",
+        "page": 4,
+        "page_end": 4
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0026",
+      "text": "GSTR-3B FAQ > Section 2\n2. What are the conditions required for NIL filing?\nThe questionnaire page is hidden by default if any of the below mentioned conditions are not satisfied. By default, Is nil\nreturn will be marked as No and if conditions are satisfied then Is Nil will be marked as yes which can be changed to no.\nAfter that taxpayer able to file Nil Return by clicking on Yes button.\nA Nil return can only be filed if all the following conditions are satisfied:",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 2",
+        "kind": "text",
+        "page": 4,
+        "page_end": 4
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0027",
+      "text": "GSTR-3B FAQ > Section 1\n1. No data is auto-populated from Form GSTR-1 or IFF (applicable only if Form GSTR-1 was filed as a Nil return).",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 1",
+        "kind": "text",
+        "page": 4,
+        "page_end": 4
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0028",
+      "text": "GSTR-3B FAQ > Section 2\n2. No data is auto-populated from Form GSTR-2B (which indicates no Form GSTR-2B was generated for the period).",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 2",
+        "kind": "text",
+        "page": 4,
+        "page_end": 4
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0029",
+      "text": "GSTR-3B FAQ > Section 3\n3. No manual entries have been made by the taxpayer.",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 3",
+        "kind": "text",
+        "page": 4,
+        "page_end": 4
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0030",
+      "text": "GSTR-3B FAQ > Section 4\n4. There is no outstanding interest or late fee liability.\nIf any of these conditions is not fulfilled, the taxpayer cannot select the Nil File option.\nFor example:\n• A Taxpayer has filed Form GSTR-1 using is Nil filing checkbox for Feb. 24 return period.\n• There was no interest and late fees liability for this return period.\n• No manual entry made by the taxpayer.\n• Form GSTR-2B not generated due to any technical reason or user is filing before cut-off date hence no auto-population\nhappened.\nHere all conditions satisfy, taxpayer can file Nil form for Form GSTR 3B.",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 4",
+        "kind": "text",
+        "page": 4,
+        "page_end": 4
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0031",
+      "text": "GSTR-3B FAQ > Section 3\n3. Will I be able to file NIL GSTR-3B, in case the interest is auto-drafted by\nsystem in previous period?\nNo, Nil Form GSTR-3B cannot be filed if you have system calculated interest present for the current return period and the Nil\nfiling option would be disabled.\nSystem generated GSTR-3B",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 3",
+        "kind": "text",
+        "page": 4,
+        "page_end": 4
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0032",
+      "text": "GSTR-3B FAQ > Section 1\n1. When will the system generated GSTR-3B be generated?\nSystem generated Form GSTR-3B will be generated and will be available on their GSTR-3B dashboard page on the basis of\nForm GSTR-1/1A or Form GSTR-2B (monthly or quarterly frequency), after Form GSTR-1/1A has been filed by taxpayer\nand/or Form GSTR-2B has been generated.\nGoods and Services Tax\nClick here to see this page in full context\nGSTR3B\nClick here to see this page in full context\n11/30/26, 6:19 PM\nGSTR3B\nhttps://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm\n4/14\nNote: Values that are auto-drafted in the system generated GSTR-3B from Forms GSTR-1/1A and GSTR-2B and previous\nperiod GSTR-3B should are not final and are editable by the taxpayer.",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 1",
+        "kind": "text",
+        "page": 4,
+        "page_end": 5
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0033",
+      "text": "GSTR-3B FAQ > Section 2\n2. What is the significance of system generated Form GSTR-3B?\nSystem Generated GSTR-3B has been provided to taxpayers for:\nAssistance in filing Form GSTR-3B.\nMinimizing errors and mismatch in return filing.\nImproving overall compliance.\nAssistance in long-term reconciliation of Forms GSTR-1/1A and GSTR-2B with Form GSTR-3B.",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 2",
+        "kind": "text",
+        "page": 5,
+        "page_end": 5
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0034",
+      "text": "GSTR-3B FAQ > Section 3\n3. Which details of Form GSTR-3B are generated by GST Portal in “SYSTEM\nGENERATED GSTR-3B\" PDF based on filed Form GSTR-1/1A?\nFollowing details in tables 3.1 and 3.2 of Form GSTR-3B are generated by GST Portal, based on Form GSTR-1/1A filed by\nthe respective taxpayer:\nTable in Form GSTR-3B\nTable in Form GSTR-1/1A\nTable\nNumber\nTable Description\nTable 3.1 (a) of GSTR-3B\n4A\nTaxable outward supplies made to registered persons (other than zero\nrated supplies)\n4B\nOutward supplies made to registered persons attracting tax on reverse\ncharge\n5\nTaxable outward inter-state supplies made to un-registered persons\n(where invoice value is more than Rs. 1 lakhs)\n6C\nDeemed exports\n7A\nTaxable outward intra-state supplies made to un-registered persons\n7B\nTaxable outward inter-state supplies made to un-registered persons\n(where invoice value is upto Rs. 1 lakhs)\n9A\nAmendments made to invoices declared in previous tax periods in\nTables-4, 5 and 6C.\n9B\nCredit/Debit Notes pertaining to invoices declared in Tables-4, 5, 6C\nand 15.\n9C\nAmendments to Credit/Debit Notes pertaining to invoices declared in\nTables-4, 5, 6C and 15.\n10A\nAmendment to taxable outward intra-state supplies made to un-\nregistered persons declared in Table-7 in previous tax periods\n10B\nAmendment to taxable outward intra-state supplies made to un-\nregistered persons declared in Table-7 in previous tax periods\nGoods and Services Tax\nClick here to see this page in full context\nGSTR3B\nClick here to see this page in full context\n11/30/26, 6:19 PM\nGSTR3B\nhttps://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm\n5/14\n11_I_A1\nAdvance amount received in the tax period - Intra-state\n11_I_A2\nAdvance amount received in the tax period - Inter-state\n11_I_B1\nAdvance amount received in earlier tax period and adjusted against\nsupplies being shown in this tax period-Intra-state\n11_I_B2\nAdvance amount received in earlier tax period and adjusted against\nsupplies being shown in this tax period - Inter-state\n11_II\nAmendments to information regarding advances in previous tax\nperiods\nTable 3.1 (b) of GSTR-3B\n6A\nExports\n6B\nSupplies made to SEZ unit or SEZ developer\n9A\nAmendments made to invoices declared in previous tax periods in\nTable-6A, 6B\n9B\nCredit/Debit Notes pertaining to invoices declared in Table-6A,6B\n9C\nAmendments to Credit/Debit Notes pertaining to invoices declared in\nTables-6A, 6B\n15",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 3",
+        "kind": "text",
+        "page": 5,
+        "page_end": 6
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0035",
+      "text": "GSTR-3B FAQ > Section 3\nTable-6A, 6B\n9B\nCredit/Debit Notes pertaining to invoices declared in Table-6A,6B\n9C\nAmendments to Credit/Debit Notes pertaining to invoices declared in\nTables-6A, 6B\n15\nTaxable supplies made to SEZ unit or SEZ developer through ECO on\nwhich ECO is liable to pay tax u/s 9(5) - Registered to Registered\n15\nTaxable supplies made to SEZ unit or SEZ developer through ECO on\nwhich ECO is liable to pay tax u/s 9(5) - Unregistered to Registered\n15A(I)\nAmendments to taxable supplies made to SEZ unit or SEZ developer\nthrough ECO on which ECO is liable to pay tax u/s 9(5) - Registered\nto Registered\n15A(I)\nAmendments to taxable supplies made to SEZ unit or SEZ developer\nthrough ECO on which ECO is liable to pay tax u/s 9(5) - Unregistered\nto Registered\nTable 3.1 (c) of GSTR-3B\n8\nNil rated and exempted supplies (columns 2 and 3)\nTable 3.1 (e) of GSTR-3B\n8\nNon-GST outward supplies (column 4)\nTable 3.1.1(i) of GSTR-3B\n15\nTaxable supplies made through ECO on which ECO is liable to pay tax\nu/s 9(5) - Registered to Registered\n15\nTaxable supplies made through ECO on which ECO is liable to pay tax\nu/s 9(5) - Registered to Unregistered\n15\nTaxable supplies made through ECO on which ECO is liable to pay tax\nu/s 9(5) -\nUnregistered to Registered\n15\nTaxable supplies made through ECO on which ECO is liable to pay tax\nu/s 9(5) -\nUnregistered to Unregistered\n15A(I)\nAmendments to taxable supplies made through ECO on which ECO is\nliable to pay tax u/s 9(5) – Registered to Registered\n15A(I)\nAmendments to taxable supplies made through ECO on which ECO is\nliable to pay tax u/s 9(5) – Unregistered to Registered\n15A(II)\nAmendments to taxable supplies made through ECO on which ECO is\nliable to pay tax u/s 9(5) – Registered to Unregistered\n15A(II)\nAmendments to taxable supplies made through ECO on which ECO is\nliable to pay tax u/s 9(5) – Unregistered to Unregistered\nTable 3.1.1(ii) of GSTR-3B\n14(b)\nSupplies made through ECO - Liable to pay tax u/s 9(5)\n14A(b)\nAmended Supplies made through ECO - Liable to pay tax u/s 9(5)\nGoods and Services Tax\nClick here to see this page in full context\nGSTR3B\nClick here to see this page in full context\n11/30/26, 6:19 PM\nGSTR3B\nhttps://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm\n6/14\nTable 3.2 (Supplies made to\nUnregistered persons)\n5\nTaxable outward inter-state supplies made to un-registered persons\n(where invoice value is more than Rs. 1 lakhs)\n7B",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 3",
+        "kind": "text",
+        "page": 6,
+        "page_end": 7
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0036",
+      "text": "GSTR-3B FAQ > Section 3\n6/14\nTable 3.2 (Supplies made to\nUnregistered persons)\n5\nTaxable outward inter-state supplies made to un-registered persons\n(where invoice value is more than Rs. 1 lakhs)\n7B\nTaxable outward inter-state supplies made to un-registered persons\n(where invoice value is upto Rs. 1 lakhs)\n9A\nAmendments made to invoices declared in previous tax periods in\nTable-5\n9B\nCredit/Debit Notes pertaining to invoices declared in Table-5\n9C\nAmendments to Credit/Debit Notes pertaining to Credit/Debit notes\ndeclared in Table-9B\n10B\nAmendment to taxable outward inter-state supplies made to un-\nregistered persons declared in Table-7 in previous tax periods\n11_I_A2\nAdvance amount received in the tax period - Inter-state\n11_I_B2\nAdvance amount received in earlier tax period and adjusted against\nsupplies being shown in this tax period - Inter-state\n11_II\nAmendments to information regarding advances in previous tax\nperiods and amendments to information regarding adjustment\nagainst supplies\n15\nTaxable supplies made through ECO on which ECO is liable to pay tax\nu/s 9(5) - Registered to Unregistered\n15\nTaxable supplies made through ECO on which ECO is liable to pay tax\nu/s 9(5) - Unregistered to Unregistered\n15A(II)\nAmendments to taxable supplies made through ECO on which ECO is\nliable to pay tax u/s 9(5) - Registered to Unregistered\n15A(II)\nAmendments to taxable supplies made through ECO on which ECO is\nliable to pay tax u/s 9(5) - Unregistered to Unregistered\nNote: All inter-state advances declared in Table 11 of Form GSTR-1/1A are being\nreflected here, irrespective of the fact whether these are received from registered\nor unregistered person. However, starting from Oct 2025 taxperiod, advances data\nwill no longer flow into table 3.2.\nTable 3.2 (Supplies made to\nComposition taxable persons)\n4A\nTaxable outward supplies made to registered persons (other than zero\nrated supplies)\n9A\nAmendments made to invoices declared in previous tax periods in\nTable-4A\n9B\nCredit/Debit Notes pertaining to invoices declared in Table-4A\n9C\nAmendments to Credit/Debit Notes pertaining to invoices declared in\nTable-9B\n15\nTaxable supplies made through ECO on which ECO is liable to pay tax\nu/s 9(5) - Registered to Registered\n15\nTaxable supplies made through ECO on which ECO is liable to pay tax\nu/s 9(5) - Unregistered to Registered\n15A(I)\nAmendments to taxable supplies made through ECO on which ECO is",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 3",
+        "kind": "text",
+        "page": 6,
+        "page_end": 7
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0037",
+      "text": "GSTR-3B FAQ > Section 3\n15\nTaxable supplies made through ECO on which ECO is liable to pay tax\nu/s 9(5) - Unregistered to Registered\n15A(I)\nAmendments to taxable supplies made through ECO on which ECO is\nliable to pay tax u/s 9(5) - Registered to Registered\n15A(I)\nAmendments to taxable supplies made through ECO on which ECO is\nliable to pay tax u/s 9(5) - Unregistered to Registered\nTable 3.2 (Supplies made to UIN\nholders)\n4A\nTaxable outward supplies made to registered persons (other than zero\nrated supplies)\nGoods and Services Tax\nClick here to see this page in full context\nGSTR3B\nClick here to see this page in full context\n11/30/26, 6:19 PM\nGSTR3B\nhttps://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm\n7/14\n9A\nAmendments made to invoices declared in previous tax periods in\nTable-4A\n9B\nCredit/Debit Notes pertaining to invoices declared in Table-4A\n9C\nAmendments to Credit/Debit Notes pertaining to invoices declared in\nTable-9B\n15\nTaxable supplies made through ECO on which ECO is liable to pay tax\nu/s 9(5) - Registered to Registered\n15\nTaxable supplies made through ECO on which ECO is liable to pay tax\nu/s 9(5) - Unregistered to Registered\n15A(I)\nAmendments to taxable supplies made through ECO on which ECO is\nliable to pay tax u/s 9(5) - Registered to Registered\n15A(I)\nAmendments to taxable supplies made through ECO on which ECO is\nliable to pay tax u/s 9(5) - Unregistered to Registered",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 3",
+        "kind": "text",
+        "page": 7,
+        "page_end": 8
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0038",
+      "text": "GSTR-3B FAQ > Section 3\n| Table in Form GSTR-3B | Table in Form GSTR-1/1A |  |\n| --- | --- | --- |\n|  | Table Number | Table Description |\n| Table 3.1 (a) of GSTR-3B | 4A | Taxable outward supplies made to registered persons (other than zero rated supplies) |\n|  | 4B | Outward supplies made to registered persons attracting tax on reverse charge |\n|  | 5 | Taxable outward inter-state supplies made to un-registered persons (where invoice value is more than Rs. 1 lakhs) |\n|  | 6C | Deemed exports |\n|  | 7A | Taxable outward intra-state supplies made to un-registered persons |\n|  | 7B | Taxable outward inter-state supplies made to un-registered persons (where invoice value is upto Rs. 1 lakhs) |\n|  | 9A | Amendments made to invoices declared in previous tax periods in Tables-4, 5 and 6C. |\n|  | 9B | Credit/Debit Notes pertaining to invoices declared in Tables-4, 5, 6C and 15. |\n|  | 9C | Amendments to Credit/Debit Notes pertaining to invoices declared in Tables-4, 5, 6C and 15. |\n|  | 10A | Amendment to taxable outward intra-state supplies made to un- registered persons declared in Table-7 in previous tax periods |\n|  | 10B | Amendment to taxable outward intra-state supplies made to un- registered persons declared in Table-7 in previous tax periods |",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 3",
+        "kind": "table",
+        "page": 5,
+        "page_end": 5
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0039",
+      "text": "GSTR-3B FAQ > Section 3\n|  | G | STRG3oBods and Services Ta | 11 I A1 x __ | Advance amount received in the tax period - Intra-state Click here to see this page in full con | text |\n| --- | --- | --- | --- | --- | --- |\n|  |  |  |  | Advance amount received in the tax period - Inter-state |  |\n|  |  |  | 11 I A2 __ |  |  |\n|  |  |  | 11 I B1 __ | Advance amount received in earlier tax period and adjusted against supplies being shown in this tax period-Intra-state |  |\n|  |  |  | 11 I B2 __ | Advance amount received in earlier tax period and adjusted against supplies being shown in this tax period - Inter-state |  |\n|  |  |  | 11 II _ | Amendments to information regarding advances in previous tax periods |  |\n|  | Table 3.1 (b) of GSTR-3B |  | 6A | Exports |  |\n|  |  |  | 6B | Supplies made to SEZ unit or SEZ developer |  |\n|  |  |  | 9A | Amendments made to invoices declared in previous tax periods in Table-6A, 6B |  |\n|  |  |  | 9B | Credit/Debit Notes pertaining to invoices declared in Table-6A,6B |  |\n|  |  |  | 9C | Amendments to Credit/Debit Notes pertaining to invoices declared in Tables-6A, 6B |  |\n|  |  |  | 15 | Taxable supplies made to SEZ unit or SEZ developer through ECO on which ECO is liable to pay tax u/s 9(5) - Registered to Registered |  |\n|  |  |  | 15 | Taxable supplies made to SEZ unit or SEZ developer through ECO on which ECO is liable to pay tax u/s 9(5) - Unregistered to Registered |  |\n|  |  |  | 15A(I) | Amendments to taxable supplies made to SEZ unit or SEZ developer through ECO on which ECO is liable to pay tax u/s 9(5) - Registered to Registered |  |\n|  |  |  | 15A(I) | Amendments to taxable supplies made to SEZ unit or SEZ developer through ECO on which ECO is liable to pay tax u/s 9(5) - Unregistered to Registered |  |\n|  | Table 3.1 (c) of GSTR-3B |  | 8 | Nil rated and exempted supplies (columns 2 and 3) |  |\n|  | Table 3.1 (e) of GSTR-3B |  | 8 | Non-GST outward supplies (column 4) |  |\n|  | Table 3.1.1(i) of GSTR-3B |  | 15 | Taxable supplies made through ECO on which ECO is liable to pay tax u/s 9(5) - Registered to Registered |  |\n|  |  |  | 15 | Taxable supplies made through ECO on which ECO is liable to pay tax u/s 9(5) - Registered to Unregistered |  |\n|  |  |  | 15 | Taxable supplies made through ECO on which ECO is liable to pay tax u/s 9(5) - Unregistered to Registered |  |",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 3",
+        "kind": "table",
+        "page": 6,
+        "page_end": 6
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0040",
+      "text": "GSTR-3B FAQ > Section 3\n|  | G | STRG3oBods and Services Ta | 11 I A1 x __ | Advance amount received in the tax period - Intra-state Click here to see this page in full con | text |\n| --- | --- | --- | --- | --- | --- |\n|  |  |  | 15 | Taxable supplies made through ECO on which ECO is liable to pay tax u/s 9(5) - Unregistered to Unregistered |  |\n|  |  |  | 15A(I) | Amendments to taxable supplies made through ECO on which ECO is liable to pay tax u/s 9(5) – Registered to Registered |  |\n|  |  |  | 15A(I) | Amendments to taxable supplies made through ECO on which ECO is liable to pay tax u/s 9(5) – Unregistered to Registered |  |\n|  |  |  | 15A(II) | Amendments to taxable supplies made through ECO on which ECO is liable to pay tax u/s 9(5) – Registered to Unregistered |  |\n|  |  |  | 15A(II) | Amendments to taxable supplies made through ECO on which ECO is liable to pay tax u/s 9(5) – Unregistered to Unregistered |  |\n|  | Table 3.1.1(ii) of GSTR-3B |  | 14(b) | Supplies made through ECO - Liable to pay tax u/s 9(5) |  |\n|  |  |  | 14A(b) | Amended Supplies made through ECO - Liable to pay tax u/s 9(5) |  |",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 3",
+        "kind": "table",
+        "page": 6,
+        "page_end": 6
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0041",
+      "text": "GSTR-3B FAQ > Section 3\n|  | G | STRG3oBods and Services Ta | x5 | Taxable outward inter-state supplies made to un-registered persons Click here to see this page in full con (where invoice value is more than Rs. 1 lakhs) | text |\n| --- | --- | --- | --- | --- | --- |\n|  | Table 3.2 (Supplies made to Unregistered persons) |  | 7B | Taxable outward inter-state supplies made to un-registered persons (where invoice value is upto Rs. 1 lakhs) |  |\n|  |  |  | 9A | Amendments made to invoices declared in previous tax periods in Table-5 |  |\n|  |  |  | 9B | Credit/Debit Notes pertaining to invoices declared in Table-5 |  |\n|  |  |  | 9C | Amendments to Credit/Debit Notes pertaining to Credit/Debit notes declared in Table-9B |  |\n|  |  |  | 10B | Amendment to taxable outward inter-state supplies made to un- registered persons declared in Table-7 in previous tax periods |  |\n|  |  |  | 11 I A2 __ | Advance amount received in the tax period - Inter-state |  |\n|  |  |  | 11 I B2 __ | Advance amount received in earlier tax period and adjusted against supplies being shown in this tax period - Inter-state |  |\n|  |  |  | 11 II _ | Amendments to information regarding advances in previous tax periods and amendments to information regarding adjustment against supplies |  |\n|  |  |  | 15 | Taxable supplies made through ECO on which ECO is liable to pay tax u/s 9(5) - Registered to Unregistered |  |\n|  |  |  | 15 | Taxable supplies made through ECO on which ECO is liable to pay tax u/s 9(5) - Unregistered to Unregistered |  |\n|  |  |  | 15A(II) | Amendments to taxable supplies made through ECO on which ECO is liable to pay tax u/s 9(5) - Registered to Unregistered |  |\n|  |  |  | 15A(II) | Amendments to taxable supplies made through ECO on which ECO is liable to pay tax u/s 9(5) - Unregistered to Unregistered |  |\n|  |  |  | Note: All inter-state advances declared in Table 11 of Form GSTR-1/1A are being reflected here, irrespective of the fact whether these are received from registered or unregistered person. However, starting from Oct 2025 taxperiod, advances data will no longer flow into table 3.2. |  |  |\n|  | Table 3.2 (Supplies made to Composition taxable persons) |  | 4A | Taxable outward supplies made to registered persons (other than zero rated supplies) |  |\n|  |  |  | 9A | Amendments made to invoices declared in previous tax periods in Table-4A |  |",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 3",
+        "kind": "table",
+        "page": 7,
+        "page_end": 7
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0042",
+      "text": "GSTR-3B FAQ > Section 3\n|  | G | STRG3oBods and Services Ta | x5 | Taxable outward inter-state supplies made to un-registered persons Click here to see this page in full con (where invoice value is more than Rs. 1 lakhs) | text |\n| --- | --- | --- | --- | --- | --- |\n|  |  |  | 9B | Credit/Debit Notes pertaining to invoices declared in Table-4A |  |\n|  |  |  | 9C | Amendments to Credit/Debit Notes pertaining to invoices declared in Table-9B |  |\n|  |  |  | 15 | Taxable supplies made through ECO on which ECO is liable to pay tax u/s 9(5) - Registered to Registered |  |\n|  |  |  | 15 | Taxable supplies made through ECO on which ECO is liable to pay tax u/s 9(5) - Unregistered to Registered |  |\n|  |  |  | 15A(I) | Amendments to taxable supplies made through ECO on which ECO is liable to pay tax u/s 9(5) - Registered to Registered |  |\n|  |  |  | 15A(I) | Amendments to taxable supplies made through ECO on which ECO is liable to pay tax u/s 9(5) - Unregistered to Registered |  |\n|  | Table 3.2 (Supplies made to UIN holders) |  | 4A | Taxable outward supplies made to registered persons (other than zero rated supplies) |  |",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 3",
+        "kind": "table",
+        "page": 7,
+        "page_end": 7
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0043",
+      "text": "GSTR-3B FAQ > Section 4\n4. Which tables are auto-drafted from Form GSTR-1/1A to Form GSTR-3B?\nTable 3.1 (a), (b), (c), (e) Details of Outward supplies and 3.2 Inter-State supplies made to unregistered persons, composition\ntaxable persons and UIN holders are auto-drafted in Form GSTR-3B from Form GSTR-1/1A.",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 4",
+        "kind": "text",
+        "page": 8,
+        "page_end": 8
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0044",
+      "text": "GSTR-3B FAQ > Section 5\n5. Which tables are auto-drafted from Form GSTR-2B to Form GSTR-3B?\nThe following tables are auto-drafted in Form GSTR-3B from Form GSTR-2B:\n• Table 3.1(d) Inward supplies liable to reverse charge (relating to liability) and\n• Table 4(A)(1) Import of Goods,\n• Table 4(A)(3) Inward supplies liable to reverse charge (relating to eligible ITC),\n• Table 4(A)(4) Inward supplies from ISD\n• Table 4(A)(5) All other ITC and\n• 4(B) (2) Others",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 5",
+        "kind": "text",
+        "page": 8,
+        "page_end": 8
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0045",
+      "text": "GSTR-3B FAQ > Section 6\n6. Which table will be auto-drafted with details of liabilities from previous return\nperiod?\nInterest values in Table 5.1 will be auto populated on the basis of breakup of tax liabilities provided in previous return period.",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 6",
+        "kind": "text",
+        "page": 8,
+        "page_end": 8
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0046",
+      "text": "GSTR-3B FAQ > Section 7\n7. I had already saved data in Form GSTR-3B before filing my Form GSTR-1/1A. Will\nthe liabilities details from my Form GSTR-1/1A be auto-populated in Form GSTR-3B?\nNo. The liability details will not get auto-populated in table 3.1 (a,b,c,e) and table 3.2, if you have some saved data in Form\nGSTR-3B. The system generated PDF will have the complete data. On mouse hover of each cell, the system computed value\nand value entered by taxpayer will be displayed. Taxpayer can may take reference from the values present in system\ngenerated PDF with the details provided and file Form GSTR-3B.",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 7",
+        "kind": "text",
+        "page": 8,
+        "page_end": 8
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0047",
+      "text": "GSTR-3B FAQ > Section 8\n8. I have already saved data in Form GSTR-3B and before my Form GSTR-2B is\ngenerated. Will the ITC details from Form GSTR-2B be auto-populated in Form GSTR-\nGoods and Services Tax\nClick here to see this page in full context\nGSTR3B\nClick here to see this page in full context\n11/30/26, 6:19 PM\nGSTR3B\nhttps://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm\n8/14\n3B?\nNo. The ITC details will not get auto-populated in table 3.1 (d), if you have some saved data in Form GSTR-3B. The system\ngenerated PDF will have the complete data. On hovering mouse over each cell, the system computed value and value\nentered by taxpayer will be displayed. Taxpayer can may take reference from the values present in system generated PDF\nwith the details provided and file Form GSTR-3B.",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 8",
+        "kind": "text",
+        "page": 8,
+        "page_end": 9
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0048",
+      "text": "GSTR-3B FAQ > Section 8\n|  | G | STRG3oBods and Services Ta | x9A | Amendments made to invoices declared in previous tax periods in Click here to see this page in full con Table-4A | text |\n| --- | --- | --- | --- | --- | --- |\n|  |  |  | 9B | Credit/Debit Notes pertaining to invoices declared in Table-4A |  |\n|  |  |  | 9C | Amendments to Credit/Debit Notes pertaining to invoices declared in Table-9B |  |\n|  |  |  | 15 | Taxable supplies made through ECO on which ECO is liable to pay tax u/s 9(5) - Registered to Registered |  |\n|  |  |  | 15 | Taxable supplies made through ECO on which ECO is liable to pay tax u/s 9(5) - Unregistered to Registered |  |\n|  |  |  | 15A(I) | Amendments to taxable supplies made through ECO on which ECO is liable to pay tax u/s 9(5) - Registered to Registered |  |\n|  |  |  | 15A(I) | Amendments to taxable supplies made through ECO on which ECO is liable to pay tax u/s 9(5) - Unregistered to Registered |  |",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 8",
+        "kind": "table",
+        "page": 8,
+        "page_end": 8
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0049",
+      "text": "GSTR-3B FAQ > Section 9\n9. Can I edit the values auto-populated from Forms GSTR-1/1A & GSTR-2B in Form\nGSTR-3B?\nYes, currently, the auto-populated values in GSTR-3B are editable. However, the tile with the edited field will be highlighted in\nRED and a warning message will be displayed in case the values are edited in the following manner:\n• Table 3.1 (a, b, c, d, e ) & 3.2 and 4B – if edited downwards\n• Table 4A – if edited upwards\nThe System will display both, auto-populated value and edited value upon hovering the mouse over the box .",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 9",
+        "kind": "text",
+        "page": 9,
+        "page_end": 9
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0050",
+      "text": "GSTR-3B FAQ > Section 10\n10. How can I download system generated GSTR-3B?\nYou can download system generated GSTR-3B in PDF format on clicking of SYSTEM GENERATED GSTR-3B button.",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 10",
+        "kind": "text",
+        "page": 9,
+        "page_end": 9
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0051",
+      "text": "GSTR-3B FAQ > Section 11\n11. Why does downloading the System generated GSTR-3B button is disabled, even\nthough I am a monthly GSTR-1/1A filer?\nIn case you have not filed your monthly GSTR-1/1A for the selected month or the GSTR-2B for the selected month is\ngenerated, then the system generated GSTR-3B button will be disabled.",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 11",
+        "kind": "text",
+        "page": 9,
+        "page_end": 9
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0052",
+      "text": "GSTR-3B FAQ > Section 12\n12. If only GSTR-2B is generated and GSTR-1/1A is not filed, how will the auto-\npopulation work?\nThe system generated Form GSTR-3B is partially available as you have not filed your Form GSTR-1/1A. Form GSTR-1/1A is\na statement of your Inward supplies and it is always advised to file Form GSTR-1/1A before proceeding to file Form GSTR-3B.",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 12",
+        "kind": "text",
+        "page": 9,
+        "page_end": 9
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0053",
+      "text": "GSTR-3B FAQ > Section 13\n13. If GSTR-1/1A is filed, but GSTR-2B is not generated, how will the auto-population\nwork?\nIn Form GSTR-3B the auto-population will be partially available in table 3.1 (a, b, c, e) and table 3.2. Table 3.2 (d) and table 4\nwill be auto-drafted once the Form GSTR-2B is generated.",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 13",
+        "kind": "text",
+        "page": 9,
+        "page_end": 9
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0054",
+      "text": "GSTR-3B FAQ > Section 14\n14. Why is the warning message displayed when I am filing the Form GSTR-3B?\nIn case you have made any upward/ downward variance to the auto-drafted details from Forms GSTR-1 & GSTR-2B in Form\nGSTR-3B, then the field(s) edited will be highlighted in red color and warning message is displayed. However, you can still\nproceed to make payment and continue to file Form GSTR-3B.",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 14",
+        "kind": "text",
+        "page": 9,
+        "page_end": 9
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0055",
+      "text": "GSTR-3B FAQ > Section 15\n15. In the system generated PDF, only the interest values are displayed, why so?\nGoods and Services Tax\nClick here to see this page in full context\nGSTR3B\nClick here to see this page in full context\n11/30/26, 6:19 PM\nGSTR3B\nhttps://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm\n9/14\nIn cases where in the Form GSTR-1 is not filed and Form GSTR-2B for is not generated for the current month, but there is\nsome interest liability due to filing of Form GSTR-3B of previous return period, the system generated PDF will have only\ninterest values. For GSTR-1, which is not filed and for GSTR-2B, which is not generated, no values will be displayed.",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 15",
+        "kind": "text",
+        "page": 9,
+        "page_end": 10
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0056",
+      "text": "GSTR-3B FAQ > Section 16\n16. Will the interest computed by system be on gross liability or net liability?\nInterest will be computed by the system in accordance with the first proviso to Section-50 of the CGST Act, 2017, as\namended. Consequently, interest for the liability pertaining to the present period will be levied only on the portion of the liability\nwhich is discharged by debiting the electronic cash ledger (Net liability), and on the entire liability if the liability pertains to\nprevious period(s) (Gross liability).\nEntering Details in Form GSTR-3B",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 16",
+        "kind": "text",
+        "page": 10,
+        "page_end": 10
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0057",
+      "text": "GSTR-3B FAQ > Section 1\n1. Will there be any invoice matching in Form GSTR-3B?\nNo, all the details in Form GSTR-3B will be self declared in summary manner and the taxes will be paid based on the table 6\nof Form GSTR-3B (refer to the Rules as available on the GST Council or CBIC website, applicable for Form GSTR-3B Form).",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 1",
+        "kind": "text",
+        "page": 10,
+        "page_end": 10
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0058",
+      "text": "GSTR-3B FAQ > Section 2\n2. Will the Utilize cash/ITC functionality be available for discharging return related\nliabilities?\nNo, all the details in Form GSTR-3B will be declared in a consolidated manner by the taxpayer and the taxes will be paid\nbased on the table 6 of Form GSTR-3B.",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 2",
+        "kind": "text",
+        "page": 10,
+        "page_end": 10
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0059",
+      "text": "GSTR-3B FAQ > Section 2\n2. What should be the mode of payment for the liabilities under table 3.1.1?\nThe tax liabilities declared in row (i) in table 3.1.1 are reflected under ‘Other than reverse charge’. These liabilities, however,\nmust be paid in cash only.",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 2",
+        "kind": "text",
+        "page": 10,
+        "page_end": 10
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0060",
+      "text": "GSTR-3B FAQ > Section 3\n3. From which return period table 3.1.1 is made available in Form GSTR-3B?\nThe table 3.1.1 Supplies notified under section 9(5) of the CGST Act, 2017 has been made available from July Return period.\nFor taxpayers who have opted for QRMP scheme, it is made available from Jul-Sep return period.",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 3",
+        "kind": "text",
+        "page": 10,
+        "page_end": 10
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0061",
+      "text": "GSTR-3B FAQ > Section 4\n4. One is required to Confirm after entering data in each section in Form GSTR-3B.\nWill the GST System save the confirmed data if a taxpayer exits without completing\nthe form?\nNo, to ensure that the furnished data is saved in a partially complete Form GSTR-3B, a tax payer is required to click on Save\nForm GSTR-3B before closing the form.",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 4",
+        "kind": "text",
+        "page": 10,
+        "page_end": 10
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0062",
+      "text": "GSTR-3B FAQ > Section 5\n5. I applied for GST registration on 25th September 2018 after crossing the threshold\nlimit on 23rd August 2018. The registration certificate was issued to me on 5th\nOctober 2018. I am not able to select the return period of August 2018 on my Returns\ndashboard. Why?\nGoods and Services Tax\nClick here to see this page in full context\nGSTR3B\nClick here to see this page in full context\n11/30/26, 6:19 PM\nGSTR3B\nhttps://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm\n10/14\nYou cannot select the return period prior to the effective date of registration. In such case, effective date of registration is 25th\nSeptember 2018. You must declare all your liabilities and other details (w.e.f. 23rd August 2018) in the first return to be filed by\nyou (i.e. in the return of the month of September, 2018).",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 5",
+        "kind": "text",
+        "page": 10,
+        "page_end": 11
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0063",
+      "text": "GSTR-3B FAQ > Section 6\n6. Where do I have to enter details of inward taxable supply?\nYou are not required to enter all details of inward taxable supply. Only details of Eligible and Ineligible ITC need to be declared\nin table 4.",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 6",
+        "kind": "text",
+        "page": 11,
+        "page_end": 11
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0064",
+      "text": "GSTR-3B FAQ > Section 7\n7. Where should I declare details of outward exempt/ nil rated/ non-GST inward\nsupplies?\nYou can enter details of outward exempt/ nil rated/ non-GST inward supplies in table 3.1(c) and 3.1(e) Exempt, nil and Non-\nGST outward supplies.",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 7",
+        "kind": "text",
+        "page": 11,
+        "page_end": 11
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0065",
+      "text": "GSTR-3B FAQ > Section 8\n8. I am facing problem while filing Form GSTR-3B, even though I have entered all\ndetails in it. After submitting the form, all values are automatically reflecting as \"Zero\"\nand the status of the Form is showing submitted. Why?\nThis issue has occurred because you have tried to make payment, without saving the details added in Form Form GSTR-3B.\nYou must always save the form, before proceeding towards making payment.",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 8",
+        "kind": "text",
+        "page": 11,
+        "page_end": 11
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0066",
+      "text": "GSTR-3B FAQ > Section 9\n9. Is it mandatory to provide tax liability breakup if the return is filed within the due\ndate?\nIf any tax liability pertains to previous tax period(s), then the same has to be provided by the taxpayer for correct computation\nof the interest liability by the system. You can click on TAX LIABILIY BREAKUP, AS APPLICABLE button to provide tax-period\nwise breakup of liability while filing GSTR 3B.",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 9",
+        "kind": "text",
+        "page": 11,
+        "page_end": 11
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0067",
+      "text": "GSTR-3B FAQ > Section 10\n10. What is the purpose of RE-COMPUTE INTEREST button in table 5.1 interest and\nlate fee for previous tax period of Form GSTR 3B?\nThe purpose of RE-COMPUTE INTEREST button is to allow the system to recompute interest in case you feel there is any\ndiscrepancy in the system computed interest. On click of the RE-COMPUTE INTEREST button, the system will re-compute\nthe interest based on the latest parameters and update the system generated GSTR-3B PDF.\nThere is no limit on the number of times the RE-COMPUTE INTEREST button can be clicked, and a taxpayer can click the\nRE-COMPUTE INTEREST button as many times as he/she wants to re-compute interest.\nPreview & Filing Form GSTR-3B",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 10",
+        "kind": "text",
+        "page": 11,
+        "page_end": 11
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0068",
+      "text": "GSTR-3B FAQ > Section 1\n1. I have already filed Form GSTR-3B, but now I want to make some modifications. Can\nI file an amendment?\nForm GSTR-3B once filed cannot be revised. Adjustment, if any, may be done while filing Form GSTR-3B for subsequent\nperiod.\nGoods and Services Tax\nClick here to see this page in full context\nGSTR3B\nClick here to see this page in full context\n11/30/26, 6:19 PM\nGSTR3B\nhttps://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm\n11/14",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 1",
+        "kind": "text",
+        "page": 11,
+        "page_end": 11
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0069",
+      "text": "GSTR-3B FAQ > Section 2\n2. Can I preview Form GSTR-3B before submission?\nAfter adding details in various section of the Form GSTR-3B, scroll down the page and click the PREVIEW DRAFT Form\nGSTR-3B button to preview before making payments.\nThe summary of Form GSTR-3B will be displayed in a PDF. If it is incorrect, you can edit the information in the relevant\nsection of the form or else you can click the MAKE PAYMENT/POST CREDIT TO LEDGER button.",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 2",
+        "kind": "text",
+        "page": 12,
+        "page_end": 12
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0070",
+      "text": "GSTR-3B FAQ > Section 3\n3. Can I reset Form GSTR-3B?\nNo, you cannot reset Form GSTR-3B.\nChanging Return Filing Preference",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 3",
+        "kind": "text",
+        "page": 12,
+        "page_end": 12
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0071",
+      "text": "GSTR-3B FAQ > Section 1\n1. I am a monthly filing taxpayer and I wish to change it to quarterly. From where can I\nchange my profile to quarterly?\nTo change your return filing preference, you can click the Change link that gets displayed on the Returns calendar on the\nlanding page after you login to the GST portal.\nYou can also navigate to Services > Returns > Opt-in for Quarterly Return option.\nCancellation and Revocation Scenarios\nGoods and Services Tax\nClick here to see this page in full context\nGSTR3B\nClick here to see this page in full context\n11/30/26, 6:19 PM\nGSTR3B\nhttps://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm\n12/14",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 1",
+        "kind": "text",
+        "page": 12,
+        "page_end": 12
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0072",
+      "text": "GSTR-3B FAQ > Section 1\n1. I am a quarterly filing taxpayer and my registration has been cancelled. By when do\nI need to file Form GSTR-3B?\nIn case your registration gets cancelled in any of the months of a quarter, you will be required to file Form GSTR-3B in the\nsame month.\nFor example:\n• If your registration gets cancelled or suspended during the month of October, you will be required to file Form GSTR-3B for\nOctober in November itself, which you would have otherwise filed in the month of January.\n• If your registration gets cancelled or suspended during the month of November, you will be required to file Form GSTR-3B\nin for October & November in December itself, which you would have otherwise filed in the month of January.\n• If your registration gets cancelled or suspended during the month of December, then with no change you will be required to\nfile Form GSTR-3B for October to December in January itself, which you would have filed otherwise also.",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 1",
+        "kind": "text",
+        "page": 13,
+        "page_end": 13
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0073",
+      "text": "GSTR-3B FAQ > Section 2\n2. What are the various scenarios in case details are saved/submitted/filed in Form\nGSTR-3B and application for cancellation of registration has been restored?\nThe table below explains the various scenarios in case details are saved/submitted/filed in Form GSTR-3B and application for\ncancellation of registration has been restored.\nScenario 1: Restoration of cancellation after details have been saved in last Form GSTR-3B (but not submitted/filed)\nMonth in which\ndetails are saved in\nForm GSTR-3B (but\nnot submitted/filed)\nRestoration date\nForm to be filed which is displayed on GST Portal\nMonth 1\n2nd of Month 1 to 1st of\nMonth 2\nThe GST portal will not display last Form GSTR-3B for Month 1 with\nthe saved details. Month 1 will be treated as not applicable period.\nForm GSTR-3B (Quarterly) for M3 will continue, as usual.\nMonth 2\n2nd of Month 2 to 1st of\nMonth 3\nThe GST portal will not display last Form GSTR-3B for Month 2 with\nthe saved details. Month 2 will be treated as not applicable period.\nForm GSTR-3B (Quarterly) for M3 will continue, as usual.\nScenario 2: Restoration of cancellation after details submitted (Offset done) in last Form GSTR-3B (but not filed)\nMonth in which\ndetails are submitted\nin Form GSTR-3B (but\nnot filed)\nRestoration date\nForm to be filed which is displayed on GST Portal\nMonth 1\n2nd of Month 1 to 1st of\nMonth 2\nThe GST portal will display last Form GSTR-3B for Month 1 for\nmandatory filing. There will be no Form GSTR-3B for Month 2 and\nForm GSTR-3B (Quarterly) for Month 3 will continue, as usual.\nMonth 2\n2nd of Month 2 to 1st of\nMonth 3\nThe GST portal will display last Form GSTR-3B for Month 2 for\nmandatory filing. Form GSTR-3B (Quarterly) for Month 3 will continue,\nas usual.\nScenario 3: Restoration of cancellation after details filed in last Form GSTR-3B\nGoods and Services Tax\nClick here to see this page in full context\nGSTR3B\nClick here to see this page in full context\n11/30/26, 6:19 PM\nGSTR3B\nhttps://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm\n13/14\nMonth in which\ndetails are filed in\nForm GSTR-3B\nRestoration date\nForm to be filed which is displayed on GST Portal\nMonth 1\n2nd of Month 1 to 1st of\nMonth 2\nForm GSTR-3B (Quarterly) for Month 3 will continue, as usual.\nMonth 2\n2nd of Month 2 to 1st of\nMonth 3\nForm GSTR-3B (Quarterly) for Month 3 will continue, as usual.\nGoods and Services Tax\nClick here to see this page in full context",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 2",
+        "kind": "text",
+        "page": 13,
+        "page_end": 14
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0074",
+      "text": "GSTR-3B FAQ > Section 2\nMonth 2\n2nd of Month 2 to 1st of\nMonth 3\nForm GSTR-3B (Quarterly) for Month 3 will continue, as usual.\nGoods and Services Tax\nClick here to see this page in full context\nGSTR3B\nClick here to see this page in full context\n11/30/26, 6:19 PM\nGSTR3B\nhttps://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm\n14/14",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 2",
+        "kind": "text",
+        "page": 14,
+        "page_end": 14
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0075",
+      "text": "GSTR-3B FAQ > Section 2\n| Month in which details are saved in Form GSTR-3B (but not submitted/filed) | Restoration date | Form to be filed which is displayed on GST Portal |\n| --- | --- | --- |\n| Month 1 | 2nd of Month 1 to 1st of Month 2 | The GST portal will not display last Form GSTR-3B for Month 1 with the saved details. Month 1 will be treated as not applicable period. Form GSTR-3B (Quarterly) for M3 will continue, as usual. |\n| Month 2 | 2nd of Month 2 to 1st of Month 3 | The GST portal will not display last Form GSTR-3B for Month 2 with the saved details. Month 2 will be treated as not applicable period. Form GSTR-3B (Quarterly) for M3 will continue, as usual. |",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 2",
+        "kind": "table",
+        "page": 13,
+        "page_end": 13
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0076",
+      "text": "GSTR-3B FAQ > Section 2\n| Month in which details are submitted in Form GSTR-3B (but not filed) | Restoration date | Form to be filed which is displayed on GST Portal |\n| --- | --- | --- |\n| Month 1 | 2nd of Month 1 to 1st of Month 2 | The GST portal will display last Form GSTR-3B for Month 1 for mandatory filing. There will be no Form GSTR-3B for Month 2 and Form GSTR-3B (Quarterly) for Month 3 will continue, as usual. |\n| Month 2 | 2nd of Month 2 to 1st of Month 3 | The GST portal will display last Form GSTR-3B for Month 2 for mandatory filing. Form GSTR-3B (Quarterly) for Month 3 will continue, as usual. |",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 2",
+        "kind": "table",
+        "page": 13,
+        "page_end": 13
+      }
+    },
+    {
+      "chunk_id": "guide/gstr3b_faq.pdf#0077",
+      "text": "GSTR-3B FAQ > Section 2\n|  |  | STRG3oBods and Services Tax Click here to see this page in full context th in which |  |  |\n| --- | --- | --- | --- | --- |\n|  | G Mon | STRG3oBods and Ser th in which | vices Tax | Click here to see this page in full context |\n|  | details are filed in Form GSTR-3B |  | Restoration date | Form to be filed which is displayed on GST Portal |\n|  | Month 1 |  | 2nd of Month 1 to 1st of Month 2 | Form GSTR-3B (Quarterly) for Month 3 will continue, as usual. |\n|  | Month 2 |  | 2nd of Month 2 to 1st of Month 3 | Form GSTR-3B (Quarterly) for Month 3 will continue, as usual. |",
+      "metadata": {
+        "doc_id": "guide/gstr3b_faq.pdf",
+        "doc_type": "guide",
+        "doc_name": "GSTR-3B FAQ",
+        "topic": "GSTR-3B return filing guide",
+        "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm",
+        "section": "Section 2",
+        "kind": "table",
+        "page": 14,
+        "page_end": 14
+      }
+    }
+  ]
+}

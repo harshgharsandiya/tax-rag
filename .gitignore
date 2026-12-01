@@ -19,13 +19,6 @@ env/
 .env.*
 !.env.example
 
-# Data & Vector Stores (large binaries/PDFs)
-data/processed/
-chroma_db/
-*.sqlite3
-*.db
-*.pkl
-
 # IDE & OS
 .vscode/
 .idea/
