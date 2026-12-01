@@ -1,0 +1,24 @@
+[project]
+name = "ca-rag"
+version = "0.1.0"
+description = "GST Assistant for Indian CAs and Small Businesses"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pymupdf",
+    "pdfplumber",
+    "chromadb",
+    "rank-bm25",
+    "sentence-transformers",
+    "groq",
+    "fastapi",
+    "uvicorn",
+    "streamlit",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]

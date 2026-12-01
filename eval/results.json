@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1,
+    "question": "What are the conditions for claiming input tax credit under Section 16(2) of the CGST Act?",
+    "gold": "CGST Act, 2017 | Section 16",
+    "Vector Only": {
+      "recall@5": 1.0,
+      "mrr": 1.0
+    },
+    "BM25 Only": {
+      "recall@5": 1.0,
+      "mrr": 0.3333
+    },
+    "Hybrid (BM25 + RRF)": {
+      "recall@5": 1.0,
+      "mrr": 1.0
+    },
+    "Hybrid + Reranker": {
+      "recall@5": 1.0,
+      "mrr": 1.0
+    }
+  },
+  {
+    "id": 2,
+    "question": "What happens if a recipient fails to pay the supplier within 180 days from the date of issue of invoice?",
+    "gold": "CGST Act, 2017 | Section 16",
+    "Vector Only": {
+      "recall@5": 0.0,
+      "mrr": 0.0
+    },
+    "BM25 Only": {
+      "recall@5": 1.0,
+      "mrr": 1.0
+    },
+    "Hybrid (BM25 + RRF)": {
+      "recall@5": 0.0,
+      "mrr": 0.0
+    },
+    "Hybrid + Reranker": {
+      "recall@5": 1.0,
+      "mrr": 1.0
+    }
+  },
+  {
+    "id": 3,
+    "question": "Which credits are blocked under Section 17(5) of the CGST Act?",
+    "gold": "CGST Act, 2017 | Section 17",
+    "Vector Only": {
+      "recall@5": 1.0,
+      "mrr": 1.0
+    },
+    "BM25 Only": {
+      "recall@5": 1.0,
+      "mrr": 1.0
+    },
+    "Hybrid (BM25 + RRF)": {
+      "recall@5": 1.0,
+      "mrr": 1.0
+    },
+    "Hybrid + Reranker": {
+      "recall@5": 1.0,
+      "mrr": 1.0
+    }
+  },
+  {
+    "id": 4,
+    "question": "What is the scope of supply under Section 7 of the CGST Act?",
+    "gold": "CGST Act, 2017 | Section 7",
+    "Vector Only": {
+      "recall@5": 1.0,
+      "mrr": 1.0
+    },
+    "BM25 Only": {
+      "recall@5": 0.0,
+      "mrr": 0.0
+    },
+    "Hybrid (BM25 + RRF)": {
+      "recall@5": 1.0,
+      "mrr": 1.0
+    },
+    "Hybrid + Reranker": {
+      "recall@5": 1.0,
+      "mrr": 1.0
+    }
+  },
+  {
+    "id": 5,
+    "question": "How is tax liability determined for composite supply and mixed supply under Section 8?",
+    "gold": "CGST Act, 2017 | Section 8",
+    "Vector Only": {
+      "recall@5": 1.0,
+      "mrr": 1.0
+    },
+    "BM25 Only": {
+      "recall@5": 1.0,
+      "mrr": 1.0
+    },
+    "Hybrid (BM25 + RRF)": {
+      "recall@5": 1.0,
+      "mrr": 1.0
+    },
+    "Hybrid + Reranker": {
+      "recall@5": 1.0,
+      "mrr": 1.0
+    }
+  }
+]

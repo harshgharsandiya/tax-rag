@@ -1,0 +1,163 @@
+{
+  "act/cgst_act_2017.pdf": {
+    "doc_type": "act",
+    "doc_name": "CGST Act, 2017",
+    "date": "2017-04-12",
+    "topic": "Central Goods and Services Tax Act, 2017 (Updated)",
+    "source_url": "https://taxinformation.cbic.gov.in/content-page/explore-act/1000424/1000001"
+  },
+  "act/cgst_act_2017_jk_extension.pdf": {
+    "doc_type": "act",
+    "doc_name": "CGST (Extension to Jammu and Kashmir) Act, 2017",
+    "date": "2017-08-23",
+    "topic": "Extension of CGST Act, 2017 to Jammu and Kashmir",
+    "source_url": "https://taxinformation.cbic.gov.in/content-page/explore-act/1000424/1000001"
+  },
+  "act/igst_act_2017.pdf": {
+    "doc_type": "act",
+    "doc_name": "IGST Act, 2017",
+    "date": "2017-04-12",
+    "topic": "Integrated Goods and Services Tax Act, 2017",
+    "source_url": "https://gstcouncil.gov.in/sites/default/files/2024-03/annexure-5-igst-act_2017.pdf"
+  },
+  "act/igst_act_2017_jk_extension.pdf": {
+    "doc_type": "act",
+    "doc_name": "IGST (Extension to Jammu and Kashmir) Act, 2017",
+    "date": "2017-08-23",
+    "topic": "Extension of IGST Act, 2017 to Jammu and Kashmir",
+    "source_url": "https://taxinformation.cbic.gov.in/content-page/explore-act/1000424/1000001"
+  },
+  "rule/cgst_rules_2017.pdf": {
+    "doc_type": "rule",
+    "doc_name": "CGST Rules, 2017",
+    "date": "2017-06-19",
+    "topic": "Central Goods and Services Tax Rules, 2017 (Updated)",
+    "source_url": "https://taxinformation.cbic.gov.in/content-page/explore-rules/1000090/1000001"
+  },
+  "circular/circular_211_2024.pdf": {
+    "doc_type": "circular",
+    "doc_name": "Circular No. 211/5/2024-GST",
+    "date": "2024-06-26",
+    "topic": "Section 16(4) ITC time limit for RCM supplies from unregistered persons",
+    "source_url": "https://gstcouncil.gov.in/sites/default/files/2024-09/circular-no-211-05-2024.pdf"
+  },
+  "circular/circular_212_2024.pdf": {
+    "doc_type": "circular",
+    "doc_name": "Circular No. 212/6/2024-GST",
+    "date": "2024-06-26",
+    "topic": "Post-supply discounts & ITC reversal compliance under Sec 15(3)(b)(ii)",
+    "source_url": "https://gstcouncil.gov.in/sites/default/files/2024-09/circular-no-212-06-2024.pdf"
+  },
+  "circular/circular_231_2024.pdf": {
+    "doc_type": "circular",
+    "doc_name": "Circular No. 231/25/2024-GST",
+    "date": "2024-09-10",
+    "topic": "ITC availability on demo vehicles under Sec 17(5)",
+    "source_url": "https://cbic-gst.gov.in/pdf/circular-231.pdf"
+  },
+  "circular/circular_233_2024.pdf": {
+    "doc_type": "circular",
+    "doc_name": "Circular No. 233/27/2024-GST",
+    "date": "2024-09-10",
+    "topic": "IGST refund & import input credit clarification",
+    "source_url": "https://cbic-gst.gov.in/pdf/circular-233.pdf"
+  },
+  "circular/circular_237_2024.pdf": {
+    "doc_type": "circular",
+    "doc_name": "Circular No. 237/31/2024-GST",
+    "date": "2024-10-15",
+    "topic": "Retrospective ITC extension under Sec 16(5) & 16(6)",
+    "source_url": "https://cbic-gst.gov.in/pdf/circular-237-31-2024-GST.pdf"
+  },
+  "circular/circular_238_2024.pdf": {
+    "doc_type": "circular",
+    "doc_name": "Circular No. 238/32/2024-GST",
+    "date": "2024-10-15",
+    "topic": "Section 128A interest & penalty waiver procedure (Rule 164, SPL-01/02)",
+    "source_url": "https://cbic-gst.gov.in/pdf/circular-238-32-2024-GST.pdf"
+  },
+  "circular/circular_246_2025.pdf": {
+    "doc_type": "circular",
+    "doc_name": "Circular No. 246/03/2025-GST",
+    "date": "2025-01-01",
+    "topic": "Recent 2025 GST policy clarification",
+    "source_url": "https://cbic-gst.gov.in/pdf/cir-cgst-246-03-2025.pdf"
+  },
+  "circular/circular_248_2025.pdf": {
+    "doc_type": "circular",
+    "doc_name": "Circular No. 248/05/2025-GST",
+    "date": "2025-03-27",
+    "topic": "Withdraws Point 6 of Circular 238/32/2024-GST",
+    "source_url": "https://taxinformation.cbic.gov.in/content-page/explore-circulars"
+  },
+  "circular/circular_250_2025.pdf": {
+    "doc_type": "circular",
+    "doc_name": "Circular No. 250/07/2025-GST",
+    "date": "2025-06-01",
+    "topic": "2025 GST policy clarification",
+    "source_url": "https://taxinformation.cbic.gov.in/content-page/explore-circulars"
+  },
+  "faq/faq_56th_council_2025.pdf": {
+    "doc_type": "faq",
+    "doc_name": "56th GST Council Meeting FAQs",
+    "date": "2025-09-01",
+    "topic": "Rate rationalization, time of supply on rate changes (Sec 14), inverted duty refunds",
+    "source_url": "https://gstcouncil.gov.in/sites/default/files/2025-09/faq_0.pdf"
+  },
+  "faq/faq_57th_council_2026.pdf": {
+    "doc_type": "faq",
+    "doc_name": "57th GST Council Meeting FAQs",
+    "date": "2026-10-01",
+    "topic": "GST registration amendments, cancellation timelines, automated provisional refunds (RFD-03)",
+    "source_url": "https://www.gstcouncil.gov.in/sites/default/files/2026-10/faqs_on_recommendations_made_in_57th_gst_council_meeting.pdf"
+  },
+  "faq/faq_eway_bill.pdf": {
+    "doc_type": "faq",
+    "doc_name": "E-Way Bill FAQs",
+    "date": "2019-08-05",
+    "topic": "Electronic Way Bill FAQs",
+    "source_url": "https://www.gstcouncil.gov.in/faq"
+  },
+  "faq/faq_gst_trader.pdf": {
+    "doc_type": "faq",
+    "doc_name": "GST for Traders FAQs",
+    "date": null,
+    "topic": "GST FAQs for Traders",
+    "source_url": "https://www.gstcouncil.gov.in/faq"
+  },
+  "rate/notif_11_2017_ct_rate.pdf": {
+    "doc_type": "rate",
+    "doc_name": "Notification No. 11/2017-Central Tax (Rate)",
+    "date": "2017-06-28",
+    "topic": "Base GST service rate schedule",
+    "source_url": "https://cbic-gst.gov.in/hindi/pdf/central-tax-rate/Notification11-CGST.pdf"
+  },
+  "guide/gstr1_faq.pdf": {
+    "doc_type": "guide",
+    "doc_name": "GSTR-1 FAQ",
+    "date": null,
+    "topic": "GSTR-1 return filing guide",
+    "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR_1.htm"
+  },
+  "guide/gstr3b_faq.pdf": {
+    "doc_type": "guide",
+    "doc_name": "GSTR-3B FAQ",
+    "date": null,
+    "topic": "GSTR-3B return filing guide",
+    "source_url": "https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm"
+  },
+  "guide/gstr3b_manual.pdf": {
+    "doc_type": "guide",
+    "doc_name": "GSTR-3B Manual",
+    "date": null,
+    "topic": "Create and Submit GSTR-3B manual",
+    "source_url": "https://tutorial.gst.gov.in/userguide/returns/Create_and_Submit_GSTR3B.htm"
+  },
+  "guide/gstr9_manual.pdf": {
+    "doc_type": "guide",
+    "doc_name": "GSTR-9 Manual",
+    "date": null,
+    "topic": "GSTR-9 annual return manual",
+    "source_url": "https://tutorial.gst.gov.in/userguide/returns/Manual_gstr9.htm"
+  }
+}

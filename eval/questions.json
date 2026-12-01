@@ -1,0 +1,282 @@
+[
+  {
+    "id": 1,
+    "question": "What are the conditions for claiming input tax credit under Section 16(2) of the CGST Act?",
+    "gold_doc": "CGST Act, 2017",
+    "gold_section": "Section 16",
+    "expected_answer": "Tax invoice/debit note, GSTR-1/2B communication, receipt of goods/services, tax paid to Government, and return furnished under Section 39."
+  },
+  {
+    "id": 2,
+    "question": "What happens if a recipient fails to pay the supplier within 180 days from the date of issue of invoice?",
+    "gold_doc": "CGST Act, 2017",
+    "gold_section": "Section 16",
+    "expected_answer": "An amount equal to the input tax credit availed along with interest must be paid/added to output tax liability, and can be re-availed upon payment."
+  },
+  {
+    "id": 3,
+    "question": "Which credits are blocked under Section 17(5) of the CGST Act?",
+    "gold_doc": "CGST Act, 2017",
+    "gold_section": "Section 17",
+    "expected_answer": "Motor vehicles (with exceptions), food and beverages, outdoor catering, works contract for immovable property (except plant and machinery), goods lost/stolen/destroyed, etc."
+  },
+  {
+    "id": 4,
+    "question": "What is the scope of supply under Section 7 of the CGST Act?",
+    "gold_doc": "CGST Act, 2017",
+    "gold_section": "Section 7",
+    "expected_answer": "All forms of supply of goods or services such as sale, transfer, barter, exchange, licence, rental, lease or disposal made for consideration in the course or furtherance of business, plus import of services and Schedule I activities."
+  },
+  {
+    "id": 5,
+    "question": "How is tax liability determined for composite supply and mixed supply under Section 8?",
+    "gold_doc": "CGST Act, 2017",
+    "gold_section": "Section 8",
+    "expected_answer": "Composite supply is taxed as the principal supply; mixed supply is taxed at the highest rate among the individual supplies."
+  },
+  {
+    "id": 6,
+    "question": "Who is eligible for the composition levy under Section 10 of the CGST Act?",
+    "gold_doc": "CGST Act, 2017",
+    "gold_section": "Section 10",
+    "expected_answer": "Registered persons whose aggregate turnover in the preceding financial year did not exceed the prescribed threshold and who satisfy specified conditions."
+  },
+  {
+    "id": 7,
+    "question": "How is the time of supply of goods determined under Section 12 of the CGST Act?",
+    "gold_doc": "CGST Act, 2017",
+    "gold_section": "Section 12",
+    "expected_answer": "Earlier of the date of issue of invoice (or last date to issue invoice under Section 31) or the date of receipt of payment (subject to notifications)."
+  },
+  {
+    "id": 8,
+    "question": "How is the time of supply of services determined under Section 13 of the CGST Act?",
+    "gold_doc": "CGST Act, 2017",
+    "gold_section": "Section 13",
+    "expected_answer": "Earlier of date of issue of invoice (if issued within prescribed period) or date of receipt of payment; otherwise date of provision of service or receipt of payment."
+  },
+  {
+    "id": 9,
+    "question": "What is included in the value of taxable supply under Section 15 of the CGST Act?",
+    "gold_doc": "CGST Act, 2017",
+    "gold_section": "Section 15",
+    "expected_answer": "Transaction value plus taxes other than GST, supplier obligations paid by recipient, incidental expenses, interest/late fee for delayed payment, and non-government subsidies."
+  },
+  {
+    "id": 10,
+    "question": "Who is liable for GST registration based on aggregate turnover under Section 22?",
+    "gold_doc": "CGST Act, 2017",
+    "gold_section": "Section 22",
+    "expected_answer": "Every supplier whose aggregate turnover in a financial year exceeds twenty lakh rupees (ten lakh rupees in special category States, or forty lakh for eligible goods suppliers)."
+  },
+  {
+    "id": 11,
+    "question": "Which persons are compulsorily required to register under Section 24 of the CGST Act regardless of turnover?",
+    "gold_doc": "CGST Act, 2017",
+    "gold_section": "Section 24",
+    "expected_answer": "Persons making inter-State taxable supply, casual taxable persons, persons liable under reverse charge, e-commerce operators, non-resident taxable persons, TDS/TCS deductors, ISD, etc."
+  },
+  {
+    "id": 12,
+    "question": "When must a credit note or debit note be issued under Section 34 of the CGST Act?",
+    "gold_doc": "CGST Act, 2017",
+    "gold_section": "Section 34",
+    "expected_answer": "When taxable value or tax charged in a tax invoice exceeds or is less than actual value/tax, or goods are returned/found deficient; declared by 30th November following the end of the FY or annual return."
+  },
+  {
+    "id": 13,
+    "question": "What is the order of utilisation of input tax credit under Section 49B and Section 49(5)?",
+    "gold_doc": "CGST Act, 2017",
+    "gold_section": "Section 49",
+    "expected_answer": "IGST credit must first be exhausted towards IGST, then CGST/SGST/UTGST in any order, before utilising CGST or SGST credit."
+  },
+  {
+    "id": 14,
+    "question": "What is the interest rate on delayed payment of GST under Section 50 of the CGST Act?",
+    "gold_doc": "CGST Act, 2017",
+    "gold_section": "Section 50",
+    "expected_answer": "Interest not exceeding 18% per annum (24% for undue/excess ITC claim or reduction in output tax liability), calculated on net cash tax liability."
+  },
+  {
+    "id": 15,
+    "question": "What is the difference between inter-State supply and intra-State supply under Sections 7 and 8 of the IGST Act?",
+    "gold_doc": "IGST Act, 2017",
+    "gold_section": "Section 7",
+    "expected_answer": "Inter-State supply occurs when location of supplier and place of supply are in different States/UTs or involve imports/exports; intra-State is when both are in the same State/UT."
+  },
+  {
+    "id": 16,
+    "question": "What qualifies as a zero-rated supply under Section 16 of the IGST Act?",
+    "gold_doc": "IGST Act, 2017",
+    "gold_section": "Section 16",
+    "expected_answer": "Export of goods or services or both, or supply of goods or services or both for authorised operations to a Special Economic Zone (SEZ) developer or SEZ unit."
+  },
+  {
+    "id": 17,
+    "question": "What documents are prescribed under Rule 36 of the CGST Rules for claiming input tax credit?",
+    "gold_doc": "CGST Rules, 2017",
+    "gold_section": "Rule 36",
+    "expected_answer": "Tax invoice, self-invoice under RCM, debit note, bill of entry, or ISD invoice/credit note, subject to GSTR-2B reflection."
+  },
+  {
+    "id": 18,
+    "question": "How is reversal of input tax credit calculated for exempt supplies under Rule 42 of the CGST Rules?",
+    "gold_doc": "CGST Rules, 2017",
+    "gold_section": "Rule 42",
+    "expected_answer": "Common credit C2 is apportioned between exempt supplies (D1 = (E/F)*C2) and non-business purposes (D2 = 5% of C2), and reversed in GSTR-3B."
+  },
+  {
+    "id": 19,
+    "question": "What is the restriction on using electronic credit ledger balance under Rule 86B?",
+    "gold_doc": "CGST Rules, 2017",
+    "gold_section": "Rule 86B",
+    "expected_answer": "Registered persons with monthly taxable turnover exceeding Rs. 50 lakh cannot use ITC to discharge more than 99% of output tax liability, subject to specified exceptions."
+  },
+  {
+    "id": 20,
+    "question": "When is an E-Way Bill required to be generated under Rule 138 of the CGST Rules?",
+    "gold_doc": "CGST Rules, 2017",
+    "gold_section": "Rule 138",
+    "expected_answer": "Before commencement of movement of goods of consignment value exceeding Rs. 50,000 in relation to a supply, for reasons other than supply, or inward supply from an unregistered person."
+  },
+  {
+    "id": 21,
+    "question": "What is the time limit under Section 16(4) for claiming ITC on RCM supplies received from unregistered persons as clarified in Circular 211/5/2024-GST?",
+    "gold_doc": "Circular No. 211/5/2024-GST",
+    "gold_section": "Para",
+    "expected_answer": "The relevant financial year for Section 16(4) is the financial year in which the recipient issues the self-invoice under Section 31(3)(f)."
+  },
+  {
+    "id": 22,
+    "question": "How can a supplier verify ITC reversal by the recipient for post-supply discounts under Circular 212/6/2024-GST?",
+    "gold_doc": "Circular No. 212/6/2024-GST",
+    "gold_section": "Para",
+    "expected_answer": "Obtain a certificate from a CA/CMA (if tax exceeds Rs. 5 lakh) or an undertaking/certificate from the recipient (if up to Rs. 5 lakh) confirming proportionate ITC reversal."
+  },
+  {
+    "id": 23,
+    "question": "Is input tax credit allowed on demo vehicles purchased by an authorised motor vehicle dealer under Section 17(5)?",
+    "gold_doc": "Circular No. 231/25/2024-GST",
+    "gold_section": "Para",
+    "expected_answer": "Yes, demo vehicles used for test drives to promote further supply of such motor vehicles are eligible for ITC, even if capitalized in books (unless depreciation is claimed on the tax component)."
+  },
+  {
+    "id": 24,
+    "question": "What retrospective relief is provided under Sections 16(5) and 16(6) as clarified in Circular 237/31/2024-GST?",
+    "gold_doc": "Circular No. 237/31/2024-GST",
+    "gold_section": "Para",
+    "expected_answer": "Extends the time limit to avail ITC for FY 2017-18 to 2020-21 in returns filed up to 30th November 2021, and allows ITC on revocation of cancelled registration."
+  },
+  {
+    "id": 25,
+    "question": "What forms and procedure apply for the Section 128A interest and penalty waiver scheme under Circular 238/32/2024-GST?",
+    "gold_doc": "Circular No. 238/32/2024-GST",
+    "gold_section": "Para",
+    "expected_answer": "Applications are filed in FORM GST SPL-01 or SPL-02 under Rule 164 after paying full tax demanded under Section 73 for FY 2017-18 to 2019-20."
+  },
+  {
+    "id": 26,
+    "question": "Has Point 6 of Circular 238/32/2024-GST regarding Section 128A been withdrawn?",
+    "gold_doc": "Circular No. 248/05/2025-GST",
+    "gold_section": "Para",
+    "expected_answer": "Yes, Circular No. 248/05/2025-GST explicitly withdraws Point 6 of the Table at para 4 of Circular 238/32/2024-GST."
+  },
+  {
+    "id": 27,
+    "question": "What clarification was issued in Circular 233/27/2024-GST regarding IGST refunds or import input credit?",
+    "gold_doc": "Circular No. 233/27/2024-GST",
+    "gold_section": "Para",
+    "expected_answer": "Clarifies regularization and refund eligibility where IGST/compensation cess exemptions were availed or reassessed."
+  },
+  {
+    "id": 28,
+    "question": "What clarification was issued in Circular 246/03/2025-GST?",
+    "gold_doc": "Circular No. 246/03/2025-GST",
+    "gold_section": "Para",
+    "expected_answer": "Provides policy clarification on the applicability of GST provisions covered in Circular 246/03/2025-GST."
+  },
+  {
+    "id": 29,
+    "question": "How is the GST rate determined when there is a change in rate of tax under Section 14 as explained in the 56th GST Council FAQs?",
+    "gold_doc": "56th GST Council Meeting FAQs",
+    "gold_section": "Q",
+    "expected_answer": "Determined by Section 14 time of supply rules based on date of supply, invoice, and receipt of payment (two out of three events)."
+  },
+  {
+    "id": 30,
+    "question": "When did the rate rationalization changes from the 56th GST Council meeting come into force?",
+    "gold_doc": "56th GST Council Meeting FAQs",
+    "gold_section": "Q1",
+    "expected_answer": "Effective from 22nd September 2025 for goods and services other than specified tobacco/pan masala items."
+  },
+  {
+    "id": 31,
+    "question": "What happens to ITC on purchases made before GST rate changes came into effect as per the 56th GST Council FAQs?",
+    "gold_doc": "56th GST Council Meeting FAQs",
+    "gold_section": "Q6",
+    "expected_answer": "ITC already availed on earlier inward supplies remains available in the e-credit ledger subject to Section 16 and Section 49."
+  },
+  {
+    "id": 32,
+    "question": "What automated provisional refund and registration changes were recommended in the 57th GST Council Meeting FAQs?",
+    "gold_doc": "57th GST Council Meeting FAQs",
+    "gold_section": "Q",
+    "expected_answer": "Covers streamlined registration amendments, cancellation timelines, and automated provisional refunds (RFD-03)."
+  },
+  {
+    "id": 33,
+    "question": "What is the validity period of an E-Way Bill based on distance?",
+    "gold_doc": "E-Way Bill FAQs",
+    "gold_section": "Q",
+    "expected_answer": "One day for every 200 km (or part thereof) for normal cargo, and one day for every 20 km for over-dimensional cargo."
+  },
+  {
+    "id": 34,
+    "question": "What is the GST rate on Goods Transport Agency (GTA) services when input tax credit is not taken?",
+    "gold_doc": "Notification No. 11/2017-Central Tax (Rate)",
+    "gold_section": "Rate Schedule",
+    "expected_answer": "2.5% CGST (5% total GST) under Heading 9965/9967 provided ITC on goods and services used is not taken."
+  },
+  {
+    "id": 35,
+    "question": "What is the CGST rate for legal and accounting services under Heading 9982?",
+    "gold_doc": "Notification No. 11/2017-Central Tax (Rate)",
+    "gold_section": "Rate Schedule",
+    "expected_answer": "9% CGST (18% total GST) under Heading 9982."
+  },
+  {
+    "id": 36,
+    "question": "What is the CGST rate for construction services under Heading 9954?",
+    "gold_doc": "Notification No. 11/2017-Central Tax (Rate)",
+    "gold_section": "Rate Schedule",
+    "expected_answer": "9% CGST (18% total GST) under Heading 9954."
+  },
+  {
+    "id": 37,
+    "question": "Who is required to file Form GSTR-1 and what details does it contain?",
+    "gold_doc": "GSTR-1 FAQ",
+    "gold_section": "Section 1",
+    "expected_answer": "Monthly/quarterly Statement of Outward Supplies to be filed by all normal and casual registered taxpayers (excluding ISD, composition, TDS/TCS)."
+  },
+  {
+    "id": 38,
+    "question": "What is Form GSTR-3B and who is required to file it?",
+    "gold_doc": "GSTR-3B FAQ",
+    "gold_section": "Section",
+    "expected_answer": "Self-declared summary GST return for reporting outward supplies, ITC availed, and tax payment by normal registered taxpayers."
+  },
+  {
+    "id": 39,
+    "question": "How do you report eligible and ineligible ITC in Table 4 of Form GSTR-3B?",
+    "gold_doc": "GSTR-3B Manual",
+    "gold_section": "Section",
+    "expected_answer": "Table 4 captures ITC available (imports, RCM, ISD, all other ITC), ITC reversed under Rules 42/43 and others, and net ITC."
+  },
+  {
+    "id": 40,
+    "question": "Who is required to file Form GSTR-9 annual return?",
+    "gold_doc": "GSTR-9 Manual",
+    "gold_section": "Section",
+    "expected_answer": "All normal registered taxpayers under GST (excluding composition, casual, ISD, TDS/TCS, and OIDAR) whose turnover exceeds the prescribed threshold."
+  }
+]
