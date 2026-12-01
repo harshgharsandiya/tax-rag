@@ -1,107 +1,842 @@
 [
-  {
-    "id": 1,
-    "question": "What are the conditions for claiming input tax credit under Section 16(2) of the CGST Act?",
-    "gold": "CGST Act, 2017 | Section 16",
-    "Vector Only": {
-      "recall@5": 1.0,
-      "mrr": 1.0
+    {
+        "id": 1,
+        "question": "What are the conditions for claiming input tax credit under Section 16(2) of the CGST Act?",
+        "gold": "CGST Act, 2017 | Section 16",
+        "Vector Only": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "BM25 Only": {
+            "recall@5": 1.0,
+            "mrr": 0.3333
+        },
+        "Hybrid (BM25 + RRF)": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "Hybrid + Reranker": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        }
     },
-    "BM25 Only": {
-      "recall@5": 1.0,
-      "mrr": 0.3333
+    {
+        "id": 2,
+        "question": "What happens if a recipient fails to pay the supplier within 180 days from the date of issue of invoice?",
+        "gold": "CGST Act, 2017 | Section 16",
+        "Vector Only": {
+            "recall@5": 0.0,
+            "mrr": 0.0
+        },
+        "BM25 Only": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "Hybrid (BM25 + RRF)": {
+            "recall@5": 0.0,
+            "mrr": 0.0
+        },
+        "Hybrid + Reranker": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        }
     },
-    "Hybrid (BM25 + RRF)": {
-      "recall@5": 1.0,
-      "mrr": 1.0
+    {
+        "id": 3,
+        "question": "Which credits are blocked under Section 17(5) of the CGST Act?",
+        "gold": "CGST Act, 2017 | Section 17",
+        "Vector Only": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "BM25 Only": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "Hybrid (BM25 + RRF)": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "Hybrid + Reranker": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        }
     },
-    "Hybrid + Reranker": {
-      "recall@5": 1.0,
-      "mrr": 1.0
+    {
+        "id": 4,
+        "question": "What is the scope of supply under Section 7 of the CGST Act?",
+        "gold": "CGST Act, 2017 | Section 7",
+        "Vector Only": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "BM25 Only": {
+            "recall@5": 0.0,
+            "mrr": 0.0
+        },
+        "Hybrid (BM25 + RRF)": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "Hybrid + Reranker": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        }
+    },
+    {
+        "id": 5,
+        "question": "How is tax liability determined for composite supply and mixed supply under Section 8?",
+        "gold": "CGST Act, 2017 | Section 8",
+        "Vector Only": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "BM25 Only": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "Hybrid (BM25 + RRF)": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "Hybrid + Reranker": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        }
+    },
+    {
+        "id": 6,
+        "question": "Who is eligible for the composition levy under Section 10 of the CGST Act?",
+        "gold": "CGST Act, 2017 | Section 10",
+        "Vector Only": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "BM25 Only": {
+            "recall@5": 1.0,
+            "mrr": 0.3333
+        },
+        "Hybrid (BM25 + RRF)": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "Hybrid + Reranker": {
+            "recall@5": 1.0,
+            "mrr": 0.5
+        }
+    },
+    {
+        "id": 7,
+        "question": "How is the time of supply of goods determined under Section 12 of the CGST Act?",
+        "gold": "CGST Act, 2017 | Section 12",
+        "Vector Only": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "BM25 Only": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "Hybrid (BM25 + RRF)": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "Hybrid + Reranker": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        }
+    },
+    {
+        "id": 8,
+        "question": "How is the time of supply of services determined under Section 13 of the CGST Act?",
+        "gold": "CGST Act, 2017 | Section 13",
+        "Vector Only": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "BM25 Only": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "Hybrid (BM25 + RRF)": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "Hybrid + Reranker": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        }
+    },
+    {
+        "id": 9,
+        "question": "What is included in the value of taxable supply under Section 15 of the CGST Act?",
+        "gold": "CGST Act, 2017 | Section 15",
+        "Vector Only": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "BM25 Only": {
+            "recall@5": 1.0,
+            "mrr": 0.3333
+        },
+        "Hybrid (BM25 + RRF)": {
+            "recall@5": 1.0,
+            "mrr": 0.5
+        },
+        "Hybrid + Reranker": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        }
+    },
+    {
+        "id": 10,
+        "question": "Who is liable for GST registration based on aggregate turnover under Section 22?",
+        "gold": "CGST Act, 2017 | Section 22",
+        "Vector Only": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "BM25 Only": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "Hybrid (BM25 + RRF)": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "Hybrid + Reranker": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        }
+    },
+    {
+        "id": 11,
+        "question": "Which persons are compulsorily required to register under Section 24 of the CGST Act regardless of turnover?",
+        "gold": "CGST Act, 2017 | Section 24",
+        "Vector Only": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "BM25 Only": {
+            "recall@5": 1.0,
+            "mrr": 0.3333
+        },
+        "Hybrid (BM25 + RRF)": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "Hybrid + Reranker": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        }
+    },
+    {
+        "id": 12,
+        "question": "When must a credit note or debit note be issued under Section 34 of the CGST Act?",
+        "gold": "CGST Act, 2017 | Section 34",
+        "Vector Only": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "BM25 Only": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "Hybrid (BM25 + RRF)": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "Hybrid + Reranker": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        }
+    },
+    {
+        "id": 13,
+        "question": "What is the order of utilisation of input tax credit under Section 49B and Section 49(5)?",
+        "gold": "CGST Act, 2017 | Section 49",
+        "Vector Only": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "BM25 Only": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "Hybrid (BM25 + RRF)": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "Hybrid + Reranker": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        }
+    },
+    {
+        "id": 14,
+        "question": "What is the interest rate on delayed payment of GST under Section 50 of the CGST Act?",
+        "gold": "CGST Act, 2017 | Section 50",
+        "Vector Only": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "BM25 Only": {
+            "recall@5": 1.0,
+            "mrr": 0.3333
+        },
+        "Hybrid (BM25 + RRF)": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "Hybrid + Reranker": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        }
+    },
+    {
+        "id": 15,
+        "question": "What is the difference between inter-State supply and intra-State supply under Sections 7 and 8 of the IGST Act?",
+        "gold": "IGST Act, 2017 | Section 7",
+        "Vector Only": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "BM25 Only": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "Hybrid (BM25 + RRF)": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "Hybrid + Reranker": {
+            "recall@5": 1.0,
+            "mrr": 0.5
+        }
+    },
+    {
+        "id": 16,
+        "question": "What qualifies as a zero-rated supply under Section 16 of the IGST Act?",
+        "gold": "IGST Act, 2017 | Section 16",
+        "Vector Only": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "BM25 Only": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "Hybrid (BM25 + RRF)": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "Hybrid + Reranker": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        }
+    },
+    {
+        "id": 17,
+        "question": "What documents are prescribed under Rule 36 of the CGST Rules for claiming input tax credit?",
+        "gold": "CGST Rules, 2017 | Rule 36",
+        "Vector Only": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "BM25 Only": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "Hybrid (BM25 + RRF)": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "Hybrid + Reranker": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        }
+    },
+    {
+        "id": 18,
+        "question": "How is reversal of input tax credit calculated for exempt supplies under Rule 42 of the CGST Rules?",
+        "gold": "CGST Rules, 2017 | Rule 42",
+        "Vector Only": {
+            "recall@5": 1.0,
+            "mrr": 0.5
+        },
+        "BM25 Only": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "Hybrid (BM25 + RRF)": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "Hybrid + Reranker": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        }
+    },
+    {
+        "id": 19,
+        "question": "What is the restriction on using electronic credit ledger balance under Rule 86B?",
+        "gold": "CGST Rules, 2017 | Rule 86B",
+        "Vector Only": {
+            "recall@5": 0.0,
+            "mrr": 0.0
+        },
+        "BM25 Only": {
+            "recall@5": 0.0,
+            "mrr": 0.0
+        },
+        "Hybrid (BM25 + RRF)": {
+            "recall@5": 0.0,
+            "mrr": 0.0
+        },
+        "Hybrid + Reranker": {
+            "recall@5": 0.0,
+            "mrr": 0.0
+        }
+    },
+    {
+        "id": 20,
+        "question": "When is an E-Way Bill required to be generated under Rule 138 of the CGST Rules?",
+        "gold": "CGST Rules, 2017 | Rule 138",
+        "Vector Only": {
+            "recall@5": 0.0,
+            "mrr": 0.0
+        },
+        "BM25 Only": {
+            "recall@5": 0.0,
+            "mrr": 0.0
+        },
+        "Hybrid (BM25 + RRF)": {
+            "recall@5": 0.0,
+            "mrr": 0.0
+        },
+        "Hybrid + Reranker": {
+            "recall@5": 0.0,
+            "mrr": 0.0
+        }
+    },
+    {
+        "id": 21,
+        "question": "What is the time limit under Section 16(4) for claiming ITC on RCM supplies received from unregistered persons as clarified in Circular 211/5/2024-GST?",
+        "gold": "Circular No. 211/5/2024-GST | Para",
+        "Vector Only": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "BM25 Only": {
+            "recall@5": 1.0,
+            "mrr": 0.5
+        },
+        "Hybrid (BM25 + RRF)": {
+            "recall@5": 1.0,
+            "mrr": 0.5
+        },
+        "Hybrid + Reranker": {
+            "recall@5": 1.0,
+            "mrr": 0.5
+        }
+    },
+    {
+        "id": 22,
+        "question": "How can a supplier verify ITC reversal by the recipient for post-supply discounts under Circular 212/6/2024-GST?",
+        "gold": "Circular No. 212/6/2024-GST | Para",
+        "Vector Only": {
+            "recall@5": 1.0,
+            "mrr": 0.3333
+        },
+        "BM25 Only": {
+            "recall@5": 1.0,
+            "mrr": 0.3333
+        },
+        "Hybrid (BM25 + RRF)": {
+            "recall@5": 1.0,
+            "mrr": 0.3333
+        },
+        "Hybrid + Reranker": {
+            "recall@5": 1.0,
+            "mrr": 0.5
+        }
+    },
+    {
+        "id": 23,
+        "question": "Is input tax credit allowed on demo vehicles purchased by an authorised motor vehicle dealer under Section 17(5)?",
+        "gold": "Circular No. 231/25/2024-GST | Para",
+        "Vector Only": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "BM25 Only": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "Hybrid (BM25 + RRF)": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "Hybrid + Reranker": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        }
+    },
+    {
+        "id": 24,
+        "question": "What retrospective relief is provided under Sections 16(5) and 16(6) as clarified in Circular 237/31/2024-GST?",
+        "gold": "Circular No. 237/31/2024-GST | Para",
+        "Vector Only": {
+            "recall@5": 1.0,
+            "mrr": 0.5
+        },
+        "BM25 Only": {
+            "recall@5": 1.0,
+            "mrr": 0.25
+        },
+        "Hybrid (BM25 + RRF)": {
+            "recall@5": 1.0,
+            "mrr": 0.3333
+        },
+        "Hybrid + Reranker": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        }
+    },
+    {
+        "id": 25,
+        "question": "What forms and procedure apply for the Section 128A interest and penalty waiver scheme under Circular 238/32/2024-GST?",
+        "gold": "Circular No. 238/32/2024-GST | Para",
+        "Vector Only": {
+            "recall@5": 1.0,
+            "mrr": 0.5
+        },
+        "BM25 Only": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "Hybrid (BM25 + RRF)": {
+            "recall@5": 1.0,
+            "mrr": 0.5
+        },
+        "Hybrid + Reranker": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        }
+    },
+    {
+        "id": 26,
+        "question": "Has Point 6 of Circular 238/32/2024-GST regarding Section 128A been withdrawn?",
+        "gold": "Circular No. 248/05/2025-GST | Para",
+        "Vector Only": {
+            "recall@5": 1.0,
+            "mrr": 0.25
+        },
+        "BM25 Only": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "Hybrid (BM25 + RRF)": {
+            "recall@5": 1.0,
+            "mrr": 0.5
+        },
+        "Hybrid + Reranker": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        }
+    },
+    {
+        "id": 27,
+        "question": "What clarification was issued in Circular 233/27/2024-GST regarding IGST refunds or import input credit?",
+        "gold": "Circular No. 233/27/2024-GST | Para",
+        "Vector Only": {
+            "recall@5": 0.0,
+            "mrr": 0.0
+        },
+        "BM25 Only": {
+            "recall@5": 1.0,
+            "mrr": 0.5
+        },
+        "Hybrid (BM25 + RRF)": {
+            "recall@5": 1.0,
+            "mrr": 0.3333
+        },
+        "Hybrid + Reranker": {
+            "recall@5": 1.0,
+            "mrr": 0.5
+        }
+    },
+    {
+        "id": 28,
+        "question": "What clarification was issued in Circular 246/03/2025-GST?",
+        "gold": "Circular No. 246/03/2025-GST | Para",
+        "Vector Only": {
+            "recall@5": 1.0,
+            "mrr": 0.5
+        },
+        "BM25 Only": {
+            "recall@5": 1.0,
+            "mrr": 0.5
+        },
+        "Hybrid (BM25 + RRF)": {
+            "recall@5": 1.0,
+            "mrr": 0.5
+        },
+        "Hybrid + Reranker": {
+            "recall@5": 1.0,
+            "mrr": 0.5
+        }
+    },
+    {
+        "id": 29,
+        "question": "How is the GST rate determined when there is a change in rate of tax under Section 14 as explained in the 56th GST Council FAQs?",
+        "gold": "56th GST Council Meeting FAQs | Q",
+        "Vector Only": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "BM25 Only": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "Hybrid (BM25 + RRF)": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "Hybrid + Reranker": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        }
+    },
+    {
+        "id": 30,
+        "question": "When did the rate rationalization changes from the 56th GST Council meeting come into force?",
+        "gold": "56th GST Council Meeting FAQs | Q1",
+        "Vector Only": {
+            "recall@5": 1.0,
+            "mrr": 0.5
+        },
+        "BM25 Only": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "Hybrid (BM25 + RRF)": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "Hybrid + Reranker": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        }
+    },
+    {
+        "id": 31,
+        "question": "What happens to ITC on purchases made before GST rate changes came into effect as per the 56th GST Council FAQs?",
+        "gold": "56th GST Council Meeting FAQs | Q6",
+        "Vector Only": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "BM25 Only": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "Hybrid (BM25 + RRF)": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "Hybrid + Reranker": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        }
+    },
+    {
+        "id": 32,
+        "question": "What automated provisional refund and registration changes were recommended in the 57th GST Council Meeting FAQs?",
+        "gold": "57th GST Council Meeting FAQs | Q",
+        "Vector Only": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "BM25 Only": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "Hybrid (BM25 + RRF)": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "Hybrid + Reranker": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        }
+    },
+    {
+        "id": 33,
+        "question": "What is the validity period of an E-Way Bill based on distance?",
+        "gold": "E-Way Bill FAQs | Q",
+        "Vector Only": {
+            "recall@5": 0.0,
+            "mrr": 0.0
+        },
+        "BM25 Only": {
+            "recall@5": 0.0,
+            "mrr": 0.0
+        },
+        "Hybrid (BM25 + RRF)": {
+            "recall@5": 0.0,
+            "mrr": 0.0
+        },
+        "Hybrid + Reranker": {
+            "recall@5": 0.0,
+            "mrr": 0.0
+        }
+    },
+    {
+        "id": 34,
+        "question": "What is the GST rate on Goods Transport Agency (GTA) services when input tax credit is not taken?",
+        "gold": "Notification No. 11/2017-Central Tax (Rate) | Rate Schedule",
+        "Vector Only": {
+            "recall@5": 1.0,
+            "mrr": 0.3333
+        },
+        "BM25 Only": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "Hybrid (BM25 + RRF)": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "Hybrid + Reranker": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        }
+    },
+    {
+        "id": 35,
+        "question": "What is the CGST rate for legal and accounting services under Heading 9982?",
+        "gold": "Notification No. 11/2017-Central Tax (Rate) | Rate Schedule",
+        "Vector Only": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "BM25 Only": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "Hybrid (BM25 + RRF)": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "Hybrid + Reranker": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        }
+    },
+    {
+        "id": 36,
+        "question": "What is the CGST rate for construction services under Heading 9954?",
+        "gold": "Notification No. 11/2017-Central Tax (Rate) | Rate Schedule",
+        "Vector Only": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "BM25 Only": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "Hybrid (BM25 + RRF)": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "Hybrid + Reranker": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        }
+    },
+    {
+        "id": 37,
+        "question": "Who is required to file Form GSTR-1 and what details does it contain?",
+        "gold": "GSTR-1 FAQ | Section 1",
+        "Vector Only": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "BM25 Only": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "Hybrid (BM25 + RRF)": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "Hybrid + Reranker": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        }
+    },
+    {
+        "id": 38,
+        "question": "What is Form GSTR-3B and who is required to file it?",
+        "gold": "GSTR-3B FAQ | Section",
+        "Vector Only": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "BM25 Only": {
+            "recall@5": 1.0,
+            "mrr": 0.5
+        },
+        "Hybrid (BM25 + RRF)": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "Hybrid + Reranker": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        }
+    },
+    {
+        "id": 39,
+        "question": "How do you report eligible and ineligible ITC in Table 4 of Form GSTR-3B?",
+        "gold": "GSTR-3B Manual | Section",
+        "Vector Only": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "BM25 Only": {
+            "recall@5": 1.0,
+            "mrr": 0.5
+        },
+        "Hybrid (BM25 + RRF)": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        },
+        "Hybrid + Reranker": {
+            "recall@5": 1.0,
+            "mrr": 1.0
+        }
+    },
+    {
+        "id": 40,
+        "question": "Who is required to file Form GSTR-9 annual return?",
+        "gold": "GSTR-9 Manual | Section",
+        "Vector Only": {
+            "recall@5": 1.0,
+            "mrr": 0.5
+        },
+        "BM25 Only": {
+            "recall@5": 1.0,
+            "mrr": 0.25
+        },
+        "Hybrid (BM25 + RRF)": {
+            "recall@5": 1.0,
+            "mrr": 0.5
+        },
+        "Hybrid + Reranker": {
+            "recall@5": 1.0,
+            "mrr": 0.5
+        }
     }
-  },
-  {
-    "id": 2,
-    "question": "What happens if a recipient fails to pay the supplier within 180 days from the date of issue of invoice?",
-    "gold": "CGST Act, 2017 | Section 16",
-    "Vector Only": {
-      "recall@5": 0.0,
-      "mrr": 0.0
-    },
-    "BM25 Only": {
-      "recall@5": 1.0,
-      "mrr": 1.0
-    },
-    "Hybrid (BM25 + RRF)": {
-      "recall@5": 0.0,
-      "mrr": 0.0
-    },
-    "Hybrid + Reranker": {
-      "recall@5": 1.0,
-      "mrr": 1.0
-    }
-  },
-  {
-    "id": 3,
-    "question": "Which credits are blocked under Section 17(5) of the CGST Act?",
-    "gold": "CGST Act, 2017 | Section 17",
-    "Vector Only": {
-      "recall@5": 1.0,
-      "mrr": 1.0
-    },
-    "BM25 Only": {
-      "recall@5": 1.0,
-      "mrr": 1.0
-    },
-    "Hybrid (BM25 + RRF)": {
-      "recall@5": 1.0,
-      "mrr": 1.0
-    },
-    "Hybrid + Reranker": {
-      "recall@5": 1.0,
-      "mrr": 1.0
-    }
-  },
-  {
-    "id": 4,
-    "question": "What is the scope of supply under Section 7 of the CGST Act?",
-    "gold": "CGST Act, 2017 | Section 7",
-    "Vector Only": {
-      "recall@5": 1.0,
-      "mrr": 1.0
-    },
-    "BM25 Only": {
-      "recall@5": 0.0,
-      "mrr": 0.0
-    },
-    "Hybrid (BM25 + RRF)": {
-      "recall@5": 1.0,
-      "mrr": 1.0
-    },
-    "Hybrid + Reranker": {
-      "recall@5": 1.0,
-      "mrr": 1.0
-    }
-  },
-  {
-    "id": 5,
-    "question": "How is tax liability determined for composite supply and mixed supply under Section 8?",
-    "gold": "CGST Act, 2017 | Section 8",
-    "Vector Only": {
-      "recall@5": 1.0,
-      "mrr": 1.0
-    },
-    "BM25 Only": {
-      "recall@5": 1.0,
-      "mrr": 1.0
-    },
-    "Hybrid (BM25 + RRF)": {
-      "recall@5": 1.0,
-      "mrr": 1.0
-    },
-    "Hybrid + Reranker": {
-      "recall@5": 1.0,
-      "mrr": 1.0
-    }
-  }
 ]

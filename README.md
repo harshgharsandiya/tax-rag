@@ -59,6 +59,16 @@ python -m eval.run_eval
 python -m eval.run_eval --judge
 ```
 
+## Demo
+
+| 1. Question & Chat | 2. Retrieval   |
+| --- | --- |
+| ![Question UI](eval/ss/question.png) | ![Thinking Process](eval/ss/thinking.png) |
+
+| 3. Structured Grounded Answer | 4. Sources & Citations |
+| --- | --- |
+| ![Answer](eval/ss/answer.png) | ![Sources and Citations](eval/ss/sources.png) |
+
 ## Evaluation Results
 
 Averaged across 40 GST questions ([eval/questions.json](eval/questions.json) · [eval/results.json](eval/results.json) · [eval/BENCHMARK.md](eval/BENCHMARK.md)):
