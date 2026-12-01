@@ -20,7 +20,6 @@ env/
 !.env.example
 
 # Data & Vector Stores (large binaries/PDFs)
-data/raw/**/*.pdf
 data/processed/
 chroma_db/
 *.sqlite3
