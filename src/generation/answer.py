@@ -72,13 +72,38 @@ def build_trace(chunks: list[dict], weak_retrieval: bool, model: str) -> dict:
     }
 
 
+def _format_retrieval_only(chunks: list[dict]) -> str:
+    """Format top retrieved chunks when no Groq API key is provided."""
+    if not chunks:
+        return WEAK_RETRIEVAL_MSG
+
+    lines = [
+        "**No Groq API key provided — showing top matching GST passages:**\n"
+    ]
+    for i, ch in enumerate(chunks, start=1):
+        meta = ch.get("metadata", {})
+        header = f"**{i}. {meta.get('doc_name', 'Unknown')} | {meta.get('section', 'N/A')} (p.{meta.get('page', 'N/A')})** — score: `{ch.get('score')}`"
+        lines.append(f"{header}\n> {ch.get('text', '')}\n")
+    lines.append("Informational only, not professional advice.")
+    return "\n".join(lines)
+
+
+def _resolve_api_key(api_key: str | None) -> str:
+    """Use explicit api_key when passed (empty string stays empty); only read .env when None."""
+    if api_key is not None:
+        return api_key.strip()
+    load_dotenv()
+    return (os.environ.get("GROQ_API_KEY") or "").strip()
+
+
 def generate_answer(
     query: str,
     chunks: list[dict],
     history: list[dict] | None = None,
     model: str = GROQ_MODEL,
+    api_key: str | None = None,
 ) -> dict:
-    """Generate a grounded answer from reranked chunks using Groq."""
+    """Generate a grounded answer from reranked chunks using Groq, or return retrieved passages if no key."""
     if not chunks or chunks[0].get("score", 0.0) < MIN_RERANK_SCORE:
         return {
             "answer": WEAK_RETRIEVAL_MSG,
@@ -87,12 +112,16 @@ def generate_answer(
             "trace": build_trace(chunks, weak_retrieval=True, model=model),
         }
 
-    load_dotenv()
-    api_key = os.environ.get("GROQ_API_KEY")
-    if not api_key:
-        raise ValueError("GROQ_API_KEY is not set. Add it to your .env file or environment.")
+    resolved_key = _resolve_api_key(api_key)
+    if not resolved_key:
+        return {
+            "answer": _format_retrieval_only(chunks),
+            "citations": extract_citations(chunks),
+            "weak_retrieval": False,
+            "trace": build_trace(chunks, weak_retrieval=False, model="retrieval-only"),
+        }
 
-    client = Groq(api_key=api_key)
+    client = Groq(api_key=resolved_key)
     messages = build_messages(query, chunks, history=history)
     response = client.chat.completions.create(
         model=model,
@@ -113,22 +142,25 @@ def stream_answer(
     chunks: list[dict],
     history: list[dict] | None = None,
     model: str = GROQ_MODEL,
+    api_key: str | None = None,
 ):
-    """Yield trace first, then answer tokens from Groq, then final citations."""
+    """Yield trace first, then answer tokens from Groq (or retrieved passages if no key), then citations."""
     weak = not chunks or chunks[0].get("score", 0.0) < MIN_RERANK_SCORE
-    yield {"type": "trace", "trace": build_trace(chunks, weak_retrieval=weak, model=model)}
+    resolved_key = _resolve_api_key(api_key)
+    active_model = model if resolved_key else "retrieval-only"
+    yield {"type": "trace", "trace": build_trace(chunks, weak_retrieval=weak, model=active_model)}
 
     if weak:
         yield {"type": "token", "text": WEAK_RETRIEVAL_MSG}
         yield {"type": "done", "citations": [], "weak_retrieval": True}
         return
 
-    load_dotenv()
-    api_key = os.environ.get("GROQ_API_KEY")
-    if not api_key:
-        raise ValueError("GROQ_API_KEY is not set. Add it to your .env file or environment.")
+    if not resolved_key:
+        yield {"type": "token", "text": _format_retrieval_only(chunks)}
+        yield {"type": "done", "citations": extract_citations(chunks), "weak_retrieval": False}
+        return
 
-    client = Groq(api_key=api_key)
+    client = Groq(api_key=resolved_key)
     messages = build_messages(query, chunks, history=history)
     stream = client.chat.completions.create(
         model=model,

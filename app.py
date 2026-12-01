@@ -16,6 +16,17 @@ if "messages" not in st.session_state:
     st.session_state.messages = []
 
 with st.sidebar:
+    st.subheader("API Configuration")
+    groq_api_key = st.text_input(
+        "Groq API Key",
+        type="password",
+        placeholder="gsk_...",
+        help="Get a free key at https://console.groq.com/keys",
+    ).strip()
+    if not groq_api_key:
+        st.info("Optional: enter your Groq API key for AI answers. Without a key, matching GST passages are shown.")
+
+    st.divider()
     st.subheader("Sample Questions")
     samples = [
         "What are the conditions for claiming input tax credit under Section 16(2)?",
@@ -96,7 +107,7 @@ if prompt:
         try:
             resp = requests.post(
                 f"{API_URL}/ask/stream",
-                json={"question": prompt, "history": history},
+                json={"question": prompt, "history": history, "groq_api_key": groq_api_key},
                 stream=True,
                 timeout=120,
             )
@@ -121,6 +132,10 @@ if prompt:
                 answer_box.markdown(full_answer + "▌")
             elif event["type"] == "done":
                 citations_data = event.get("citations", [])
+            elif event["type"] == "error":
+                status_box.empty()
+                st.error(f"Error: {event['text']}")
+                st.stop()
 
         status_box.empty()
         answer_box.markdown(full_answer)

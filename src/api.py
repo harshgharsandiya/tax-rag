@@ -34,6 +34,7 @@ class AskRequest(BaseModel):
     question: str = Field(..., min_length=2)
     history: list[dict[str, str]] | None = None
     top_k: int = Field(default=5, ge=1, le=10)
+    groq_api_key: str | None = None
 
 
 class AskResponse(BaseModel):
@@ -62,7 +63,12 @@ def ask_endpoint(req: AskRequest) -> AskResponse:
         top_k=req.top_k,
         model=state["reranker"],
     )
-    result = generate_answer(req.question, top_chunks, history=req.history)
+    result = generate_answer(
+        req.question,
+        top_chunks,
+        history=req.history,
+        api_key=req.groq_api_key,
+    )
     return AskResponse(**result)
 
 
@@ -70,24 +76,32 @@ def ask_endpoint(req: AskRequest) -> AskResponse:
 def ask_stream_endpoint(req: AskRequest) -> StreamingResponse:
     """Stream status steps, retrieval trace, and LLM answer tokens as NDJSON."""
     def event_stream():
-        yield json.dumps({"type": "status", "text": "Searching vector & BM25 indexes..."}) + "\n"
-        candidates = hybrid_search(
-            req.question,
-            top_k=12,
-            model=state["embed_model"],
-            bm25_payload=state["bm25_payload"],
-        )
+        try:
+            yield json.dumps({"type": "status", "text": "Searching vector & BM25 indexes..."}) + "\n"
+            candidates = hybrid_search(
+                req.question,
+                top_k=12,
+                model=state["embed_model"],
+                bm25_payload=state["bm25_payload"],
+            )
 
-        yield json.dumps({"type": "status", "text": f"Reranking {len(candidates)} candidates..."}) + "\n"
-        top_chunks = rerank(
-            req.question,
-            candidates,
-            top_k=req.top_k,
-            model=state["reranker"],
-        )
+            yield json.dumps({"type": "status", "text": f"Reranking {len(candidates)} candidates..."}) + "\n"
+            top_chunks = rerank(
+                req.question,
+                candidates,
+                top_k=req.top_k,
+                model=state["reranker"],
+            )
 
-        for event in stream_answer(req.question, top_chunks, history=req.history):
-            yield json.dumps(event) + "\n"
+            for event in stream_answer(
+                req.question,
+                top_chunks,
+                history=req.history,
+                api_key=req.groq_api_key,
+            ):
+                yield json.dumps(event) + "\n"
+        except Exception as exc:
+            yield json.dumps({"type": "error", "text": str(exc)}) + "\n"
 
     return StreamingResponse(
         event_stream(),
